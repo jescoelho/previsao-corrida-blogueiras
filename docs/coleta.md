@@ -48,5 +48,4 @@ Todas as tabelas de `data/processed/` são geradas por código, na raiz do proje
 ```bash
 python -m src.preparar_tabelas   # indice_episodios.csv, progresso_wiki_longo.csv, eliminacoes.csv
 python -m src.montar_base        # base_treino.csv
-python -m src.baseline           # reports/baseline_resultados.csv
 ```

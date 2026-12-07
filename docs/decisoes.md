@@ -8,11 +8,15 @@ Registrar as decisões **antes** de ver o resultado final serve para mostrar que
 
 ### D1. Objetivo do projeto (1.1) — 07/12/2026
 
+> **Substituída por D13.**
+
 **Decisão:** avaliar em que medida o conteúdo falado nos episódios contém informação preditiva sobre a eliminação de participantes, além do desempenho nas provas.
 
 **Por quê:** o desempenho nas provas (quem foi para o Flop, histórico de vitórias) já prevê boa parte das eliminações. A pergunta interessante é se a fala acrescenta algo a isso, e não apenas se é possível prever.
 
 ### D2. Critério de sucesso (1.2) — 07/12/2026
+
+> **Substituída por D14.**
 
 **Decisão:** a fala só "ajuda" se:
 
@@ -76,7 +80,7 @@ Os episódios 1 a 3 de cada temporada, quando ainda quase não há histórico, s
 
 **Decisão:** as variáveis de fala não vão depender de saber quem está falando (jurada, apresentador ou participante).
 
-**Por quê:** só as temporadas 3 e 4 marcam quem fala. O critério de sucesso (D2) exige ganhar em pelo menos 6 das 8 temporadas, então variáveis que só existem em 2 delas não serviriam ao objetivo.
+**Por quê:** só as temporadas 3 e 4 marcam quem fala. Variáveis que existem em apenas 2 das 8 temporadas não permitiriam treinar e avaliar o modelo de forma comparável entre temporadas.
 
 ### D11. Organização do código (transversal) — 07/12/2026
 
@@ -89,3 +93,53 @@ Os episódios 1 a 3 de cada temporada, quando ainda quase não há histórico, s
 ### D12. Dados que não vão para o GitHub (1.4) — 07/12/2026
 
 **Decisão:** as legendas completas não são publicadas, porque são conteúdo do canal. A wiki de fãs é citada com crédito, conforme sua licença (CC BY-SA). Os notebooks mostram só trechos curtos das legendas, como evidência.
+
+---
+
+## Revisão do objetivo — 07/12/2026
+
+As decisões D1 e D2 partiam de uma pergunta comparativa: se a fala acrescenta informação ao desempenho registrado na wiki. A intenção original do projeto, porém, é outra: prever a eliminação **a partir das transcrições**. As decisões abaixo registram essa redefinição. D1 e D2 ficam acima, marcadas como substituídas, para manter o histórico.
+
+### D13. Objetivo (substitui D1) — 07/12/2026
+
+**Decisão:** prever, a cada episódio, qual participante será eliminada, usando como dado de entrada **apenas a transcrição dos vídeos**. A wiki de fãs é usada só como gabarito (quem de fato saiu), nunca como entrada do modelo.
+
+**Por quê:** é a pergunta original do projeto. Usar a wiki como entrada misturaria duas fontes e deixaria de responder o que a fala, sozinha, permite prever.
+
+**Consequência:** a linha de base que usava o histórico de provas da wiki (`src/baseline.py`) foi removida do repositório. A base de modelagem (`src/montar_base.py`) ainda usa esse histórico e será refeita na fase 3.
+
+### D14. Avaliação (substitui D2) — 07/12/2026
+
+**Decisão:** começar com uma avaliação enxuta.
+
+- **Métricas:** *top-1* (a participante apontada como mais provável foi a eliminada), principal; e *top-2* (a eliminada estava entre as duas mais prováveis).
+- **Referência:** o acerto esperado de um palpite aleatório entre as participantes do Flop que **não** foram anunciadas como vencedoras ou salvas ao fim do episódio. Ela representa o que qualquer espectador sabe ao terminar de assistir. O resultado do modelo é reportado ao lado dela, sem critério de aprovação.
+- **Etapas, como numa esteira de desenvolvimento:**
+  - *desenvolvimento:* temporadas 1 a 7, treinando em seis e testando na que ficou de fora, uma de cada vez;
+  - *homologação:* temporada 8 (eps. 1 a 6), guardada sem uso e avaliada uma única vez, com o modelo já fechado;
+  - *produção:* previsão de episódios ainda não exibidos, quando o modelo estiver maduro (tarefa 6.4).
+
+**Opções consideradas:** critério de aprovação contra uma referência (vencer em pelo menos 6 de 7 temporadas, com *bootstrap*); meta fixa de acerto; comparação com palpites de fãs.
+
+**Por quê:** um número de acerto isolado não diz se o modelo é bom; a referência dá a escala. A esteira separa os dados usados para desenvolver o modelo dos usados para avaliá-lo de forma independente. Critérios mais rigorosos podem ser adicionados depois, se necessário.
+
+### D15. Momento da previsão e vazamento — 07/12/2026
+
+**Decisão:** a previsão é feita **ao fim do episódio N**, com a transcrição completa dele, inclusive o anúncio de quem venceu ou se salvou do Flop. A transcrição do episódio N+1, em que a eliminação é anunciada, nunca é usada. Episódios em que a eliminação é dita no próprio vídeo (identificados até agora: T6 ep. 5 e T8 ep. 6) ficam marcados e fora da avaliação.
+
+**Opções consideradas:** cortar a transcrição no anúncio do Flop ou antes do resultado do Flop, o que exigiria mapear as partes de cada episódio.
+
+**Por quê:** reproduz a situação de quem acabou de assistir ao episódio. Com a wiki fora da entrada (D13), não há mais um modelo sem fala com menos informação a ser comparado, então não é preciso cortar o vídeo. O que continua proibido é usar a resposta: o episódio seguinte e os casos em que a saída é dita.
+
+### D16. Primeiras variáveis extraídas da fala — 07/12/2026
+
+**Decisão:** começar com três grupos de variáveis por participante e episódio:
+
+1. **desempenho anunciado na fala:** venceu a prova, foi para o Flop, venceu ou se salvou do Flop;
+2. **menções:** quantas vezes o nome dela é dito no episódio;
+3. **histórico:** os dois grupos acima acumulados nos episódios anteriores (1 a N−1).
+
+Ficam para depois: o tom das palavras ditas perto do nome (análise de sentimento) e representações automáticas do texto por modelos de linguagem.
+
+**Por quê:** são contagens simples, fáceis de conferir e de explicar. As mais complexas só entram se as simples não bastarem.
+
