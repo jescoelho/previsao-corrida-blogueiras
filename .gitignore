@@ -1,0 +1,11 @@
+# Transcrições completas: conteúdo do canal Diva Depressão, não redistribuir
+data/raw/cdb_transcricoes_raw.json
+data/raw/*transcri*
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env

@@ -1,0 +1,434 @@
+﻿temporada;episodio;prova;participante;flops_ant;vitorias_ant;bons_ant;salvas_ant;ruins_ant;flop_ep_anterior;no_flop;eliminada;resultado_wiki;n_em_jogo;n_no_flop;n_eliminadas_ep;eps_disputados
+1;1;Night ofColaQuente;Renata Santti;0;0;0;0;0;0;0;0;BOM;6;2;1;0
+1;2;PubliSecrets;Renata Santti;0;0;1;0;0;0;0;0;BOM;5;2;1;1
+1;3;Make;Renata Santti;0;0;2;0;0;0;1;0;FLOP;4;2;1;2
+1;4;Comunicação;Renata Santti;1;0;2;0;0;1;1;0;FLOP;3;2;1;3
+1;5;Final;Renata Santti;2;0;2;0;0;1;0;0;FINALISTA;2;0;0;4
+1;1;Night ofColaQuente;Vitória Régia;0;0;0;0;0;0;0;0;RUIM;6;2;1;0
+1;2;PubliSecrets;Vitória Régia;0;0;0;0;1;0;0;0;RUIM;5;2;1;1
+1;3;Make;Vitória Régia;0;0;0;0;2;0;0;0;VENCEU;4;2;1;2
+1;4;Comunicação;Vitória Régia;0;1;0;0;2;0;0;0;VENCEU;3;2;1;3
+1;5;Final;Vitória Régia;0;2;0;0;2;0;0;0;FINALISTA;2;0;0;4
+1;1;Night ofColaQuente;Ju Barbosa;0;0;0;0;0;0;0;0;VENCEU;6;2;1;0
+1;2;PubliSecrets;Ju Barbosa;0;1;0;0;0;0;0;0;VENCEU;5;2;1;1
+1;3;Make;Ju Barbosa;0;2;0;0;0;0;0;0;BOM;4;2;1;2
+1;4;Comunicação;Ju Barbosa;0;2;1;0;0;0;1;1;ELIM;3;2;1;3
+1;1;Night ofColaQuente;Mariana Soeiro;0;0;0;0;0;0;0;0;BOM;6;2;1;0
+1;2;PubliSecrets;Mariana Soeiro;0;0;1;0;0;0;1;0;FLOP;5;2;1;1
+1;3;Make;Mariana Soeiro;1;0;1;0;0;1;1;1;ELIM;4;2;1;2
+1;1;Night ofColaQuente;Mhanuela com H;0;0;0;0;0;0;1;0;FLOP;6;2;1;0
+1;2;PubliSecrets;Mhanuela com H;1;0;0;0;0;1;1;1;ELIM;5;2;1;1
+1;1;Night ofColaQuente;Francine Souza;0;0;0;0;0;0;1;1;ELIM;6;2;1;0
+2;1;Criação de Conteúdo;Kenya Borges;0;0;0;0;0;0;0;0;RUIM;8;2;1;0
+2;2;Publi Secrets;Kenya Borges;0;0;0;0;1;0;1;0;FLOP;7;2;1;1
+2;3;Night of Cola Quente;Kenya Borges;1;0;0;0;1;1;0;0;BOM;6;2;1;2
+2;4;Fotografia;Kenya Borges;1;0;1;0;1;0;0;0;RUIM;5;2;1;3
+2;5;DIY;Kenya Borges;1;0;1;0;2;0;0;0;VENCEU;4;2;1;4
+2;6;Make;Kenya Borges;1;1;1;0;2;0;0;0;VENCEU;3;2;1;5
+2;7;Comunicação;Kenya Borges;1;2;1;0;2;0;0;0;BOM;2;0;0;6
+2;1;Criação de Conteúdo;Palloma Tamirys;0;0;0;0;0;0;0;0;BOM;8;2;1;0
+2;2;Publi Secrets;Palloma Tamirys;0;0;1;0;0;0;0;0;BOM;7;2;1;1
+2;3;Night of Cola Quente;Palloma Tamirys;0;0;2;0;0;0;0;0;BOM;6;2;1;2
+2;4;Fotografia;Palloma Tamirys;0;0;3;0;0;0;0;0;BOM;5;2;1;3
+2;5;DIY;Palloma Tamirys;0;0;4;0;0;0;1;0;FLOP;4;2;1;4
+2;6;Make;Palloma Tamirys;1;0;4;0;0;1;1;0;FLOP;3;2;1;5
+2;7;Comunicação;Palloma Tamirys;2;0;4;0;0;1;0;0;VENCEU;2;0;0;6
+2;1;Criação de Conteúdo;Tabatha Cuzziol;0;0;0;0;0;0;0;0;BOM;8;2;1;0
+2;2;Publi Secrets;Tabatha Cuzziol;0;0;1;0;0;0;0;0;VENCEU;7;2;1;1
+2;3;Night of Cola Quente;Tabatha Cuzziol;0;1;1;0;0;0;0;0;RUIM;6;2;1;2
+2;4;Fotografia;Tabatha Cuzziol;0;1;1;0;1;0;0;0;VENCEU;5;2;1;3
+2;5;DIY;Tabatha Cuzziol;0;2;1;0;1;0;0;0;BOM;4;2;1;4
+2;6;Make;Tabatha Cuzziol;0;2;2;0;1;0;1;1;ELIM;3;2;1;5
+2;1;Criação de Conteúdo;Ego Oliver;0;0;0;0;0;0;0;0;RUIM;8;2;1;0
+2;2;Publi Secrets;Ego Oliver;0;0;0;0;1;0;0;0;SALVA;7;2;1;1
+2;3;Night of Cola Quente;Ego Oliver;0;0;0;1;1;0;0;0;VENCEU;6;2;1;2
+2;4;Fotografia;Ego Oliver;0;1;0;1;1;0;1;0;FLOP;5;2;1;3
+2;5;DIY;Ego Oliver;1;1;0;1;1;1;1;1;ELIM;4;2;1;4
+2;1;Criação de Conteúdo;Vini Freire;0;0;0;0;0;0;1;0;FLOP;8;2;1;0
+2;2;Publi Secrets;Vini Freire;1;0;0;0;0;1;0;0;BOM;7;2;1;1
+2;3;Night of Cola Quente;Vini Freire;1;0;1;0;0;0;1;0;FLOP;6;2;1;2
+2;4;Fotografia;Vini Freire;2;0;1;0;0;1;1;1;ELIM;5;2;1;3
+2;1;Criação de Conteúdo;Juliana Haendchen;0;0;0;0;0;0;0;0;BOM;8;2;1;0
+2;2;Publi Secrets;Juliana Haendchen;0;0;1;0;0;0;0;0;RUIM;7;2;1;1
+2;3;Night of Cola Quente;Juliana Haendchen;0;0;1;0;1;0;1;1;ELIM;6;2;1;2
+2;1;Criação de Conteúdo;Lea Muller;0;0;0;0;0;0;0;0;VENCEU;8;2;1;0
+2;2;Publi Secrets;Lea Muller;0;1;0;0;0;0;1;1;ELIM;7;2;1;1
+2;1;Criação de Conteúdo;Andressah Catty;0;0;0;0;0;0;1;1;ELIM;8;2;1;0
+3;1;CriaçãodeConteúdo;Lidyanne Bergman;0;0;0;0;0;0;0;0;SALVA;10;2;1;0
+3;2;Make;Lidyanne Bergman;0;0;0;1;0;0;0;0;RUIM;9;2;1;1
+3;3;CriaçãodeConteúdo;Lidyanne Bergman;0;0;0;1;1;0;1;0;FLOP;8;8;1;2
+3;4;Nightof ColaQuente;Lidyanne Bergman;1;0;0;1;1;1;0;0;BOM;7;2;1;3
+3;5;CriaçãodeConteúdo;Lidyanne Bergman;1;0;1;1;1;0;0;0;BOM;6;4;1;4
+3;6;Foto;Lidyanne Bergman;1;0;2;1;1;0;0;0;RUIM;5;2;1;5
+3;7;PubliSecrets;Lidyanne Bergman;1;0;2;1;2;0;0;0;VENCEU;4;2;1;6
+3;8;Maquia e Fala;Lidyanne Bergman;1;1;2;1;2;0;0;0;VENCEU;3;0;1;7
+3;1;CriaçãodeConteúdo;Nathália Mattis;0;0;0;0;0;0;0;0;SALVA;10;2;1;0
+3;2;Make;Nathália Mattis;0;0;0;1;0;0;0;0;VENCEU;9;2;1;1
+3;3;CriaçãodeConteúdo;Nathália Mattis;0;1;0;1;0;0;1;0;FLOP;8;8;1;2
+3;4;Nightof ColaQuente;Nathália Mattis;1;1;0;1;0;1;0;0;BOM;7;2;1;3
+3;5;CriaçãodeConteúdo;Nathália Mattis;1;1;1;1;0;0;1;0;FLOP;6;4;1;4
+3;6;Foto;Nathália Mattis;2;1;1;1;0;1;1;0;FLOP;5;2;1;5
+3;7;PubliSecrets;Nathália Mattis;3;1;1;1;0;1;0;0;BOM;4;2;1;6
+3;8;Maquia e Fala;Nathália Mattis;3;1;2;1;0;0;0;0;BOM;3;0;1;7
+3;1;CriaçãodeConteúdo;Paloma Barbiezinha;0;0;0;0;0;0;0;0;BOM;10;2;1;0
+3;2;Make;Paloma Barbiezinha;0;0;1;0;0;0;1;0;FLOP;9;2;1;1
+3;3;CriaçãodeConteúdo;Paloma Barbiezinha;1;0;1;0;0;1;1;0;FLOP;8;8;1;2
+3;4;Nightof ColaQuente;Paloma Barbiezinha;2;0;1;0;0;1;1;0;FLOP;7;2;1;3
+3;5;CriaçãodeConteúdo;Paloma Barbiezinha;3;0;1;0;0;1;1;0;FLOP;6;4;1;4
+3;6;Foto;Paloma Barbiezinha;4;0;1;0;0;1;0;0;VENCEU;5;2;1;5
+3;7;PubliSecrets;Paloma Barbiezinha;4;1;1;0;0;0;1;0;FLOP;4;2;1;6
+3;8;Maquia e Fala;Paloma Barbiezinha;5;1;1;0;0;1;0;1;ELIM;3;0;1;7
+3;1;CriaçãodeConteúdo;Weel Silva;0;0;0;0;0;0;0;0;RUIM;10;2;1;0
+3;2;Make;Weel Silva;0;0;0;0;1;0;0;0;BOM;9;2;1;1
+3;3;CriaçãodeConteúdo;Weel Silva;0;0;1;0;1;0;1;0;FLOP;8;8;1;2
+3;4;Nightof ColaQuente;Weel Silva;1;0;1;0;1;1;0;0;SALVA;7;2;1;3
+3;5;CriaçãodeConteúdo;Weel Silva;1;0;1;1;1;0;0;0;VENCEU;6;4;1;4
+3;6;Foto;Weel Silva;1;1;1;1;1;0;0;0;BOM;5;2;1;5
+3;7;PubliSecrets;Weel Silva;1;1;2;1;1;0;1;1;ELIM;4;2;1;6
+3;1;CriaçãodeConteúdo;Luna Scarlett;0;0;0;0;0;0;0;0;BOM;10;2;1;0
+3;2;Make;Luna Scarlett;0;0;1;0;0;0;0;0;RUIM;9;2;1;1
+3;3;CriaçãodeConteúdo;Luna Scarlett;0;0;1;0;1;0;1;0;FLOP;8;8;1;2
+3;4;Nightof ColaQuente;Luna Scarlett;1;0;1;0;1;1;0;0;VENCEU;7;2;1;3
+3;5;CriaçãodeConteúdo;Luna Scarlett;1;1;1;0;1;0;1;0;FLOP;6;4;1;4
+3;6;Foto;Luna Scarlett;2;1;1;0;1;1;1;1;ELIM;5;2;1;5
+3;1;CriaçãodeConteúdo;Gabriel Jordan;0;0;0;0;0;0;1;0;FLOP;10;2;1;0
+3;2;Make;Gabriel Jordan;1;0;0;0;0;1;0;0;BOM;9;2;1;1
+3;3;CriaçãodeConteúdo;Gabriel Jordan;1;0;1;0;0;0;1;0;FLOP;8;8;1;2
+3;4;Nightof ColaQuente;Gabriel Jordan;2;0;1;0;0;1;0;0;RUIM;7;2;1;3
+3;5;CriaçãodeConteúdo;Gabriel Jordan;2;0;1;0;1;0;1;1;ELIM;6;4;1;4
+3;1;CriaçãodeConteúdo;Jéssica Brazil;0;0;0;0;0;0;0;0;VENCEU;10;2;1;0
+3;2;Make;Jéssica Brazil;0;1;0;0;0;0;0;0;SALVA;9;2;1;1
+3;3;CriaçãodeConteúdo;Jéssica Brazil;0;1;0;1;0;0;1;0;FLOP;8;8;1;2
+3;4;Nightof ColaQuente;Jéssica Brazil;1;1;0;1;0;1;1;1;ELIM;7;2;1;3
+3;1;CriaçãodeConteúdo;Jade Kotek;0;0;0;0;0;0;0;0;BOM;10;2;1;0
+3;2;Make;Jade Kotek;0;0;1;0;0;0;0;0;BOM;9;2;1;1
+3;3;CriaçãodeConteúdo;Jade Kotek;0;0;2;0;0;0;1;1;ELIM;8;8;1;2
+3;1;CriaçãodeConteúdo;Lye;0;0;0;0;0;0;0;0;BOM;10;2;1;0
+3;2;Make;Lye;0;0;1;0;0;0;1;1;ELIM;9;2;1;1
+3;1;CriaçãodeConteúdo;Duds Daher;0;0;0;0;0;0;1;1;ELIM;10;2;1;0
+4;1;CriaçãodeConteúdo;Elay Oliv;0;0;0;0;0;0;0;0;SALVA;10;3;1;0
+4;2;Upcycling;Elay Oliv;0;0;0;1;0;0;0;0;BOM;9;2;1;1
+4;3;Make;Elay Oliv;0;0;1;1;0;0;0;0;SALVA;8;2;1;2
+4;4;Nightof ColaQuente;Elay Oliv;0;0;1;2;0;0;0;0;SALVA;7;3;1;3
+4;5;PubliSecrets;Elay Oliv;0;0;1;3;0;0;0;0;SALVA;6;2;1;4
+4;6;Videocast;Elay Oliv;0;0;1;4;0;0;1;0;FLOP;5;2;0;5
+4;7;Foto;Elay Oliv;1;0;1;4;0;1;0;0;VENCEU;5;2;1;6
+4;8;Maquiae Fala;Elay Oliv;1;1;1;4;0;0;0;0;VENCEU;4;0;1;7
+4;1;CriaçãodeConteúdo;Jahde Borg;0;0;0;0;0;0;0;0;VENCEU;10;3;1;0
+4;2;Upcycling;Jahde Borg;0;1;0;0;0;0;0;0;VENCEU;9;2;1;1
+4;3;Make;Jahde Borg;0;2;0;0;0;0;0;0;SALVA;8;2;1;2
+4;4;Nightof ColaQuente;Jahde Borg;0;2;0;1;0;0;1;0;FLOP;7;3;1;3
+4;5;PubliSecrets;Jahde Borg;1;2;0;1;0;1;0;0;BOM;6;2;1;4
+4;6;Videocast;Jahde Borg;1;2;1;1;0;0;1;0;FLOP;5;2;0;5
+4;7;Foto;Jahde Borg;2;2;1;1;0;1;0;0;RUIM;5;2;1;6
+4;8;Maquiae Fala;Jahde Borg;2;2;1;1;1;0;0;0;BOM;4;0;1;7
+4;1;CriaçãodeConteúdo;Erick Neto;0;0;0;0;0;0;0;0;SALVA;10;3;1;0
+4;2;Upcycling;Erick Neto;0;0;0;1;0;0;0;0;BOM;9;2;1;1
+4;3;Make;Erick Neto;0;0;1;1;0;0;0;0;VENCEU;8;2;1;2
+4;4;Nightof ColaQuente;Erick Neto;0;1;1;1;0;0;0;0;BOM;7;3;1;3
+4;5;PubliSecrets;Erick Neto;0;1;2;1;0;0;1;0;FLOP;6;2;1;4
+4;6;Videocast;Erick Neto;1;1;2;1;0;1;0;0;VENCEU;5;2;0;5
+4;7;Foto;Erick Neto;1;2;2;1;0;0;0;0;BOM;5;2;1;6
+4;8;Maquiae Fala;Erick Neto;1;2;3;1;0;0;0;0;BOM;4;0;1;7
+4;1;CriaçãodeConteúdo;DaCota Monteiro;0;0;0;0;0;0;1;0;FLOP;10;3;1;0
+4;2;Upcycling;DaCota Monteiro;1;0;0;0;0;1;0;0;SALVA;9;2;1;1
+4;3;Make;DaCota Monteiro;1;0;0;1;0;0;0;0;VENCEU;8;2;1;2
+4;4;Nightof ColaQuente;DaCota Monteiro;1;1;0;1;0;0;0;0;VENCEU;7;3;1;3
+4;5;PubliSecrets;DaCota Monteiro;1;2;0;1;0;0;0;0;VENCEU;6;2;1;4
+4;6;Videocast;DaCota Monteiro;1;3;0;1;0;0;0;0;BOM;5;2;0;5
+4;7;Foto;DaCota Monteiro;1;3;1;1;0;0;1;0;FLOP;5;2;1;6
+4;8;Maquiae Fala;DaCota Monteiro;2;3;1;1;0;1;0;1;ELIM;4;0;1;7
+4;1;CriaçãodeConteúdo;Rafa Mello;0;0;0;0;0;0;0;0;SALVA;10;3;1;0
+4;2;Upcycling;Rafa Mello;0;0;0;1;0;0;0;0;SALVA;9;2;1;1
+4;3;Make;Rafa Mello;0;0;0;2;0;0;1;0;FLOP;8;2;1;2
+4;4;Nightof ColaQuente;Rafa Mello;1;0;0;2;0;1;1;0;FLOP;7;3;1;3
+4;5;PubliSecrets;Rafa Mello;2;0;0;2;0;1;0;0;RUIM;6;2;1;4
+4;6;Videocast;Rafa Mello;2;0;0;2;1;0;0;0;SALVA;5;2;0;5
+4;7;Foto;Rafa Mello;2;0;0;3;1;0;1;1;ELIM;5;2;1;6
+4;1;CriaçãodeConteúdo;Paula Renata;0;0;0;0;0;0;0;0;VENCEU;10;3;1;0
+4;2;Upcycling;Paula Renata;0;1;0;0;0;0;0;0;SALVA;9;2;1;1
+4;3;Make;Paula Renata;0;1;0;1;0;0;0;0;RUIM;8;2;1;2
+4;4;Nightof ColaQuente;Paula Renata;0;1;0;1;1;0;0;0;BOM;7;3;1;3
+4;5;PubliSecrets;Paula Renata;0;1;1;1;1;0;1;1;ELIM;6;2;1;4
+4;1;CriaçãodeConteúdo;Cris Wraase;0;0;0;0;0;0;0;0;VENCEU;10;3;1;0
+4;2;Upcycling;Cris Wraase;0;1;0;0;0;0;0;0;RUIM;9;2;1;1
+4;3;Make;Cris Wraase;0;1;0;0;1;0;0;0;SALVA;8;2;1;2
+4;4;Nightof ColaQuente;Cris Wraase;0;1;0;1;1;0;1;1;ELIM;7;3;1;3
+4;1;CriaçãodeConteúdo;Isabela Borges;0;0;0;0;0;0;0;0;RUIM;10;3;1;0
+4;2;Upcycling;Isabela Borges;0;0;0;0;1;0;1;0;FLOP;9;2;1;1
+4;3;Make;Isabela Borges;1;0;0;0;1;1;1;1;ELIM;8;2;1;2
+4;1;CriaçãodeConteúdo;Hillary;0;0;0;0;0;0;1;0;FLOP;10;3;1;0
+4;2;Upcycling;Hillary;1;0;0;0;0;1;1;1;ELIM;9;2;1;1
+4;1;CriaçãodeConteúdo;Elu Almeida;0;0;0;0;0;0;1;1;ELIM;10;3;1;0
+5;1;CriaçãodeConteúdo;Huylson;0;0;0;0;0;0;0;0;SALVA;12;4;1;0
+5;2;Make;Huylson;0;0;0;1;0;0;0;0;VENCEU;11;3;1;1
+5;3;PubliSecrets;Huylson;0;1;0;1;0;0;1;0;FLOP;10;3;1;2
+5;4;Nightof ColaQuente;Huylson;1;1;0;1;0;1;0;0;BOM;9;3;1;3
+5;5;Podcast;Huylson;1;1;1;1;0;0;0;0;SALVA;8;2;1;4
+5;6;DIY;Huylson;1;1;1;2;0;0;0;0;BOM;7;2;1;5
+5;7;Paredão;Huylson;1;1;2;2;0;0;1;0;FLOP;6;4;1;6
+5;8;Maratona;Huylson;2;1;2;2;0;1;0;0;SALVA;5;0;1;7
+5;9;Maquiae Fala;Huylson;2;1;2;3;0;0;0;0;FINALISTA;4;0;0;8
+5;1;CriaçãodeConteúdo;Barbit;0;0;0;0;0;0;0;0;SALVA;12;4;1;0
+5;2;Make;Barbit;0;0;0;1;0;0;0;0;SALVA;11;3;1;1
+5;3;PubliSecrets;Barbit;0;0;0;2;0;0;0;0;BOM;10;3;1;2
+5;4;Nightof ColaQuente;Barbit;0;0;1;2;0;0;0;0;SALVA;9;3;1;3
+5;5;Podcast;Barbit;0;0;1;3;0;0;0;0;BOM;8;2;1;4
+5;6;DIY;Barbit;0;0;2;3;0;0;1;0;FLOP;7;2;1;5
+5;7;Paredão;Barbit;1;0;2;3;0;1;1;0;FLOP;6;4;1;6
+5;8;Maratona;Barbit;2;0;2;3;0;1;0;0;SALVA;5;0;1;7
+5;9;Maquiae Fala;Barbit;2;0;2;4;0;0;0;0;FINALISTA;4;0;0;8
+5;1;CriaçãodeConteúdo;Ive Gotts;0;0;0;0;0;0;0;0;SALVA;12;4;1;0
+5;2;Make;Ive Gotts;0;0;0;1;0;0;0;0;RUIM;11;3;1;1
+5;3;PubliSecrets;Ive Gotts;0;0;0;1;1;0;0;0;VENCEU;10;3;1;2
+5;4;Nightof ColaQuente;Ive Gotts;0;1;0;1;1;0;1;0;FLOP;9;3;1;3
+5;5;Podcast;Ive Gotts;1;1;0;1;1;1;0;0;VENCEU;8;2;1;4
+5;6;DIY;Ive Gotts;1;2;0;1;1;0;0;0;RUIM;7;2;1;5
+5;7;Paredão;Ive Gotts;1;2;0;1;2;0;0;0;VENCEU;6;4;1;6
+5;8;Maratona;Ive Gotts;1;3;0;1;2;0;0;0;SALVA;5;0;1;7
+5;9;Maquiae Fala;Ive Gotts;1;3;0;2;2;0;0;0;FINALISTA;4;0;0;8
+5;1;CriaçãodeConteúdo;Alyssah Hernandez;0;0;0;0;0;0;0;0;SALVA;12;4;1;0
+5;2;Make;Alyssah Hernandez;0;0;0;1;0;0;1;0;FLOP;11;3;1;1
+5;3;PubliSecrets;Alyssah Hernandez;1;0;0;1;0;1;0;0;BOM;10;3;1;2
+5;4;Nightof ColaQuente;Alyssah Hernandez;1;0;1;1;0;0;0;0;SALVA;9;3;1;3
+5;5;Podcast;Alyssah Hernandez;1;0;1;2;0;0;0;0;SALVA;8;2;1;4
+5;6;DIY;Alyssah Hernandez;1;0;1;3;0;0;0;0;VENCEU;7;2;1;5
+5;7;Paredão;Alyssah Hernandez;1;1;1;3;0;0;0;0;VENCEU;6;4;1;6
+5;8;Maratona;Alyssah Hernandez;1;2;1;3;0;0;0;0;SALVA;5;0;1;7
+5;9;Maquiae Fala;Alyssah Hernandez;1;2;1;4;0;0;0;0;FINALISTA;4;0;0;8
+5;1;CriaçãodeConteúdo;Luna Hengel;0;0;0;0;0;0;1;0;FLOP;12;4;1;0
+5;2;Make;Luna Hengel;1;0;0;0;0;1;1;0;FLOP;11;3;1;1
+5;3;PubliSecrets;Luna Hengel;2;0;0;0;0;1;0;0;BOM;10;3;1;2
+5;4;Nightof ColaQuente;Luna Hengel;2;0;1;0;0;0;0;0;RUIM;9;3;1;3
+5;5;Podcast;Luna Hengel;2;0;1;0;1;0;0;0;RUIM;8;2;1;4
+5;6;DIY;Luna Hengel;2;0;1;0;2;0;0;0;SALVA;7;2;1;5
+5;7;Paredão;Luna Hengel;2;0;1;1;2;0;1;0;FLOP;6;4;1;6
+5;8;Maratona;Luna Hengel;3;0;1;1;2;1;0;1;ELIM;5;0;1;7
+5;1;CriaçãodeConteúdo;Ella;0;0;0;0;0;0;0;0;SALVA;12;4;1;0
+5;2;Make;Ella;0;0;0;1;0;0;0;0;BOM;11;3;1;1
+5;3;PubliSecrets;Ella;0;0;1;1;0;0;0;0;RUIM;10;3;1;2
+5;4;Nightof ColaQuente;Ella;0;0;1;1;1;0;0;0;VENCEU;9;3;1;3
+5;5;Podcast;Ella;0;1;1;1;1;0;0;0;BOM;8;2;1;4
+5;6;DIY;Ella;0;1;2;1;1;0;0;0;SALVA;7;2;1;5
+5;7;Paredão;Ella;0;1;2;2;1;0;1;1;ELIM;6;4;1;6
+5;1;CriaçãodeConteúdo;Dizaster;0;0;0;0;0;0;0;0;SALVA;12;4;1;0
+5;2;Make;Dizaster;0;0;0;1;0;0;0;0;SALVA;11;3;1;1
+5;3;PubliSecrets;Dizaster;0;0;0;2;0;0;0;0;SALVA;10;3;1;2
+5;4;Nightof ColaQuente;Dizaster;0;0;0;3;0;0;1;0;FLOP;9;3;1;3
+5;5;Podcast;Dizaster;1;0;0;3;0;1;1;0;FLOP;8;2;1;4
+5;6;DIY;Dizaster;2;0;0;3;0;1;1;1;ELIM;7;2;1;5
+5;1;CriaçãodeConteúdo;Leone Dantas;0;0;0;0;0;0;1;0;FLOP;12;4;1;0
+5;2;Make;Leone Dantas;1;0;0;0;0;1;0;0;BOM;11;3;1;1
+5;3;PubliSecrets;Leone Dantas;1;0;1;0;0;0;1;0;FLOP;10;3;1;2
+5;4;Nightof ColaQuente;Leone Dantas;2;0;1;0;0;1;0;0;SALVA;9;3;1;3
+5;5;Podcast;Leone Dantas;2;0;1;1;0;0;1;1;ELIM;8;2;1;4
+5;1;CriaçãodeConteúdo;Wanessa Brazil;0;0;0;0;0;0;0;0;SALVA;12;4;1;0
+5;2;Make;Wanessa Brazil;0;0;0;1;0;0;0;0;BOM;11;3;1;1
+5;3;PubliSecrets;Wanessa Brazil;0;0;1;1;0;0;0;0;SALVA;10;3;1;2
+5;4;Nightof ColaQuente;Wanessa Brazil;0;0;1;2;0;0;1;1;ELIM;9;3;1;3
+5;1;CriaçãodeConteúdo;Felipe Sadrak;0;0;0;0;0;0;1;0;FLOP;12;4;1;0
+5;2;Make;Felipe Sadrak;1;0;0;0;0;1;0;0;SALVA;11;3;1;1
+5;3;PubliSecrets;Felipe Sadrak;1;0;0;1;0;0;1;1;ELIM;10;3;1;2
+5;1;CriaçãodeConteúdo;Fada do Sonho;0;0;0;0;0;0;0;0;SALVA;12;4;1;0
+5;2;Make;Fada do Sonho;0;0;0;1;0;0;1;1;ELIM;11;3;1;1
+5;1;CriaçãodeConteúdo;Dezza;0;0;0;0;0;0;1;1;ELIM;12;4;1;0
+6;1;CriaçãodeConteúdo;Palloma Tamirys;0;0;0;0;0;0;0;0;VENCEU;12;3;1;0
+6;2;DIY;Palloma Tamirys;0;1;0;0;0;0;0;0;VENCEU;11;3;1;1
+6;3;Comunic.;Palloma Tamirys;0;2;0;0;0;0;1;0;FLOP;10;4;1;2
+6;4;Make;Palloma Tamirys;1;2;0;0;0;1;1;0;FLOP;9;4;1;3
+6;5;Nightof ColaQuente;Palloma Tamirys;2;2;0;0;0;1;1;1;ELIM;8;4;2;4
+6;7;PubliSecrets;Palloma Tamirys;3;2;0;0;0;0;0;0;BOM;7;3;1;5
+6;8;Paredão;Palloma Tamirys;3;2;1;0;0;0;1;0;FLOP;6;4;1;6
+6;9;Maratona;Palloma Tamirys;4;2;1;0;0;1;0;0;SALVA;5;0;1;7
+6;10;React;Palloma Tamirys;4;2;1;1;0;0;0;0;FINALISTA;4;0;1;8
+6;1;CriaçãodeConteúdo;DaCota Monteiro;0;0;0;0;0;0;0;0;BOM;12;3;1;0
+6;2;DIY;DaCota Monteiro;0;0;1;0;0;0;0;0;SALVA;11;3;1;1
+6;3;Comunic.;DaCota Monteiro;0;0;1;1;0;0;0;0;SALVA;10;4;1;2
+6;4;Make;DaCota Monteiro;0;0;1;2;0;0;0;0;BOM;9;4;1;3
+6;5;Nightof ColaQuente;DaCota Monteiro;0;0;2;2;0;0;0;0;BOM;8;4;2;4
+6;6;Repesc.;DaCota Monteiro;0;0;3;2;0;0;0;0;SALVA;6;0;0;5
+6;7;PubliSecrets;DaCota Monteiro;0;0;3;3;0;0;1;0;FLOP;7;3;1;6
+6;8;Paredão;DaCota Monteiro;1;0;3;3;0;1;0;0;VENCEU;6;4;1;7
+6;9;Maratona;DaCota Monteiro;1;1;3;3;0;0;0;0;SALVA;5;0;1;8
+6;10;React;DaCota Monteiro;1;1;3;4;0;0;0;0;FINALISTA;4;0;1;9
+6;1;CriaçãodeConteúdo;Ju Barbosa;0;0;0;0;0;0;0;0;BOM;12;3;1;0
+6;2;DIY;Ju Barbosa;0;0;1;0;0;0;0;0;BOM;11;3;1;1
+6;3;Comunic.;Ju Barbosa;0;0;2;0;0;0;1;0;FLOP;10;4;1;2
+6;4;Make;Ju Barbosa;1;0;2;0;0;1;0;0;BOM;9;4;1;3
+6;5;Nightof ColaQuente;Ju Barbosa;1;0;3;0;0;0;0;0;VENCEU;8;4;2;4
+6;6;Repesc.;Ju Barbosa;1;1;3;0;0;0;0;0;SALVA;6;0;0;5
+6;7;PubliSecrets;Ju Barbosa;1;1;3;1;0;0;0;0;SALVA;7;3;1;6
+6;8;Paredão;Ju Barbosa;1;1;3;2;0;0;0;0;VENCEU;6;4;1;7
+6;9;Maratona;Ju Barbosa;1;2;3;2;0;0;0;0;SALVA;5;0;1;8
+6;10;React;Ju Barbosa;1;2;3;3;0;0;0;0;FINALISTA;4;0;1;9
+6;1;CriaçãodeConteúdo;Nathália Mattis;0;0;0;0;0;0;0;0;SALVA;12;3;1;0
+6;2;DIY;Nathália Mattis;0;0;0;1;0;0;0;0;SALVA;11;3;1;1
+6;3;Comunic.;Nathália Mattis;0;0;0;2;0;0;0;0;BOM;10;4;1;2
+6;4;Make;Nathália Mattis;0;0;1;2;0;0;0;0;VENCEU;9;4;1;3
+6;5;Nightof ColaQuente;Nathália Mattis;0;1;1;2;0;0;1;0;FLOP;8;4;2;4
+6;6;Repesc.;Nathália Mattis;1;1;1;2;0;1;0;0;SALVA;6;0;0;5
+6;7;PubliSecrets;Nathália Mattis;1;1;1;3;0;0;1;0;FLOP;7;3;1;6
+6;8;Paredão;Nathália Mattis;2;1;1;3;0;1;1;0;FLOP;6;4;1;7
+6;9;Maratona;Nathália Mattis;3;1;1;3;0;1;0;0;SALVA;5;0;1;8
+6;10;React;Nathália Mattis;3;1;1;4;0;0;0;1;ELIM;4;0;1;9
+6;1;CriaçãodeConteúdo;Sarah Vika;0;0;0;0;0;0;1;0;FLOP;12;3;1;0
+6;2;DIY;Sarah Vika;1;0;0;0;0;1;0;0;BOM;11;3;1;1
+6;3;Comunic.;Sarah Vika;1;0;1;0;0;0;0;0;SALVA;10;4;1;2
+6;4;Make;Sarah Vika;1;0;1;1;0;0;0;0;BOM;9;4;1;3
+6;5;Nightof ColaQuente;Sarah Vika;1;0;2;1;0;0;0;0;BOM;8;4;2;4
+6;6;Repesc.;Sarah Vika;1;0;3;1;0;0;0;0;SALVA;6;0;0;5
+6;7;PubliSecrets;Sarah Vika;1;0;3;2;0;0;0;0;SALVA;7;3;1;6
+6;8;Paredão;Sarah Vika;1;0;3;3;0;0;1;0;FLOP;6;4;1;7
+6;9;Maratona;Sarah Vika;2;0;3;3;0;1;0;1;ELIM;5;0;1;8
+6;1;CriaçãodeConteúdo;Jahde Borg;0;0;0;0;0;0;0;0;SALVA;12;3;1;0
+6;2;DIY;Jahde Borg;0;0;0;1;0;0;1;0;FLOP;11;3;1;1
+6;3;Comunic.;Jahde Borg;1;0;0;1;0;1;1;0;FLOP;10;4;1;2
+6;4;Make;Jahde Borg;2;0;0;1;0;1;1;0;FLOP;9;4;1;3
+6;5;Nightof ColaQuente;Jahde Borg;3;0;0;1;0;1;1;0;FLOP;8;4;2;4
+6;6;Repesc.;Jahde Borg;4;0;0;1;0;1;0;0;SALVA;6;0;0;5
+6;7;PubliSecrets;Jahde Borg;4;0;0;2;0;0;0;0;VENCEU;7;3;1;6
+6;8;Paredão;Jahde Borg;4;1;0;2;0;0;1;1;ELIM;6;4;1;7
+6;1;CriaçãodeConteúdo;Weel Silva;0;0;0;0;0;0;0;0;BOM;12;3;1;0
+6;2;DIY;Weel Silva;0;0;1;0;0;0;0;0;BOM;11;3;1;1
+6;3;Comunic.;Weel Silva;0;0;2;0;0;0;0;0;SALVA;10;4;1;2
+6;4;Make;Weel Silva;0;0;2;1;0;0;1;0;FLOP;9;4;1;3
+6;5;Nightof ColaQuente;Weel Silva;1;0;2;1;0;1;0;0;BOM;8;4;2;4
+6;6;Repesc.;Weel Silva;1;0;3;1;0;0;0;0;SALVA;6;0;0;5
+6;7;PubliSecrets;Weel Silva;1;0;3;2;0;0;1;1;ELIM;7;3;1;6
+6;1;CriaçãodeConteúdo;Felipe Sadrak;0;0;0;0;0;0;0;0;RUIM;12;3;1;0
+6;2;DIY;Felipe Sadrak;0;0;0;0;1;0;0;0;SALVA;11;3;1;1
+6;3;Comunic.;Felipe Sadrak;0;0;0;1;1;0;0;0;BOM;10;4;1;2
+6;4;Make;Felipe Sadrak;0;0;1;1;1;0;0;0;SALVA;9;4;1;3
+6;5;Nightof ColaQuente;Felipe Sadrak;0;0;1;2;1;0;1;1;ELIM;8;4;2;4
+6;1;CriaçãodeConteúdo;Hillary;0;0;0;0;0;0;0;0;SALVA;12;3;1;0
+6;2;DIY;Hillary;0;0;0;1;0;0;0;0;SALVA;11;3;1;1
+6;3;Comunic.;Hillary;0;0;0;2;0;0;0;0;VENCEU;10;4;1;2
+6;4;Make;Hillary;0;1;0;2;0;0;1;1;ELIM;9;4;1;3
+6;1;CriaçãodeConteúdo;Vini Freire;0;0;0;0;0;0;1;0;FLOP;12;3;1;0
+6;2;DIY;Vini Freire;1;0;0;0;0;1;1;0;FLOP;11;3;1;1
+6;3;Comunic.;Vini Freire;2;0;0;0;0;1;1;1;ELIM;10;4;1;2
+6;1;CriaçãodeConteúdo;Luna Scarlett;0;0;0;0;0;0;0;0;SALVA;12;3;1;0
+6;2;DIY;Luna Scarlett;0;0;0;1;0;0;1;1;ELIM;11;3;1;1
+6;1;CriaçãodeConteúdo;Ego Oliver;0;0;0;0;0;0;1;1;ELIM;12;3;1;0
+7;1;Make;Kitty Kawakubo;0;0;0;0;0;0;0;0;BOM;10;3;1;0
+7;2;DIY;Kitty Kawakubo;0;0;1;0;0;0;1;0;FLOP;9;3;0;1
+7;3;Atuação;Kitty Kawakubo;1;0;1;0;0;1;0;0;VENCEU;9;3;1;2
+7;4;Nightof ColaQuente;Kitty Kawakubo;1;1;1;0;0;0;0;0;VENCEU;8;3;1;3
+7;5;PubliSecrets;Kitty Kawakubo;1;2;1;0;0;0;0;0;SALVA;7;3;1;4
+7;6;Paredão;Kitty Kawakubo;1;2;1;1;0;0;1;0;FLOP;6;4;1;5
+7;7;Maratona;Kitty Kawakubo;2;2;1;1;0;1;0;0;SALVA;5;0;1;6
+7;8;Comunic.;Kitty Kawakubo;2;2;1;2;0;0;0;0;FINALISTA;4;0;1;7
+7;1;Make;Mady;0;0;0;0;0;0;0;0;VENCEU;10;3;1;0
+7;2;DIY;Mady;0;1;0;0;0;0;0;0;VENCEU;9;3;0;1
+7;3;Atuação;Mady;0;2;0;0;0;0;1;0;FLOP;9;3;1;2
+7;4;Nightof ColaQuente;Mady;1;2;0;0;0;1;0;0;VENCEU;8;3;1;3
+7;5;PubliSecrets;Mady;1;3;0;0;0;0;1;0;FLOP;7;3;1;4
+7;6;Paredão;Mady;2;3;0;0;0;1;0;0;VENCEU;6;4;1;5
+7;7;Maratona;Mady;2;4;0;0;0;0;0;0;SALVA;5;0;1;6
+7;8;Comunic.;Mady;2;4;0;1;0;0;0;0;FINALISTA;4;0;1;7
+7;1;Make;Madrinha;0;0;0;0;0;0;0;0;BOM;10;3;1;0
+7;2;DIY;Madrinha;0;0;1;0;0;0;1;0;FLOP;9;3;0;1
+7;3;Atuação;Madrinha;1;0;1;0;0;1;0;0;BOM;9;3;1;2
+7;4;Nightof ColaQuente;Madrinha;1;0;2;0;0;0;0;0;SALVA;8;3;1;3
+7;5;PubliSecrets;Madrinha;1;0;2;1;0;0;0;0;VENCEU;7;3;1;4
+7;6;Paredão;Madrinha;1;1;2;1;0;0;1;0;FLOP;6;4;1;5
+7;7;Maratona;Madrinha;2;1;2;1;0;1;0;0;SALVA;5;0;1;6
+7;8;Comunic.;Madrinha;2;1;2;2;0;0;0;0;FINALISTA;4;0;1;7
+7;1;Make;Barcellos;0;0;0;0;0;0;0;0;BOM;10;3;1;0
+7;2;DIY;Barcellos;0;0;1;0;0;0;0;0;SALVA;9;3;0;1
+7;3;Atuação;Barcellos;0;0;1;1;0;0;0;0;SALVA;9;3;1;2
+7;4;Nightof ColaQuente;Barcellos;0;0;1;2;0;0;0;0;BOM;8;3;1;3
+7;5;PubliSecrets;Barcellos;0;0;2;2;0;0;0;0;BOM;7;3;1;4
+7;6;Paredão;Barcellos;0;0;3;2;0;0;1;0;FLOP;6;4;1;5
+7;7;Maratona;Barcellos;1;0;3;2;0;1;0;0;SALVA;5;0;1;6
+7;8;Comunic.;Barcellos;1;0;3;3;0;0;0;1;ELIM;4;0;1;7
+7;1;Make;Milena Campos;0;0;0;0;0;0;0;0;RUIM;10;3;1;0
+7;2;DIY;Milena Campos;0;0;0;0;1;0;0;0;BOM;9;3;0;1
+7;3;Atuação;Milena Campos;0;0;1;0;1;0;0;0;SALVA;9;3;1;2
+7;4;Nightof ColaQuente;Milena Campos;0;0;1;1;1;0;0;0;SALVA;8;3;1;3
+7;5;PubliSecrets;Milena Campos;0;0;1;2;1;0;1;0;FLOP;7;3;1;4
+7;6;Paredão;Milena Campos;1;0;1;2;1;1;0;0;VENCEU;6;4;1;5
+7;7;Maratona;Milena Campos;1;1;1;2;1;0;0;1;ELIM;5;0;1;6
+7;1;Make;Jordann Vicente;0;0;0;0;0;0;0;0;SALVA;10;3;1;0
+7;2;DIY;Jordann Vicente;0;0;0;1;0;0;1;0;FLOP;9;3;0;1
+7;3;Atuação;Jordann Vicente;1;0;0;1;0;1;1;0;FLOP;9;3;1;2
+7;4;Nightof ColaQuente;Jordann Vicente;2;0;0;1;0;1;1;0;FLOP;8;3;1;3
+7;5;PubliSecrets;Jordann Vicente;3;0;0;1;0;1;0;0;BOM;7;3;1;4
+7;6;Paredão;Jordann Vicente;3;0;1;1;0;0;1;1;ELIM;6;4;1;5
+7;1;Make;Manillê;0;0;0;0;0;0;1;0;FLOP;10;3;1;0
+7;2;DIY;Manillê;1;0;0;0;0;1;0;0;SALVA;9;3;0;1
+7;3;Atuação;Manillê;1;0;0;1;0;0;0;0;BOM;9;3;1;2
+7;4;Nightof ColaQuente;Manillê;1;0;1;1;0;0;1;0;FLOP;8;3;1;3
+7;5;PubliSecrets;Manillê;2;0;1;1;0;1;1;1;ELIM;7;3;1;4
+7;1;Make;Giovanna Visnardi;0;0;0;0;0;0;1;0;FLOP;10;3;1;0
+7;2;DIY;Giovanna Visnardi;1;0;0;0;0;1;0;0;SALVA;9;3;0;1
+7;3;Atuação;Giovanna Visnardi;1;0;0;1;0;0;0;0;SALVA;9;3;1;2
+7;4;Nightof ColaQuente;Giovanna Visnardi;1;0;0;2;0;0;1;1;ELIM;8;3;1;3
+7;1;Make;Solita;0;0;0;0;0;0;0;0;SALVA;10;3;1;0
+7;2;DIY;Solita;0;0;0;1;0;0;0;0;BOM;9;3;0;1
+7;3;Atuação;Solita;0;0;1;1;0;0;1;1;ELIM;9;3;1;2
+7;1;Make;Javi Malpa;0;0;0;0;0;0;1;1;ELIM;10;3;1;0
+8;1;DIY;Sttefone;0;0;0;0;0;0;0;0;SALVA;12;4;1;0
+8;2;CriaçãodeConteúdo;Sttefone;0;0;0;1;0;0;0;0;SALVA;11;4;0;1
+8;3;Make;Sttefone;0;0;0;2;0;0;0;0;SALVA;10;4;1;2
+8;4;Nightof ColaQuente;Sttefone;0;0;0;3;0;0;0;0;SALVA;9;3;1;3
+8;5;PubliSecrets;Sttefone;0;0;0;4;0;0;0;0;BOM;8;4;0;4
+8;6;Foto;Sttefone;0;0;1;4;0;0;0;0;VENCEU;8;4;2;5
+8;7;Repesc.;Sttefone;0;1;1;4;0;0;0;0;SALVA;6;0;0;6
+8;1;DIY;Aysha Pink;0;0;0;0;0;0;1;0;FLOP;12;4;1;0
+8;2;CriaçãodeConteúdo;Aysha Pink;1;0;0;0;0;1;0;0;BOM;11;4;0;1
+8;3;Make;Aysha Pink;1;0;1;0;0;0;0;0;BOM;10;4;1;2
+8;4;Nightof ColaQuente;Aysha Pink;1;0;2;0;0;0;1;0;FLOP;9;3;1;3
+8;5;PubliSecrets;Aysha Pink;2;0;2;0;0;1;1;0;FLOP;8;4;0;4
+8;6;Foto;Aysha Pink;3;0;2;0;0;1;0;0;BOM;8;4;2;5
+8;7;Repesc.;Aysha Pink;3;0;3;0;0;0;0;0;SALVA;6;0;0;6
+8;1;DIY;Gabriel Queiroz;0;0;0;0;0;0;0;0;BOM;12;4;1;0
+8;2;CriaçãodeConteúdo;Gabriel Queiroz;0;0;1;0;0;0;1;0;FLOP;11;4;0;1
+8;3;Make;Gabriel Queiroz;1;0;1;0;0;1;0;0;VENCEU;10;4;1;2
+8;4;Nightof ColaQuente;Gabriel Queiroz;1;1;1;0;0;0;0;0;SALVA;9;3;1;3
+8;5;PubliSecrets;Gabriel Queiroz;1;1;1;1;0;0;0;0;BOM;8;4;0;4
+8;6;Foto;Gabriel Queiroz;1;1;2;1;0;0;0;0;BOM;8;4;2;5
+8;7;Repesc.;Gabriel Queiroz;1;1;3;1;0;0;0;0;SALVA;6;0;0;6
+8;1;DIY;Bárbara;0;0;0;0;0;0;0;0;SALVA;12;4;1;0
+8;2;CriaçãodeConteúdo;Bárbara;0;0;0;1;0;0;0;0;VENCEU;11;4;0;1
+8;3;Make;Bárbara;0;1;0;1;0;0;0;0;BOM;10;4;1;2
+8;4;Nightof ColaQuente;Bárbara;0;1;1;1;0;0;0;0;BOM;9;3;1;3
+8;5;PubliSecrets;Bárbara;0;1;2;1;0;0;1;0;FLOP;8;4;0;4
+8;6;Foto;Bárbara;1;1;2;1;0;1;0;0;SALVA;8;4;2;5
+8;7;Repesc.;Bárbara;1;1;2;2;0;0;0;0;SALVA;6;0;0;6
+8;1;DIY;Latyffa Romayale;0;0;0;0;0;0;0;0;BOM;12;4;1;0
+8;2;CriaçãodeConteúdo;Latyffa Romayale;0;0;1;0;0;0;0;0;BOM;11;4;0;1
+8;3;Make;Latyffa Romayale;0;0;2;0;0;0;0;0;SALVA;10;4;1;2
+8;4;Nightof ColaQuente;Latyffa Romayale;0;0;2;1;0;0;0;0;BOM;9;3;1;3
+8;5;PubliSecrets;Latyffa Romayale;0;0;3;1;0;0;0;0;VENCEU;8;4;0;4
+8;6;Foto;Latyffa Romayale;0;1;3;1;0;0;1;0;FLOP;8;4;2;5
+8;7;Repesc.;Latyffa Romayale;1;1;3;1;0;1;0;0;SALVA;6;0;0;6
+8;1;DIY;Talitah Sampaio;0;0;0;0;0;0;1;0;FLOP;12;4;1;0
+8;2;CriaçãodeConteúdo;Talitah Sampaio;1;0;0;0;0;1;0;0;VENCEU;11;4;0;1
+8;3;Make;Talitah Sampaio;1;1;0;0;0;0;1;0;FLOP;10;4;1;2
+8;4;Nightof ColaQuente;Talitah Sampaio;2;1;0;0;0;1;0;0;VENCEU;9;3;1;3
+8;5;PubliSecrets;Talitah Sampaio;2;2;0;0;0;0;1;0;FLOP;8;4;0;4
+8;6;Foto;Talitah Sampaio;3;2;0;0;0;1;1;0;FLOP;8;4;2;5
+8;7;Repesc.;Talitah Sampaio;4;2;0;0;0;1;0;0;SALVA;6;0;0;6
+8;1;DIY;Jheny Albano;0;0;0;0;0;0;0;0;BOM;12;4;1;0
+8;2;CriaçãodeConteúdo;Jheny Albano;0;0;1;0;0;0;1;0;FLOP;11;4;0;1
+8;3;Make;Jheny Albano;1;0;1;0;0;1;0;0;SALVA;10;4;1;2
+8;4;Nightof ColaQuente;Jheny Albano;1;0;1;1;0;0;0;0;SALVA;9;3;1;3
+8;5;PubliSecrets;Jheny Albano;1;0;1;2;0;0;0;0;VENCEU;8;4;0;4
+8;6;Foto;Jheny Albano;1;1;1;2;0;0;1;1;ELIM;8;4;2;5
+8;1;DIY;Matthel;0;0;0;0;0;0;0;0;SALVA;12;4;1;0
+8;2;CriaçãodeConteúdo;Matthel;0;0;0;1;0;0;0;0;SALVA;11;4;0;1
+8;3;Make;Matthel;0;0;0;2;0;0;1;0;FLOP;10;4;1;2
+8;4;Nightof ColaQuente;Matthel;1;0;0;2;0;1;1;0;FLOP;9;3;1;3
+8;5;PubliSecrets;Matthel;2;0;0;2;0;1;1;0;FLOP;8;4;0;4
+8;6;Foto;Matthel;3;0;0;2;0;1;1;1;ELIM;8;4;2;5
+8;1;DIY;Breia;0;0;0;0;0;0;1;0;FLOP;12;4;1;0
+8;2;CriaçãodeConteúdo;Breia;1;0;0;0;0;1;0;0;SALVA;11;4;0;1
+8;3;Make;Breia;1;0;0;1;0;0;1;0;FLOP;10;4;1;2
+8;4;Nightof ColaQuente;Breia;2;0;0;1;0;1;1;1;ELIM;9;3;1;3
+8;1;DIY;Rhanyane;0;0;0;0;0;0;0;0;VENCEU;12;4;1;0
+8;2;CriaçãodeConteúdo;Rhanyane;0;1;0;0;0;0;1;0;FLOP;11;4;0;1
+8;3;Make;Rhanyane;1;1;0;0;0;1;1;1;ELIM;10;4;1;2
+8;1;DIY;Paizinhodos Looks;0;0;0;0;0;0;0;0;RUIM;12;4;1;0
+8;2;CriaçãodeConteúdo;Paizinhodos Looks;0;0;0;0;1;0;1;0;DESIST;11;4;0;1
+8;1;DIY;Peter Poc;0;0;0;0;0;0;1;1;ELIM;12;4;1;0

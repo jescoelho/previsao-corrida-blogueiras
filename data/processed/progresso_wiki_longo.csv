@@ -1,0 +1,707 @@
+﻿temporada;participante;colocacao_wiki;episodio;prova;celula_wiki;resultado
+1;Renata Santti;1º Lugar(Vencedora);1;Foto;BOM;BOM
+1;Renata Santti;1º Lugar(Vencedora);2;Night ofColaQuente;BOM;BOM
+1;Renata Santti;1º Lugar(Vencedora);3;PubliSecrets;FLOP;FLOP
+1;Renata Santti;1º Lugar(Vencedora);4;Make;FLOP;FLOP
+1;Renata Santti;1º Lugar(Vencedora);5;Comunicação;FINALISTA;FINALISTA
+1;Renata Santti;1º Lugar(Vencedora);6;Final;VENCEDORA;FORA_DO_JOGO
+1;Vitória Régia;2º Lugar(Vice-Campeã);1;Foto;RUIM;RUIM
+1;Vitória Régia;2º Lugar(Vice-Campeã);2;Night ofColaQuente;RUIM;RUIM
+1;Vitória Régia;2º Lugar(Vice-Campeã);3;PubliSecrets;VENCEU;VENCEU
+1;Vitória Régia;2º Lugar(Vice-Campeã);4;Make;VENCEU;VENCEU
+1;Vitória Régia;2º Lugar(Vice-Campeã);5;Comunicação;FINALISTA;FINALISTA
+1;Vitória Régia;2º Lugar(Vice-Campeã);6;Final;VICECAMPEÃ;FORA_DO_JOGO
+1;Ju Barbosa;3º Lugar(MissSimpatia);1;Foto;VENCEU;VENCEU
+1;Ju Barbosa;3º Lugar(MissSimpatia);2;Night ofColaQuente;VENCEU;VENCEU
+1;Ju Barbosa;3º Lugar(MissSimpatia);3;PubliSecrets;BOM;BOM
+1;Ju Barbosa;3º Lugar(MissSimpatia);4;Make;ELIM;ELIM
+1;Ju Barbosa;3º Lugar(MissSimpatia);5;Comunicação;;FORA_DO_JOGO
+1;Ju Barbosa;3º Lugar(MissSimpatia);6;Final;MISSSIMP;FORA_DO_JOGO
+1;Mariana Soeiro;4º Lugar;1;Foto;BOM;BOM
+1;Mariana Soeiro;4º Lugar;2;Night ofColaQuente;FLOP;FLOP
+1;Mariana Soeiro;4º Lugar;3;PubliSecrets;ELIM;ELIM
+1;Mariana Soeiro;4º Lugar;4;Make;;FORA_DO_JOGO
+1;Mariana Soeiro;4º Lugar;5;Comunicação;Convidada;FORA_DO_JOGO
+1;Mariana Soeiro;4º Lugar;6;Final;;FORA_DO_JOGO
+1;Mhanuela com H;5º Lugar;1;Foto;FLOP;FLOP
+1;Mhanuela com H;5º Lugar;2;Night ofColaQuente;ELIM;ELIM
+1;Mhanuela com H;5º Lugar;3;PubliSecrets;;FORA_DO_JOGO
+1;Mhanuela com H;5º Lugar;4;Make;Convidada;FORA_DO_JOGO
+1;Mhanuela com H;5º Lugar;5;Comunicação;;FORA_DO_JOGO
+1;Mhanuela com H;5º Lugar;6;Final;;FORA_DO_JOGO
+1;Francine Souza;6º Lugar;1;Foto;ELIM;ELIM
+1;Francine Souza;6º Lugar;2;Night ofColaQuente;;FORA_DO_JOGO
+1;Francine Souza;6º Lugar;3;PubliSecrets;Convidada;FORA_DO_JOGO
+1;Francine Souza;6º Lugar;4;Make;;FORA_DO_JOGO
+1;Francine Souza;6º Lugar;5;Comunicação;;FORA_DO_JOGO
+1;Francine Souza;6º Lugar;6;Final;;FORA_DO_JOGO
+2;Kenya Borges;1º Lugar(Vencedora);1;Criação de Conteúdo;RUIM;RUIM
+2;Kenya Borges;1º Lugar(Vencedora);2;Publi Secrets;FLOP;FLOP
+2;Kenya Borges;1º Lugar(Vencedora);3;Night of Cola Quente;BOM;BOM
+2;Kenya Borges;1º Lugar(Vencedora);4;Fotografia;RUIM;RUIM
+2;Kenya Borges;1º Lugar(Vencedora);5;DIY;VENCEU;VENCEU
+2;Kenya Borges;1º Lugar(Vencedora);6;Make;VENCEU;VENCEU
+2;Kenya Borges;1º Lugar(Vencedora);7;Comunicação;BOM;BOM
+2;Kenya Borges;1º Lugar(Vencedora);8;Final;VENCEDORA;FORA_DO_JOGO
+2;Palloma Tamirys;2º Lugar(Vice-Campeã);1;Criação de Conteúdo;BOMTIME;BOM
+2;Palloma Tamirys;2º Lugar(Vice-Campeã);2;Publi Secrets;BOM;BOM
+2;Palloma Tamirys;2º Lugar(Vice-Campeã);3;Night of Cola Quente;BOM;BOM
+2;Palloma Tamirys;2º Lugar(Vice-Campeã);4;Fotografia;BOM;BOM
+2;Palloma Tamirys;2º Lugar(Vice-Campeã);5;DIY;FLOP;FLOP
+2;Palloma Tamirys;2º Lugar(Vice-Campeã);6;Make;FLOP;FLOP
+2;Palloma Tamirys;2º Lugar(Vice-Campeã);7;Comunicação;VENCEU;VENCEU
+2;Palloma Tamirys;2º Lugar(Vice-Campeã);8;Final;VICECAMPEÃ;FORA_DO_JOGO
+2;Tabatha Cuzziol;3º Lugar;1;Criação de Conteúdo;BOMTIME;BOM
+2;Tabatha Cuzziol;3º Lugar;2;Publi Secrets;VENCEU;VENCEU
+2;Tabatha Cuzziol;3º Lugar;3;Night of Cola Quente;RUIM;RUIM
+2;Tabatha Cuzziol;3º Lugar;4;Fotografia;VENCEU;VENCEU
+2;Tabatha Cuzziol;3º Lugar;5;DIY;BOM;BOM
+2;Tabatha Cuzziol;3º Lugar;6;Make;ELIM;ELIM
+2;Tabatha Cuzziol;3º Lugar;7;Comunicação;;FORA_DO_JOGO
+2;Tabatha Cuzziol;3º Lugar;8;Final;Convidada;FORA_DO_JOGO
+2;Ego Oliver;4º Lugar;1;Criação de Conteúdo;RUIM;RUIM
+2;Ego Oliver;4º Lugar;2;Publi Secrets;SALVO;SALVA
+2;Ego Oliver;4º Lugar;3;Night of Cola Quente;VENCEU;VENCEU
+2;Ego Oliver;4º Lugar;4;Fotografia;FLOP;FLOP
+2;Ego Oliver;4º Lugar;5;DIY;ELIM;ELIM
+2;Ego Oliver;4º Lugar;6;Make;;FORA_DO_JOGO
+2;Ego Oliver;4º Lugar;7;Comunicação;Convidado;FORA_DO_JOGO
+2;Ego Oliver;4º Lugar;8;Final;;FORA_DO_JOGO
+2;Vini Freire;5º Lugar(MissSimpatia);1;Criação de Conteúdo;FLOP;FLOP
+2;Vini Freire;5º Lugar(MissSimpatia);2;Publi Secrets;BOM;BOM
+2;Vini Freire;5º Lugar(MissSimpatia);3;Night of Cola Quente;FLOP;FLOP
+2;Vini Freire;5º Lugar(MissSimpatia);4;Fotografia;ELIM;ELIM
+2;Vini Freire;5º Lugar(MissSimpatia);5;DIY;;FORA_DO_JOGO
+2;Vini Freire;5º Lugar(MissSimpatia);6;Make;MISSSIMP;FORA_DO_JOGO
+2;Vini Freire;5º Lugar(MissSimpatia);7;Comunicação;;FORA_DO_JOGO
+2;Vini Freire;5º Lugar(MissSimpatia);8;Final;;FORA_DO_JOGO
+2;Juliana Haendchen;6º Lugar;1;Criação de Conteúdo;BOMTIME;BOM
+2;Juliana Haendchen;6º Lugar;2;Publi Secrets;RUIM;RUIM
+2;Juliana Haendchen;6º Lugar;3;Night of Cola Quente;ELIM;ELIM
+2;Juliana Haendchen;6º Lugar;4;Fotografia;;FORA_DO_JOGO
+2;Juliana Haendchen;6º Lugar;5;DIY;Convidada;FORA_DO_JOGO
+2;Juliana Haendchen;6º Lugar;6;Make;;FORA_DO_JOGO
+2;Juliana Haendchen;6º Lugar;7;Comunicação;;FORA_DO_JOGO
+2;Juliana Haendchen;6º Lugar;8;Final;;FORA_DO_JOGO
+2;Lea Muller;7º Lugar;1;Criação de Conteúdo;VENCEU;VENCEU
+2;Lea Muller;7º Lugar;2;Publi Secrets;ELIM;ELIM
+2;Lea Muller;7º Lugar;3;Night of Cola Quente;;FORA_DO_JOGO
+2;Lea Muller;7º Lugar;4;Fotografia;Convidada;FORA_DO_JOGO
+2;Lea Muller;7º Lugar;5;DIY;;FORA_DO_JOGO
+2;Lea Muller;7º Lugar;6;Make;;FORA_DO_JOGO
+2;Lea Muller;7º Lugar;7;Comunicação;;FORA_DO_JOGO
+2;Lea Muller;7º Lugar;8;Final;;FORA_DO_JOGO
+2;Andressah Catty;8º Lugar;1;Criação de Conteúdo;ELIM;ELIM
+2;Andressah Catty;8º Lugar;2;Publi Secrets;;FORA_DO_JOGO
+2;Andressah Catty;8º Lugar;3;Night of Cola Quente;Convidada;FORA_DO_JOGO
+2;Andressah Catty;8º Lugar;4;Fotografia;;FORA_DO_JOGO
+2;Andressah Catty;8º Lugar;5;DIY;;FORA_DO_JOGO
+2;Andressah Catty;8º Lugar;6;Make;;FORA_DO_JOGO
+2;Andressah Catty;8º Lugar;7;Comunicação;;FORA_DO_JOGO
+2;Andressah Catty;8º Lugar;8;Final;;FORA_DO_JOGO
+3;Lidyanne Bergman;1º Lugar(Vencedora);1;CriaçãodeConteúdo;SALVA;SALVA
+3;Lidyanne Bergman;1º Lugar(Vencedora);2;Make;RUIM;RUIM
+3;Lidyanne Bergman;1º Lugar(Vencedora);3;CriaçãodeConteúdo;FLOP;FLOP
+3;Lidyanne Bergman;1º Lugar(Vencedora);4;Nightof ColaQuente;BOM;BOM
+3;Lidyanne Bergman;1º Lugar(Vencedora);5;CriaçãodeConteúdo;BOM;BOM
+3;Lidyanne Bergman;1º Lugar(Vencedora);6;Foto;RUIM;RUIM
+3;Lidyanne Bergman;1º Lugar(Vencedora);7;PubliSecrets;VENCEU;VENCEU
+3;Lidyanne Bergman;1º Lugar(Vencedora);8;Maquia e Fala;VENCEU;VENCEU
+3;Lidyanne Bergman;1º Lugar(Vencedora);9;Final;VENCEDORA;FORA_DO_JOGO
+3;Nathália Mattis;2º Lugar(Vice-Campeã);1;CriaçãodeConteúdo;SALVA;SALVA
+3;Nathália Mattis;2º Lugar(Vice-Campeã);2;Make;VENCEU;VENCEU
+3;Nathália Mattis;2º Lugar(Vice-Campeã);3;CriaçãodeConteúdo;FLOP;FLOP
+3;Nathália Mattis;2º Lugar(Vice-Campeã);4;Nightof ColaQuente;BOM;BOM
+3;Nathália Mattis;2º Lugar(Vice-Campeã);5;CriaçãodeConteúdo;FLOP;FLOP
+3;Nathália Mattis;2º Lugar(Vice-Campeã);6;Foto;FLOP;FLOP
+3;Nathália Mattis;2º Lugar(Vice-Campeã);7;PubliSecrets;BOM;BOM
+3;Nathália Mattis;2º Lugar(Vice-Campeã);8;Maquia e Fala;BOM;BOM
+3;Nathália Mattis;2º Lugar(Vice-Campeã);9;Final;VICECAMPEÃ;FORA_DO_JOGO
+3;Paloma Barbiezinha;3º Lugar;1;CriaçãodeConteúdo;BOMTIME;BOM
+3;Paloma Barbiezinha;3º Lugar;2;Make;FLOP;FLOP
+3;Paloma Barbiezinha;3º Lugar;3;CriaçãodeConteúdo;FLOP;FLOP
+3;Paloma Barbiezinha;3º Lugar;4;Nightof ColaQuente;FLOP;FLOP
+3;Paloma Barbiezinha;3º Lugar;5;CriaçãodeConteúdo;FLOP;FLOP
+3;Paloma Barbiezinha;3º Lugar;6;Foto;VENCEU;VENCEU
+3;Paloma Barbiezinha;3º Lugar;7;PubliSecrets;FLOP;FLOP
+3;Paloma Barbiezinha;3º Lugar;8;Maquia e Fala;ELIM;ELIM
+3;Paloma Barbiezinha;3º Lugar;9;Final;Convidada;FORA_DO_JOGO
+3;Weel Silva;4º Lugar(Miss Simpatia);1;CriaçãodeConteúdo;RUIM;RUIM
+3;Weel Silva;4º Lugar(Miss Simpatia);2;Make;BOM;BOM
+3;Weel Silva;4º Lugar(Miss Simpatia);3;CriaçãodeConteúdo;FLOP;FLOP
+3;Weel Silva;4º Lugar(Miss Simpatia);4;Nightof ColaQuente;SALVO;SALVA
+3;Weel Silva;4º Lugar(Miss Simpatia);5;CriaçãodeConteúdo;VENCEUVenceuo MiniDesafio;VENCEU
+3;Weel Silva;4º Lugar(Miss Simpatia);6;Foto;BOM;BOM
+3;Weel Silva;4º Lugar(Miss Simpatia);7;PubliSecrets;ELIM;ELIM
+3;Weel Silva;4º Lugar(Miss Simpatia);8;Maquia e Fala;;FORA_DO_JOGO
+3;Weel Silva;4º Lugar(Miss Simpatia);9;Final;MISSSIMP;FORA_DO_JOGO
+3;Luna Scarlett;5º Lugar;1;CriaçãodeConteúdo;BOMTIME;BOM
+3;Luna Scarlett;5º Lugar;2;Make;RUIM;RUIM
+3;Luna Scarlett;5º Lugar;3;CriaçãodeConteúdo;FLOP;FLOP
+3;Luna Scarlett;5º Lugar;4;Nightof ColaQuente;VENCEU;VENCEU
+3;Luna Scarlett;5º Lugar;5;CriaçãodeConteúdo;FLOP;FLOP
+3;Luna Scarlett;5º Lugar;6;Foto;ELIM;ELIM
+3;Luna Scarlett;5º Lugar;7;PubliSecrets;;FORA_DO_JOGO
+3;Luna Scarlett;5º Lugar;8;Maquia e Fala;Convidada;FORA_DO_JOGO
+3;Luna Scarlett;5º Lugar;9;Final;;FORA_DO_JOGO
+3;Gabriel Jordan;6º Lugar;1;CriaçãodeConteúdo;FLOPLider doTime;FLOP
+3;Gabriel Jordan;6º Lugar;2;Make;BOM;BOM
+3;Gabriel Jordan;6º Lugar;3;CriaçãodeConteúdo;FLOP;FLOP
+3;Gabriel Jordan;6º Lugar;4;Nightof ColaQuente;RUIM;RUIM
+3;Gabriel Jordan;6º Lugar;5;CriaçãodeConteúdo;ELIM;ELIM
+3;Gabriel Jordan;6º Lugar;6;Foto;;FORA_DO_JOGO
+3;Gabriel Jordan;6º Lugar;7;PubliSecrets;Convidado;FORA_DO_JOGO
+3;Gabriel Jordan;6º Lugar;8;Maquia e Fala;;FORA_DO_JOGO
+3;Gabriel Jordan;6º Lugar;9;Final;;FORA_DO_JOGO
+3;Jéssica Brazil;7º Lugar;1;CriaçãodeConteúdo;VENCEULider doTime;VENCEU
+3;Jéssica Brazil;7º Lugar;2;Make;SALVA;SALVA
+3;Jéssica Brazil;7º Lugar;3;CriaçãodeConteúdo;FLOP;FLOP
+3;Jéssica Brazil;7º Lugar;4;Nightof ColaQuente;ELIM;ELIM
+3;Jéssica Brazil;7º Lugar;5;CriaçãodeConteúdo;;FORA_DO_JOGO
+3;Jéssica Brazil;7º Lugar;6;Foto;Convidada;FORA_DO_JOGO
+3;Jéssica Brazil;7º Lugar;7;PubliSecrets;;FORA_DO_JOGO
+3;Jéssica Brazil;7º Lugar;8;Maquia e Fala;;FORA_DO_JOGO
+3;Jéssica Brazil;7º Lugar;9;Final;;FORA_DO_JOGO
+3;Jade Kotek;8º Lugar;1;CriaçãodeConteúdo;BOMTIME;BOM
+3;Jade Kotek;8º Lugar;2;Make;BOM;BOM
+3;Jade Kotek;8º Lugar;3;CriaçãodeConteúdo;ELIMVENCEU;ELIM
+3;Jade Kotek;8º Lugar;4;Nightof ColaQuente;;FORA_DO_JOGO
+3;Jade Kotek;8º Lugar;5;CriaçãodeConteúdo;Convidada;FORA_DO_JOGO
+3;Jade Kotek;8º Lugar;6;Foto;;FORA_DO_JOGO
+3;Jade Kotek;8º Lugar;7;PubliSecrets;;FORA_DO_JOGO
+3;Jade Kotek;8º Lugar;8;Maquia e Fala;;FORA_DO_JOGO
+3;Jade Kotek;8º Lugar;9;Final;;FORA_DO_JOGO
+3;Lye;9º Lugar;1;CriaçãodeConteúdo;BOMTIME;BOM
+3;Lye;9º Lugar;2;Make;ELIM;ELIM
+3;Lye;9º Lugar;3;CriaçãodeConteúdo;;FORA_DO_JOGO
+3;Lye;9º Lugar;4;Nightof ColaQuente;Convidada;FORA_DO_JOGO
+3;Lye;9º Lugar;5;CriaçãodeConteúdo;;FORA_DO_JOGO
+3;Lye;9º Lugar;6;Foto;;FORA_DO_JOGO
+3;Lye;9º Lugar;7;PubliSecrets;;FORA_DO_JOGO
+3;Lye;9º Lugar;8;Maquia e Fala;;FORA_DO_JOGO
+3;Lye;9º Lugar;9;Final;;FORA_DO_JOGO
+3;Duds Daher;10º Lugar;1;CriaçãodeConteúdo;ELIM;ELIM
+3;Duds Daher;10º Lugar;2;Make;;FORA_DO_JOGO
+3;Duds Daher;10º Lugar;3;CriaçãodeConteúdo;Convidada;FORA_DO_JOGO
+3;Duds Daher;10º Lugar;4;Nightof ColaQuente;;FORA_DO_JOGO
+3;Duds Daher;10º Lugar;5;CriaçãodeConteúdo;;FORA_DO_JOGO
+3;Duds Daher;10º Lugar;6;Foto;;FORA_DO_JOGO
+3;Duds Daher;10º Lugar;7;PubliSecrets;;FORA_DO_JOGO
+3;Duds Daher;10º Lugar;8;Maquia e Fala;;FORA_DO_JOGO
+3;Duds Daher;10º Lugar;9;Final;;FORA_DO_JOGO
+4;Elay Oliv;1º Lugar(Vencedora);1;CriaçãodeConteúdo;SALVA;SALVA
+4;Elay Oliv;1º Lugar(Vencedora);2;Upcycling;BOM;BOM
+4;Elay Oliv;1º Lugar(Vencedora);3;Make;SALVA;SALVA
+4;Elay Oliv;1º Lugar(Vencedora);4;Nightof ColaQuente;SALVA;SALVA
+4;Elay Oliv;1º Lugar(Vencedora);5;PubliSecrets;SALVA;SALVA
+4;Elay Oliv;1º Lugar(Vencedora);6;Videocast;FLOP;FLOP
+4;Elay Oliv;1º Lugar(Vencedora);7;Foto;VENCEU;VENCEU
+4;Elay Oliv;1º Lugar(Vencedora);8;Maquiae Fala;VENCEU;VENCEU
+4;Elay Oliv;1º Lugar(Vencedora);9;Final;VENCEDORA;FORA_DO_JOGO
+4;Jahde Borg;2º Lugar(Vice-Campeã);1;CriaçãodeConteúdo;VENCEU;VENCEU
+4;Jahde Borg;2º Lugar(Vice-Campeã);2;Upcycling;VENCEU;VENCEU
+4;Jahde Borg;2º Lugar(Vice-Campeã);3;Make;SALVA;SALVA
+4;Jahde Borg;2º Lugar(Vice-Campeã);4;Nightof ColaQuente;FLOP;FLOP
+4;Jahde Borg;2º Lugar(Vice-Campeã);5;PubliSecrets;BOM;BOM
+4;Jahde Borg;2º Lugar(Vice-Campeã);6;Videocast;FLOP;FLOP
+4;Jahde Borg;2º Lugar(Vice-Campeã);7;Foto;RUIM;RUIM
+4;Jahde Borg;2º Lugar(Vice-Campeã);8;Maquiae Fala;BOM;BOM
+4;Jahde Borg;2º Lugar(Vice-Campeã);9;Final;VICECAMPEÃ;FORA_DO_JOGO
+4;Erick Neto;3º Lugar;1;CriaçãodeConteúdo;SALVOLider doTime;SALVA
+4;Erick Neto;3º Lugar;2;Upcycling;BOM;BOM
+4;Erick Neto;3º Lugar;3;Make;VENCEU;VENCEU
+4;Erick Neto;3º Lugar;4;Nightof ColaQuente;BOM;BOM
+4;Erick Neto;3º Lugar;5;PubliSecrets;FLOP;FLOP
+4;Erick Neto;3º Lugar;6;Videocast;VENCEU;VENCEU
+4;Erick Neto;3º Lugar;7;Foto;BOM;BOM
+4;Erick Neto;3º Lugar;8;Maquiae Fala;BOM;BOM
+4;Erick Neto;3º Lugar;9;Final;TERCEIROLUGAR;FORA_DO_JOGO
+4;DaCota Monteiro;4º Lugar;1;CriaçãodeConteúdo;FLOPLider doTime;FLOP
+4;DaCota Monteiro;4º Lugar;2;Upcycling;SALVA;SALVA
+4;DaCota Monteiro;4º Lugar;3;Make;VENCEU;VENCEU
+4;DaCota Monteiro;4º Lugar;4;Nightof ColaQuente;VENCEU;VENCEU
+4;DaCota Monteiro;4º Lugar;5;PubliSecrets;VENCEU;VENCEU
+4;DaCota Monteiro;4º Lugar;6;Videocast;BOM;BOM
+4;DaCota Monteiro;4º Lugar;7;Foto;FLOP;FLOP
+4;DaCota Monteiro;4º Lugar;8;Maquiae Fala;ELIM;ELIM
+4;DaCota Monteiro;4º Lugar;9;Final;Convidada;FORA_DO_JOGO
+4;Rafa Mello;5º Lugar;1;CriaçãodeConteúdo;SALVO;SALVA
+4;Rafa Mello;5º Lugar;2;Upcycling;SALVO;SALVA
+4;Rafa Mello;5º Lugar;3;Make;FLOP;FLOP
+4;Rafa Mello;5º Lugar;4;Nightof ColaQuente;FLOP;FLOP
+4;Rafa Mello;5º Lugar;5;PubliSecrets;RUIM;RUIM
+4;Rafa Mello;5º Lugar;6;Videocast;SALVO;SALVA
+4;Rafa Mello;5º Lugar;7;Foto;ELIM;ELIM
+4;Rafa Mello;5º Lugar;8;Maquiae Fala;;FORA_DO_JOGO
+4;Rafa Mello;5º Lugar;9;Final;Convidado;FORA_DO_JOGO
+4;Paula Renata;6º Lugar;1;CriaçãodeConteúdo;VENCEULider doTime;VENCEU
+4;Paula Renata;6º Lugar;2;Upcycling;SALVA;SALVA
+4;Paula Renata;6º Lugar;3;Make;RUIM;RUIM
+4;Paula Renata;6º Lugar;4;Nightof ColaQuente;BOM;BOM
+4;Paula Renata;6º Lugar;5;PubliSecrets;ELIM;ELIM
+4;Paula Renata;6º Lugar;6;Videocast;;FORA_DO_JOGO
+4;Paula Renata;6º Lugar;7;Foto;Convidada;FORA_DO_JOGO
+4;Paula Renata;6º Lugar;8;Maquiae Fala;;FORA_DO_JOGO
+4;Paula Renata;6º Lugar;9;Final;;FORA_DO_JOGO
+4;Cris Wraase;7º Lugar;1;CriaçãodeConteúdo;VENCEU;VENCEU
+4;Cris Wraase;7º Lugar;2;Upcycling;RUIM;RUIM
+4;Cris Wraase;7º Lugar;3;Make;SALVO;SALVA
+4;Cris Wraase;7º Lugar;4;Nightof ColaQuente;ELIM;ELIM
+4;Cris Wraase;7º Lugar;5;PubliSecrets;;FORA_DO_JOGO
+4;Cris Wraase;7º Lugar;6;Videocast;Convidado;FORA_DO_JOGO
+4;Cris Wraase;7º Lugar;7;Foto;;FORA_DO_JOGO
+4;Cris Wraase;7º Lugar;8;Maquiae Fala;;FORA_DO_JOGO
+4;Cris Wraase;7º Lugar;9;Final;;FORA_DO_JOGO
+4;Isabela Borges;8º Lugar;1;CriaçãodeConteúdo;RUIM;RUIM
+4;Isabela Borges;8º Lugar;2;Upcycling;FLOP;FLOP
+4;Isabela Borges;8º Lugar;3;Make;ELIM;ELIM
+4;Isabela Borges;8º Lugar;4;Nightof ColaQuente;;FORA_DO_JOGO
+4;Isabela Borges;8º Lugar;5;PubliSecrets;Convidada;FORA_DO_JOGO
+4;Isabela Borges;8º Lugar;6;Videocast;;FORA_DO_JOGO
+4;Isabela Borges;8º Lugar;7;Foto;;FORA_DO_JOGO
+4;Isabela Borges;8º Lugar;8;Maquiae Fala;;FORA_DO_JOGO
+4;Isabela Borges;8º Lugar;9;Final;;FORA_DO_JOGO
+4;Hillary;9º Lugar(Miss Simpatia);1;CriaçãodeConteúdo;FLOP;FLOP
+4;Hillary;9º Lugar(Miss Simpatia);2;Upcycling;ELIM;ELIM
+4;Hillary;9º Lugar(Miss Simpatia);3;Make;;FORA_DO_JOGO
+4;Hillary;9º Lugar(Miss Simpatia);4;Nightof ColaQuente;MISSSIMP;FORA_DO_JOGO
+4;Hillary;9º Lugar(Miss Simpatia);5;PubliSecrets;;FORA_DO_JOGO
+4;Hillary;9º Lugar(Miss Simpatia);6;Videocast;;FORA_DO_JOGO
+4;Hillary;9º Lugar(Miss Simpatia);7;Foto;;FORA_DO_JOGO
+4;Hillary;9º Lugar(Miss Simpatia);8;Maquiae Fala;;FORA_DO_JOGO
+4;Hillary;9º Lugar(Miss Simpatia);9;Final;;FORA_DO_JOGO
+4;Elu Almeida;10º Lugar;1;CriaçãodeConteúdo;ELIM;ELIM
+4;Elu Almeida;10º Lugar;2;Upcycling;;FORA_DO_JOGO
+4;Elu Almeida;10º Lugar;3;Make;Convidada;FORA_DO_JOGO
+4;Elu Almeida;10º Lugar;4;Nightof ColaQuente;;FORA_DO_JOGO
+4;Elu Almeida;10º Lugar;5;PubliSecrets;;FORA_DO_JOGO
+4;Elu Almeida;10º Lugar;6;Videocast;;FORA_DO_JOGO
+4;Elu Almeida;10º Lugar;7;Foto;;FORA_DO_JOGO
+4;Elu Almeida;10º Lugar;8;Maquiae Fala;;FORA_DO_JOGO
+4;Elu Almeida;10º Lugar;9;Final;;FORA_DO_JOGO
+5;Huylson;1º Lugar(Vencedor);1;CriaçãodeConteúdo;SALVO;SALVA
+5;Huylson;1º Lugar(Vencedor);2;Make;VENCEU;VENCEU
+5;Huylson;1º Lugar(Vencedor);3;PubliSecrets;FLOP;FLOP
+5;Huylson;1º Lugar(Vencedor);4;Nightof ColaQuente;BOM;BOM
+5;Huylson;1º Lugar(Vencedor);5;Podcast;SALVO;SALVA
+5;Huylson;1º Lugar(Vencedor);6;DIY;BOM;BOM
+5;Huylson;1º Lugar(Vencedor);7;Paredão;FLOP;FLOP
+5;Huylson;1º Lugar(Vencedor);8;Maratona;SALVO(Desafio 3);SALVA
+5;Huylson;1º Lugar(Vencedor);9;Maquiae Fala;FINALISTA;FINALISTA
+5;Huylson;1º Lugar(Vencedor);10;Final;VENCEDOR;FORA_DO_JOGO
+5;Barbit;2º Lugar(Vice-Campeã);1;CriaçãodeConteúdo;SALVA;SALVA
+5;Barbit;2º Lugar(Vice-Campeã);2;Make;SALVA;SALVA
+5;Barbit;2º Lugar(Vice-Campeã);3;PubliSecrets;BOM;BOM
+5;Barbit;2º Lugar(Vice-Campeã);4;Nightof ColaQuente;SALVA;SALVA
+5;Barbit;2º Lugar(Vice-Campeã);5;Podcast;BOM;BOM
+5;Barbit;2º Lugar(Vice-Campeã);6;DIY;FLOP;FLOP
+5;Barbit;2º Lugar(Vice-Campeã);7;Paredão;FLOP;FLOP
+5;Barbit;2º Lugar(Vice-Campeã);8;Maratona;SALVA(Desafio 2);SALVA
+5;Barbit;2º Lugar(Vice-Campeã);9;Maquiae Fala;FINALISTA;FINALISTA
+5;Barbit;2º Lugar(Vice-Campeã);10;Final;VICECAMPEÃ;FORA_DO_JOGO
+5;Ive Gotts;3º Lugar;1;CriaçãodeConteúdo;SALVALider doTime;SALVA
+5;Ive Gotts;3º Lugar;2;Make;RUIM;RUIM
+5;Ive Gotts;3º Lugar;3;PubliSecrets;VENCEU;VENCEU
+5;Ive Gotts;3º Lugar;4;Nightof ColaQuente;FLOP;FLOP
+5;Ive Gotts;3º Lugar;5;Podcast;VENCEU;VENCEU
+5;Ive Gotts;3º Lugar;6;DIY;RUIM;RUIM
+5;Ive Gotts;3º Lugar;7;Paredão;VENCEU;VENCEU
+5;Ive Gotts;3º Lugar;8;Maratona;SALVA(Desafio 1);SALVA
+5;Ive Gotts;3º Lugar;9;Maquiae Fala;FINALISTA;FINALISTA
+5;Ive Gotts;3º Lugar;10;Final;TERCEIROLUGAR;FORA_DO_JOGO
+5;Alyssah Hernandez;4º Lugar;1;CriaçãodeConteúdo;SALVA;SALVA
+5;Alyssah Hernandez;4º Lugar;2;Make;FLOP;FLOP
+5;Alyssah Hernandez;4º Lugar;3;PubliSecrets;BOM;BOM
+5;Alyssah Hernandez;4º Lugar;4;Nightof ColaQuente;SALVA;SALVA
+5;Alyssah Hernandez;4º Lugar;5;Podcast;SALVA;SALVA
+5;Alyssah Hernandez;4º Lugar;6;DIY;VENCEU;VENCEU
+5;Alyssah Hernandez;4º Lugar;7;Paredão;VENCEU;VENCEU
+5;Alyssah Hernandez;4º Lugar;8;Maratona;SALVA(Desafio 4);SALVA
+5;Alyssah Hernandez;4º Lugar;9;Maquiae Fala;FINALISTA;FINALISTA
+5;Alyssah Hernandez;4º Lugar;10;Final;QUARTOLUGAR;FORA_DO_JOGO
+5;Luna Hengel;5º Lugar;1;CriaçãodeConteúdo;FLOPLider doTime;FLOP
+5;Luna Hengel;5º Lugar;2;Make;FLOP;FLOP
+5;Luna Hengel;5º Lugar;3;PubliSecrets;BOM;BOM
+5;Luna Hengel;5º Lugar;4;Nightof ColaQuente;RUIM;RUIM
+5;Luna Hengel;5º Lugar;5;Podcast;RUIM;RUIM
+5;Luna Hengel;5º Lugar;6;DIY;SALVA;SALVA
+5;Luna Hengel;5º Lugar;7;Paredão;FLOP;FLOP
+5;Luna Hengel;5º Lugar;8;Maratona;ELIM;ELIM
+5;Luna Hengel;5º Lugar;9;Maquiae Fala;;FORA_DO_JOGO
+5;Luna Hengel;5º Lugar;10;Final;Convidada;FORA_DO_JOGO
+5;Ella;6º Lugar(Miss Simpatia);1;CriaçãodeConteúdo;SALVA;SALVA
+5;Ella;6º Lugar(Miss Simpatia);2;Make;BOM;BOM
+5;Ella;6º Lugar(Miss Simpatia);3;PubliSecrets;RUIM;RUIM
+5;Ella;6º Lugar(Miss Simpatia);4;Nightof ColaQuente;VENCEU;VENCEU
+5;Ella;6º Lugar(Miss Simpatia);5;Podcast;BOM;BOM
+5;Ella;6º Lugar(Miss Simpatia);6;DIY;SALVA;SALVA
+5;Ella;6º Lugar(Miss Simpatia);7;Paredão;ELIM;ELIM
+5;Ella;6º Lugar(Miss Simpatia);8;Maratona;;FORA_DO_JOGO
+5;Ella;6º Lugar(Miss Simpatia);9;Maquiae Fala;MISSSIMP;FORA_DO_JOGO
+5;Ella;6º Lugar(Miss Simpatia);10;Final;;FORA_DO_JOGO
+5;Dizaster;7º Lugar;1;CriaçãodeConteúdo;SALVO;SALVA
+5;Dizaster;7º Lugar;2;Make;SALVO;SALVA
+5;Dizaster;7º Lugar;3;PubliSecrets;SALVO;SALVA
+5;Dizaster;7º Lugar;4;Nightof ColaQuente;FLOP;FLOP
+5;Dizaster;7º Lugar;5;Podcast;FLOP;FLOP
+5;Dizaster;7º Lugar;6;DIY;ELIM;ELIM
+5;Dizaster;7º Lugar;7;Paredão;;FORA_DO_JOGO
+5;Dizaster;7º Lugar;8;Maratona;Convidado;FORA_DO_JOGO
+5;Dizaster;7º Lugar;9;Maquiae Fala;;FORA_DO_JOGO
+5;Dizaster;7º Lugar;10;Final;;FORA_DO_JOGO
+5;Leone Dantas;8º Lugar;1;CriaçãodeConteúdo;FLOP;FLOP
+5;Leone Dantas;8º Lugar;2;Make;BOM;BOM
+5;Leone Dantas;8º Lugar;3;PubliSecrets;FLOP;FLOP
+5;Leone Dantas;8º Lugar;4;Nightof ColaQuente;SALVO;SALVA
+5;Leone Dantas;8º Lugar;5;Podcast;ELIM;ELIM
+5;Leone Dantas;8º Lugar;6;DIY;;FORA_DO_JOGO
+5;Leone Dantas;8º Lugar;7;Paredão;Convidado;FORA_DO_JOGO
+5;Leone Dantas;8º Lugar;8;Maratona;;FORA_DO_JOGO
+5;Leone Dantas;8º Lugar;9;Maquiae Fala;;FORA_DO_JOGO
+5;Leone Dantas;8º Lugar;10;Final;;FORA_DO_JOGO
+5;Wanessa Brazil;9º Lugar;1;CriaçãodeConteúdo;SALVALider doTime;SALVA
+5;Wanessa Brazil;9º Lugar;2;Make;BOM;BOM
+5;Wanessa Brazil;9º Lugar;3;PubliSecrets;SALVA;SALVA
+5;Wanessa Brazil;9º Lugar;4;Nightof ColaQuente;ELIM;ELIM
+5;Wanessa Brazil;9º Lugar;5;Podcast;;FORA_DO_JOGO
+5;Wanessa Brazil;9º Lugar;6;DIY;Convidada;FORA_DO_JOGO
+5;Wanessa Brazil;9º Lugar;7;Paredão;;FORA_DO_JOGO
+5;Wanessa Brazil;9º Lugar;8;Maratona;;FORA_DO_JOGO
+5;Wanessa Brazil;9º Lugar;9;Maquiae Fala;;FORA_DO_JOGO
+5;Wanessa Brazil;9º Lugar;10;Final;;FORA_DO_JOGO
+5;Felipe Sadrak;10º Lugar;1;CriaçãodeConteúdo;FLOP;FLOP
+5;Felipe Sadrak;10º Lugar;2;Make;SALVO;SALVA
+5;Felipe Sadrak;10º Lugar;3;PubliSecrets;ELIM;ELIM
+5;Felipe Sadrak;10º Lugar;4;Nightof ColaQuente;;FORA_DO_JOGO
+5;Felipe Sadrak;10º Lugar;5;Podcast;Convidado;FORA_DO_JOGO
+5;Felipe Sadrak;10º Lugar;6;DIY;;FORA_DO_JOGO
+5;Felipe Sadrak;10º Lugar;7;Paredão;;FORA_DO_JOGO
+5;Felipe Sadrak;10º Lugar;8;Maratona;;FORA_DO_JOGO
+5;Felipe Sadrak;10º Lugar;9;Maquiae Fala;;FORA_DO_JOGO
+5;Felipe Sadrak;10º Lugar;10;Final;;FORA_DO_JOGO
+5;Fada do Sonho;11º Lugar;1;CriaçãodeConteúdo;SALVA;SALVA
+5;Fada do Sonho;11º Lugar;2;Make;ELIM;ELIM
+5;Fada do Sonho;11º Lugar;3;PubliSecrets;;FORA_DO_JOGO
+5;Fada do Sonho;11º Lugar;4;Nightof ColaQuente;Convidada;FORA_DO_JOGO
+5;Fada do Sonho;11º Lugar;5;Podcast;;FORA_DO_JOGO
+5;Fada do Sonho;11º Lugar;6;DIY;;FORA_DO_JOGO
+5;Fada do Sonho;11º Lugar;7;Paredão;;FORA_DO_JOGO
+5;Fada do Sonho;11º Lugar;8;Maratona;;FORA_DO_JOGO
+5;Fada do Sonho;11º Lugar;9;Maquiae Fala;;FORA_DO_JOGO
+5;Fada do Sonho;11º Lugar;10;Final;;FORA_DO_JOGO
+5;Dezza;12º Lugar;1;CriaçãodeConteúdo;ELIM;ELIM
+5;Dezza;12º Lugar;2;Make;;FORA_DO_JOGO
+5;Dezza;12º Lugar;3;PubliSecrets;Convidada;FORA_DO_JOGO
+5;Dezza;12º Lugar;4;Nightof ColaQuente;;FORA_DO_JOGO
+5;Dezza;12º Lugar;5;Podcast;;FORA_DO_JOGO
+5;Dezza;12º Lugar;6;DIY;;FORA_DO_JOGO
+5;Dezza;12º Lugar;7;Paredão;;FORA_DO_JOGO
+5;Dezza;12º Lugar;8;Maratona;;FORA_DO_JOGO
+5;Dezza;12º Lugar;9;Maquiae Fala;;FORA_DO_JOGO
+5;Dezza;12º Lugar;10;Final;;FORA_DO_JOGO
+6;Palloma Tamirys;1º Lugar(Vencedora)(Orig. 7º/8º Lugar);1;CriaçãodeConteúdo;VENCEULider doTime;VENCEU
+6;Palloma Tamirys;1º Lugar(Vencedora)(Orig. 7º/8º Lugar);2;DIY;VENCEU;VENCEU
+6;Palloma Tamirys;1º Lugar(Vencedora)(Orig. 7º/8º Lugar);3;Comunic.;FLOP;FLOP
+6;Palloma Tamirys;1º Lugar(Vencedora)(Orig. 7º/8º Lugar);4;Make;FLOP;FLOP
+6;Palloma Tamirys;1º Lugar(Vencedora)(Orig. 7º/8º Lugar);5;Nightof ColaQuente;ELIM;ELIM
+6;Palloma Tamirys;1º Lugar(Vencedora)(Orig. 7º/8º Lugar);6;Repesc.;RTRN(VenceuDesafio 2);FORA_DO_JOGO
+6;Palloma Tamirys;1º Lugar(Vencedora)(Orig. 7º/8º Lugar);7;PubliSecrets;BOM;BOM
+6;Palloma Tamirys;1º Lugar(Vencedora)(Orig. 7º/8º Lugar);8;Paredão;FLOP;FLOP
+6;Palloma Tamirys;1º Lugar(Vencedora)(Orig. 7º/8º Lugar);9;Maratona;SALVA(Desafio 3);SALVA
+6;Palloma Tamirys;1º Lugar(Vencedora)(Orig. 7º/8º Lugar);10;React;FINALISTA;FINALISTA
+6;Palloma Tamirys;1º Lugar(Vencedora)(Orig. 7º/8º Lugar);11;Final;VENCEDORA;FORA_DO_JOGO
+6;DaCota Monteiro;2º Lugar(Vice-Campeã);1;CriaçãodeConteúdo;BOMTIME;BOM
+6;DaCota Monteiro;2º Lugar(Vice-Campeã);2;DIY;SALVA;SALVA
+6;DaCota Monteiro;2º Lugar(Vice-Campeã);3;Comunic.;SALVA;SALVA
+6;DaCota Monteiro;2º Lugar(Vice-Campeã);4;Make;BOM;BOM
+6;DaCota Monteiro;2º Lugar(Vice-Campeã);5;Nightof ColaQuente;BOM;BOM
+6;DaCota Monteiro;2º Lugar(Vice-Campeã);6;Repesc.;SALVA;SALVA
+6;DaCota Monteiro;2º Lugar(Vice-Campeã);7;PubliSecrets;FLOP;FLOP
+6;DaCota Monteiro;2º Lugar(Vice-Campeã);8;Paredão;VENCEU;VENCEU
+6;DaCota Monteiro;2º Lugar(Vice-Campeã);9;Maratona;SALVA(Desafio 4);SALVA
+6;DaCota Monteiro;2º Lugar(Vice-Campeã);10;React;FINALISTA;FINALISTA
+6;DaCota Monteiro;2º Lugar(Vice-Campeã);11;Final;VICECAMPEÃ;FORA_DO_JOGO
+6;Ju Barbosa;3º Lugar;1;CriaçãodeConteúdo;BOMTIME;BOM
+6;Ju Barbosa;3º Lugar;2;DIY;BOM;BOM
+6;Ju Barbosa;3º Lugar;3;Comunic.;FLOP;FLOP
+6;Ju Barbosa;3º Lugar;4;Make;BOM;BOM
+6;Ju Barbosa;3º Lugar;5;Nightof ColaQuente;VENCEU;VENCEU
+6;Ju Barbosa;3º Lugar;6;Repesc.;SALVA;SALVA
+6;Ju Barbosa;3º Lugar;7;PubliSecrets;SALVA;SALVA
+6;Ju Barbosa;3º Lugar;8;Paredão;VENCEU;VENCEU
+6;Ju Barbosa;3º Lugar;9;Maratona;SALVA(Desafio 2);SALVA
+6;Ju Barbosa;3º Lugar;10;React;FINALISTA;FINALISTA
+6;Ju Barbosa;3º Lugar;11;Final;TERCEIROLUGAR;FORA_DO_JOGO
+6;Nathália Mattis;4º Lugar;1;CriaçãodeConteúdo;SALVA;SALVA
+6;Nathália Mattis;4º Lugar;2;DIY;SALVA;SALVA
+6;Nathália Mattis;4º Lugar;3;Comunic.;BOM;BOM
+6;Nathália Mattis;4º Lugar;4;Make;VENCEU;VENCEU
+6;Nathália Mattis;4º Lugar;5;Nightof ColaQuente;FLOP;FLOP
+6;Nathália Mattis;4º Lugar;6;Repesc.;SALVA;SALVA
+6;Nathália Mattis;4º Lugar;7;PubliSecrets;FLOP;FLOP
+6;Nathália Mattis;4º Lugar;8;Paredão;FLOP;FLOP
+6;Nathália Mattis;4º Lugar;9;Maratona;SALVA(Desafio 1);SALVA
+6;Nathália Mattis;4º Lugar;10;React;ELIM;ELIM
+6;Nathália Mattis;4º Lugar;11;Final;Convidada;FORA_DO_JOGO
+6;Sarah Vika;5º Lugar;1;CriaçãodeConteúdo;FLOP;FLOP
+6;Sarah Vika;5º Lugar;2;DIY;BOM;BOM
+6;Sarah Vika;5º Lugar;3;Comunic.;SALVA;SALVA
+6;Sarah Vika;5º Lugar;4;Make;BOM;BOM
+6;Sarah Vika;5º Lugar;5;Nightof ColaQuente;BOM;BOM
+6;Sarah Vika;5º Lugar;6;Repesc.;SALVA;SALVA
+6;Sarah Vika;5º Lugar;7;PubliSecrets;SALVA;SALVA
+6;Sarah Vika;5º Lugar;8;Paredão;FLOP;FLOP
+6;Sarah Vika;5º Lugar;9;Maratona;ELIM;ELIM
+6;Sarah Vika;5º Lugar;10;React;;FORA_DO_JOGO
+6;Sarah Vika;5º Lugar;11;Final;Convidada;FORA_DO_JOGO
+6;Jahde Borg;6º Lugar;1;CriaçãodeConteúdo;SALVALider doTime;SALVA
+6;Jahde Borg;6º Lugar;2;DIY;FLOP;FLOP
+6;Jahde Borg;6º Lugar;3;Comunic.;FLOP;FLOP
+6;Jahde Borg;6º Lugar;4;Make;FLOP;FLOP
+6;Jahde Borg;6º Lugar;5;Nightof ColaQuente;FLOP;FLOP
+6;Jahde Borg;6º Lugar;6;Repesc.;SALVA;SALVA
+6;Jahde Borg;6º Lugar;7;PubliSecrets;VENCEU;VENCEU
+6;Jahde Borg;6º Lugar;8;Paredão;ELIM;ELIM
+6;Jahde Borg;6º Lugar;9;Maratona;;FORA_DO_JOGO
+6;Jahde Borg;6º Lugar;10;React;;FORA_DO_JOGO
+6;Jahde Borg;6º Lugar;11;Final;;FORA_DO_JOGO
+6;Weel Silva;7º Lugar;1;CriaçãodeConteúdo;BOMTIME;BOM
+6;Weel Silva;7º Lugar;2;DIY;BOM;BOM
+6;Weel Silva;7º Lugar;3;Comunic.;SALVO;SALVA
+6;Weel Silva;7º Lugar;4;Make;FLOP;FLOP
+6;Weel Silva;7º Lugar;5;Nightof ColaQuente;BOM;BOM
+6;Weel Silva;7º Lugar;6;Repesc.;SALVO;SALVA
+6;Weel Silva;7º Lugar;7;PubliSecrets;ELIM;ELIM
+6;Weel Silva;7º Lugar;8;Paredão;;FORA_DO_JOGO
+6;Weel Silva;7º Lugar;9;Maratona;Convidado;FORA_DO_JOGO
+6;Weel Silva;7º Lugar;10;React;;FORA_DO_JOGO
+6;Weel Silva;7º Lugar;11;Final;;FORA_DO_JOGO
+6;Felipe Sadrak;8º Lugar;1;CriaçãodeConteúdo;RUIM;RUIM
+6;Felipe Sadrak;8º Lugar;2;DIY;SALVO;SALVA
+6;Felipe Sadrak;8º Lugar;3;Comunic.;BOM;BOM
+6;Felipe Sadrak;8º Lugar;4;Make;SALVO;SALVA
+6;Felipe Sadrak;8º Lugar;5;Nightof ColaQuente;ELIM;ELIM
+6;Felipe Sadrak;8º Lugar;6;Repesc.;FORA(PerdeuDesafio 1);FORA_DO_JOGO
+6;Felipe Sadrak;8º Lugar;7;PubliSecrets;;FORA_DO_JOGO
+6;Felipe Sadrak;8º Lugar;8;Paredão;Convidado;FORA_DO_JOGO
+6;Felipe Sadrak;8º Lugar;9;Maratona;;FORA_DO_JOGO
+6;Felipe Sadrak;8º Lugar;10;React;;FORA_DO_JOGO
+6;Felipe Sadrak;8º Lugar;11;Final;;FORA_DO_JOGO
+6;Hillary;9º Lugar;1;CriaçãodeConteúdo;SALVA;SALVA
+6;Hillary;9º Lugar;2;DIY;SALVA;SALVA
+6;Hillary;9º Lugar;3;Comunic.;VENCEU;VENCEU
+6;Hillary;9º Lugar;4;Make;ELIM;ELIM
+6;Hillary;9º Lugar;5;Nightof ColaQuente;;FORA_DO_JOGO
+6;Hillary;9º Lugar;6;Repesc.;FORA(PerdeuDesafio 2);FORA_DO_JOGO
+6;Hillary;9º Lugar;7;PubliSecrets;;FORA_DO_JOGO
+6;Hillary;9º Lugar;8;Paredão;Convidada;FORA_DO_JOGO
+6;Hillary;9º Lugar;9;Maratona;;FORA_DO_JOGO
+6;Hillary;9º Lugar;10;React;;FORA_DO_JOGO
+6;Hillary;9º Lugar;11;Final;;FORA_DO_JOGO
+6;Vini Freire;10º Lugar(Miss Simpatia);1;CriaçãodeConteúdo;FLOPLider doTime;FLOP
+6;Vini Freire;10º Lugar(Miss Simpatia);2;DIY;FLOP;FLOP
+6;Vini Freire;10º Lugar(Miss Simpatia);3;Comunic.;ELIM;ELIM
+6;Vini Freire;10º Lugar(Miss Simpatia);4;Make;;FORA_DO_JOGO
+6;Vini Freire;10º Lugar(Miss Simpatia);5;Nightof ColaQuente;FORA(PerdeuDesafio 2);FORA_DO_JOGO
+6;Vini Freire;10º Lugar(Miss Simpatia);6;Repesc.;;FORA_DO_JOGO
+6;Vini Freire;10º Lugar(Miss Simpatia);7;PubliSecrets;MISSSIMP;FORA_DO_JOGO
+6;Vini Freire;10º Lugar(Miss Simpatia);8;Paredão;;FORA_DO_JOGO
+6;Vini Freire;10º Lugar(Miss Simpatia);9;Maratona;;FORA_DO_JOGO
+6;Vini Freire;10º Lugar(Miss Simpatia);10;React;;FORA_DO_JOGO
+6;Vini Freire;10º Lugar(Miss Simpatia);11;Final;;FORA_DO_JOGO
+6;Luna Scarlett;11º Lugar;1;CriaçãodeConteúdo;SALVA;SALVA
+6;Luna Scarlett;11º Lugar;2;DIY;ELIM;ELIM
+6;Luna Scarlett;11º Lugar;3;Comunic.;;FORA_DO_JOGO
+6;Luna Scarlett;11º Lugar;4;Make;FORA(PerdeuDesafio 1);FORA_DO_JOGO
+6;Luna Scarlett;11º Lugar;5;Nightof ColaQuente;;FORA_DO_JOGO
+6;Luna Scarlett;11º Lugar;6;Repesc.;Convidada;FORA_DO_JOGO
+6;Luna Scarlett;11º Lugar;7;PubliSecrets;;FORA_DO_JOGO
+6;Luna Scarlett;11º Lugar;8;Paredão;;FORA_DO_JOGO
+6;Luna Scarlett;11º Lugar;9;Maratona;;FORA_DO_JOGO
+6;Luna Scarlett;11º Lugar;10;React;;FORA_DO_JOGO
+6;Luna Scarlett;11º Lugar;11;Final;;FORA_DO_JOGO
+6;Ego Oliver;12º Lugar;1;CriaçãodeConteúdo;ELIM;ELIM
+6;Ego Oliver;12º Lugar;2;DIY;;FORA_DO_JOGO
+6;Ego Oliver;12º Lugar;3;Comunic.;FORA(PerdeuDesafio 1);FORA_DO_JOGO
+6;Ego Oliver;12º Lugar;4;Make;;FORA_DO_JOGO
+6;Ego Oliver;12º Lugar;5;Nightof ColaQuente;Convidado;FORA_DO_JOGO
+6;Ego Oliver;12º Lugar;6;Repesc.;;FORA_DO_JOGO
+6;Ego Oliver;12º Lugar;7;PubliSecrets;;FORA_DO_JOGO
+6;Ego Oliver;12º Lugar;8;Paredão;;FORA_DO_JOGO
+6;Ego Oliver;12º Lugar;9;Maratona;;FORA_DO_JOGO
+6;Ego Oliver;12º Lugar;10;React;;FORA_DO_JOGO
+6;Ego Oliver;12º Lugar;11;Final;;FORA_DO_JOGO
+7;Kitty Kawakubo;1º Lugar(Vencedora);1;Make;BOM;BOM
+7;Kitty Kawakubo;1º Lugar(Vencedora);2;DIY;FLOP;FLOP
+7;Kitty Kawakubo;1º Lugar(Vencedora);3;Atuação;VENCEU;VENCEU
+7;Kitty Kawakubo;1º Lugar(Vencedora);4;Nightof ColaQuente;VENCEU;VENCEU
+7;Kitty Kawakubo;1º Lugar(Vencedora);5;PubliSecrets;SALVA;SALVA
+7;Kitty Kawakubo;1º Lugar(Vencedora);6;Paredão;FLOPVenceuo MiniDesafio;FLOP
+7;Kitty Kawakubo;1º Lugar(Vencedora);7;Maratona;SALVA(Desafio 1);SALVA
+7;Kitty Kawakubo;1º Lugar(Vencedora);8;Comunic.;FINALISTA;FINALISTA
+7;Kitty Kawakubo;1º Lugar(Vencedora);9;Final;VENCEDORA;FORA_DO_JOGO
+7;Mady;2º Lugar(Vice-Campeã);1;Make;VENCEU;VENCEU
+7;Mady;2º Lugar(Vice-Campeã);2;DIY;VENCEU;VENCEU
+7;Mady;2º Lugar(Vice-Campeã);3;Atuação;FLOP;FLOP
+7;Mady;2º Lugar(Vice-Campeã);4;Nightof ColaQuente;VENCEU;VENCEU
+7;Mady;2º Lugar(Vice-Campeã);5;PubliSecrets;FLOP;FLOP
+7;Mady;2º Lugar(Vice-Campeã);6;Paredão;VENCEU;VENCEU
+7;Mady;2º Lugar(Vice-Campeã);7;Maratona;SALVA(Desafio 2);SALVA
+7;Mady;2º Lugar(Vice-Campeã);8;Comunic.;FINALISTA;FINALISTA
+7;Mady;2º Lugar(Vice-Campeã);9;Final;VICECAMPEÃ;FORA_DO_JOGO
+7;Madrinha;3º Lugar;1;Make;BOM;BOM
+7;Madrinha;3º Lugar;2;DIY;FLOP;FLOP
+7;Madrinha;3º Lugar;3;Atuação;BOM;BOM
+7;Madrinha;3º Lugar;4;Nightof ColaQuente;SALVA;SALVA
+7;Madrinha;3º Lugar;5;PubliSecrets;VENCEU;VENCEU
+7;Madrinha;3º Lugar;6;Paredão;FLOP;FLOP
+7;Madrinha;3º Lugar;7;Maratona;SALVA(Desafio 4);SALVA
+7;Madrinha;3º Lugar;8;Comunic.;FINALISTA;FINALISTA
+7;Madrinha;3º Lugar;9;Final;TERCEIROLUGAR;FORA_DO_JOGO
+7;Barcellos;4º Lugar;1;Make;BOM;BOM
+7;Barcellos;4º Lugar;2;DIY;SALVA;SALVA
+7;Barcellos;4º Lugar;3;Atuação;SALVA;SALVA
+7;Barcellos;4º Lugar;4;Nightof ColaQuente;BOM;BOM
+7;Barcellos;4º Lugar;5;PubliSecrets;BOMVenceuo MiniDesafio;BOM
+7;Barcellos;4º Lugar;6;Paredão;FLOP;FLOP
+7;Barcellos;4º Lugar;7;Maratona;SALVA(Desafio 3);SALVA
+7;Barcellos;4º Lugar;8;Comunic.;ELIM;ELIM
+7;Barcellos;4º Lugar;9;Final;Convidada;FORA_DO_JOGO
+7;Milena Campos;5º Lugar;1;Make;RUIM;RUIM
+7;Milena Campos;5º Lugar;2;DIY;BOM;BOM
+7;Milena Campos;5º Lugar;3;Atuação;SALVA;SALVA
+7;Milena Campos;5º Lugar;4;Nightof ColaQuente;SALVA;SALVA
+7;Milena Campos;5º Lugar;5;PubliSecrets;FLOP;FLOP
+7;Milena Campos;5º Lugar;6;Paredão;VENCEU;VENCEU
+7;Milena Campos;5º Lugar;7;Maratona;ELIM;ELIM
+7;Milena Campos;5º Lugar;8;Comunic.;;FORA_DO_JOGO
+7;Milena Campos;5º Lugar;9;Final;Convidada;FORA_DO_JOGO
+7;Jordann Vicente;6º Lugar(Miss Simpatia);1;Make;SALVO;SALVA
+7;Jordann Vicente;6º Lugar(Miss Simpatia);2;DIY;FLOP;FLOP
+7;Jordann Vicente;6º Lugar(Miss Simpatia);3;Atuação;FLOP;FLOP
+7;Jordann Vicente;6º Lugar(Miss Simpatia);4;Nightof ColaQuente;FLOP;FLOP
+7;Jordann Vicente;6º Lugar(Miss Simpatia);5;PubliSecrets;BOM;BOM
+7;Jordann Vicente;6º Lugar(Miss Simpatia);6;Paredão;ELIM;ELIM
+7;Jordann Vicente;6º Lugar(Miss Simpatia);7;Maratona;;FORA_DO_JOGO
+7;Jordann Vicente;6º Lugar(Miss Simpatia);8;Comunic.;MISSSIMP;FORA_DO_JOGO
+7;Jordann Vicente;6º Lugar(Miss Simpatia);9;Final;;FORA_DO_JOGO
+7;Manillê;7º Lugar;1;Make;FLOP;FLOP
+7;Manillê;7º Lugar;2;DIY;SALVA;SALVA
+7;Manillê;7º Lugar;3;Atuação;BOM;BOM
+7;Manillê;7º Lugar;4;Nightof ColaQuente;FLOP;FLOP
+7;Manillê;7º Lugar;5;PubliSecrets;ELIM;ELIM
+7;Manillê;7º Lugar;6;Paredão;;FORA_DO_JOGO
+7;Manillê;7º Lugar;7;Maratona;Convidada;FORA_DO_JOGO
+7;Manillê;7º Lugar;8;Comunic.;;FORA_DO_JOGO
+7;Manillê;7º Lugar;9;Final;;FORA_DO_JOGO
+7;Giovanna Visnardi;8º Lugar;1;Make;FLOPLider doTime;FLOP
+7;Giovanna Visnardi;8º Lugar;2;DIY;SALVA;SALVA
+7;Giovanna Visnardi;8º Lugar;3;Atuação;SALVAVenceuo MiniDesafio;SALVA
+7;Giovanna Visnardi;8º Lugar;4;Nightof ColaQuente;ELIM;ELIM
+7;Giovanna Visnardi;8º Lugar;5;PubliSecrets;;FORA_DO_JOGO
+7;Giovanna Visnardi;8º Lugar;6;Paredão;Convidada;FORA_DO_JOGO
+7;Giovanna Visnardi;8º Lugar;7;Maratona;;FORA_DO_JOGO
+7;Giovanna Visnardi;8º Lugar;8;Comunic.;;FORA_DO_JOGO
+7;Giovanna Visnardi;8º Lugar;9;Final;;FORA_DO_JOGO
+7;Solita;9º Lugar;1;Make;SALVALider doTime;SALVA
+7;Solita;9º Lugar;2;DIY;BOM;BOM
+7;Solita;9º Lugar;3;Atuação;ELIM;ELIM
+7;Solita;9º Lugar;4;Nightof ColaQuente;;FORA_DO_JOGO
+7;Solita;9º Lugar;5;PubliSecrets;Convidada;FORA_DO_JOGO
+7;Solita;9º Lugar;6;Paredão;;FORA_DO_JOGO
+7;Solita;9º Lugar;7;Maratona;;FORA_DO_JOGO
+7;Solita;9º Lugar;8;Comunic.;;FORA_DO_JOGO
+7;Solita;9º Lugar;9;Final;;FORA_DO_JOGO
+7;Javi Malpa;10º Lugar;1;Make;ELIM;ELIM
+7;Javi Malpa;10º Lugar;2;DIY;;FORA_DO_JOGO
+7;Javi Malpa;10º Lugar;3;Atuação;Convidado;FORA_DO_JOGO
+7;Javi Malpa;10º Lugar;4;Nightof ColaQuente;;FORA_DO_JOGO
+7;Javi Malpa;10º Lugar;5;PubliSecrets;;FORA_DO_JOGO
+7;Javi Malpa;10º Lugar;6;Paredão;;FORA_DO_JOGO
+7;Javi Malpa;10º Lugar;7;Maratona;;FORA_DO_JOGO
+7;Javi Malpa;10º Lugar;8;Comunic.;;FORA_DO_JOGO
+7;Javi Malpa;10º Lugar;9;Final;;FORA_DO_JOGO
+8;Sttefone;TBA;1;DIY;SALVA;SALVA
+8;Sttefone;TBA;2;CriaçãodeConteúdo;SALVA;SALVA
+8;Sttefone;TBA;3;Make;SALVA;SALVA
+8;Sttefone;TBA;4;Nightof ColaQuente;SALVA;SALVA
+8;Sttefone;TBA;5;PubliSecrets;BOM;BOM
+8;Sttefone;TBA;6;Foto;VENCEU;VENCEU
+8;Sttefone;TBA;7;Repesc.;SALVA;SALVA
+8;Aysha Pink;TBA;1;DIY;FLOP;FLOP
+8;Aysha Pink;TBA;2;CriaçãodeConteúdo;BOM;BOM
+8;Aysha Pink;TBA;3;Make;BOM;BOM
+8;Aysha Pink;TBA;4;Nightof ColaQuente;FLOP;FLOP
+8;Aysha Pink;TBA;5;PubliSecrets;FLOP;FLOP
+8;Aysha Pink;TBA;6;Foto;BOM;BOM
+8;Aysha Pink;TBA;7;Repesc.;SALVA;SALVA
+8;Gabriel Queiroz;TBA;1;DIY;BOMTIME;BOM
+8;Gabriel Queiroz;TBA;2;CriaçãodeConteúdo;FLOP;FLOP
+8;Gabriel Queiroz;TBA;3;Make;VENCEU;VENCEU
+8;Gabriel Queiroz;TBA;4;Nightof ColaQuente;SALVO;SALVA
+8;Gabriel Queiroz;TBA;5;PubliSecrets;BOM;BOM
+8;Gabriel Queiroz;TBA;6;Foto;BOM;BOM
+8;Gabriel Queiroz;TBA;7;Repesc.;SALVO;SALVA
+8;Bárbara;TBA;1;DIY;SALVA;SALVA
+8;Bárbara;TBA;2;CriaçãodeConteúdo;VENCEU;VENCEU
+8;Bárbara;TBA;3;Make;BOM;BOM
+8;Bárbara;TBA;4;Nightof ColaQuente;BOM;BOM
+8;Bárbara;TBA;5;PubliSecrets;FLOP;FLOP
+8;Bárbara;TBA;6;Foto;SALVA;SALVA
+8;Bárbara;TBA;7;Repesc.;SALVA;SALVA
+8;Latyffa Romayale;TBA;1;DIY;BOMTIME;BOM
+8;Latyffa Romayale;TBA;2;CriaçãodeConteúdo;BOM;BOM
+8;Latyffa Romayale;TBA;3;Make;SALVA;SALVA
+8;Latyffa Romayale;TBA;4;Nightof ColaQuente;BOM;BOM
+8;Latyffa Romayale;TBA;5;PubliSecrets;VENCEU;VENCEU
+8;Latyffa Romayale;TBA;6;Foto;FLOP;FLOP
+8;Latyffa Romayale;TBA;7;Repesc.;SALVA;SALVA
+8;Talitah Sampaio;TBA;1;DIY;FLOPLider doTime;FLOP
+8;Talitah Sampaio;TBA;2;CriaçãodeConteúdo;VENCEU;VENCEU
+8;Talitah Sampaio;TBA;3;Make;FLOP;FLOP
+8;Talitah Sampaio;TBA;4;Nightof ColaQuente;VENCEU;VENCEU
+8;Talitah Sampaio;TBA;5;PubliSecrets;FLOP;FLOP
+8;Talitah Sampaio;TBA;6;Foto;FLOP;FLOP
+8;Talitah Sampaio;TBA;7;Repesc.;SALVA;SALVA
+8;Jheny Albano;7/8° Lugar;1;DIY;BOMTIME;BOM
+8;Jheny Albano;7/8° Lugar;2;CriaçãodeConteúdo;FLOP;FLOP
+8;Jheny Albano;7/8° Lugar;3;Make;SALVA;SALVA
+8;Jheny Albano;7/8° Lugar;4;Nightof ColaQuente;SALVA;SALVA
+8;Jheny Albano;7/8° Lugar;5;PubliSecrets;VENCEU;VENCEU
+8;Jheny Albano;7/8° Lugar;6;Foto;ELIM;ELIM
+8;Jheny Albano;7/8° Lugar;7;Repesc.;TBA;FORA_DO_JOGO
+8;Matthel;7/8° Lugar;1;DIY;SALVO;SALVA
+8;Matthel;7/8° Lugar;2;CriaçãodeConteúdo;SALVO;SALVA
+8;Matthel;7/8° Lugar;3;Make;FLOP;FLOP
+8;Matthel;7/8° Lugar;4;Nightof ColaQuente;FLOP;FLOP
+8;Matthel;7/8° Lugar;5;PubliSecrets;FLOP;FLOP
+8;Matthel;7/8° Lugar;6;Foto;ELIM;ELIM
+8;Matthel;7/8° Lugar;7;Repesc.;TBA;FORA_DO_JOGO
+8;Breia;9° Lugar;1;DIY;FLOPLider doTime;FLOP
+8;Breia;9° Lugar;2;CriaçãodeConteúdo;SALVA;SALVA
+8;Breia;9° Lugar;3;Make;FLOP;FLOP
+8;Breia;9° Lugar;4;Nightof ColaQuente;ELIM;ELIM
+8;Breia;9° Lugar;5;PubliSecrets;;FORA_DO_JOGO
+8;Breia;9° Lugar;6;Foto;TBA;FORA_DO_JOGO
+8;Breia;9° Lugar;7;Repesc.;;FORA_DO_JOGO
+8;Rhanyane;10º Lugar;1;DIY;VENCEULider doTime;VENCEU
+8;Rhanyane;10º Lugar;2;CriaçãodeConteúdo;FLOP;FLOP
+8;Rhanyane;10º Lugar;3;Make;ELIM;ELIM
+8;Rhanyane;10º Lugar;4;Nightof ColaQuente;;FORA_DO_JOGO
+8;Rhanyane;10º Lugar;5;PubliSecrets;TBA;FORA_DO_JOGO
+8;Rhanyane;10º Lugar;6;Foto;;FORA_DO_JOGO
+8;Rhanyane;10º Lugar;7;Repesc.;;FORA_DO_JOGO
+8;Paizinhodos Looks;11º Lugar(Desistente);1;DIY;RUIM;RUIM
+8;Paizinhodos Looks;11º Lugar(Desistente);2;CriaçãodeConteúdo;FLOP+DESIST;DESIST
+8;Paizinhodos Looks;11º Lugar(Desistente);3;Make;;FORA_DO_JOGO
+8;Paizinhodos Looks;11º Lugar(Desistente);4;Nightof ColaQuente;;FORA_DO_JOGO
+8;Paizinhodos Looks;11º Lugar(Desistente);5;PubliSecrets;;FORA_DO_JOGO
+8;Paizinhodos Looks;11º Lugar(Desistente);6;Foto;;FORA_DO_JOGO
+8;Paizinhodos Looks;11º Lugar(Desistente);7;Repesc.;;FORA_DO_JOGO
+8;Peter Poc;12º Lugar;1;DIY;ELIM;ELIM
+8;Peter Poc;12º Lugar;2;CriaçãodeConteúdo;;FORA_DO_JOGO
+8;Peter Poc;12º Lugar;3;Make;TBA;FORA_DO_JOGO
+8;Peter Poc;12º Lugar;4;Nightof ColaQuente;;FORA_DO_JOGO
+8;Peter Poc;12º Lugar;5;PubliSecrets;;FORA_DO_JOGO
+8;Peter Poc;12º Lugar;6;Foto;;FORA_DO_JOGO
+8;Peter Poc;12º Lugar;7;Repesc.;;FORA_DO_JOGO

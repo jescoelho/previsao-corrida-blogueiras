@@ -1,0 +1,428 @@
+﻿temporada;episodio;participante;no_flop;eliminada;chave;mencoes_nome_oficial;mencoes_com_variantes
+1;1;Renata Santti;0;0;renata;9.0;9
+1;2;Renata Santti;0;0;renata;5.0;5
+1;3;Renata Santti;1;0;renata;20.0;20
+1;4;Renata Santti;1;0;renata;17.0;17
+1;5;Renata Santti;0;0;renata;9.0;9
+1;1;Vitória Régia;0;0;vitoria;7.0;7
+1;2;Vitória Régia;0;0;vitoria;12.0;12
+1;3;Vitória Régia;0;0;vitoria;10.0;10
+1;4;Vitória Régia;0;0;vitoria;16.0;16
+1;5;Vitória Régia;0;0;vitoria;18.0;18
+1;1;Ju Barbosa;0;0;ju;1.0;1
+1;2;Ju Barbosa;0;0;ju;15.0;15
+1;3;Ju Barbosa;0;0;ju;8.0;8
+1;4;Ju Barbosa;1;1;ju;3.0;3
+1;1;Mariana Soeiro;0;0;mariana;8.0;8
+1;2;Mariana Soeiro;1;0;mariana;4.0;4
+1;3;Mariana Soeiro;1;1;mariana;7.0;7
+1;1;Mhanuela com H;1;0;mhanuela;0.0;0
+1;2;Mhanuela com H;1;1;mhanuela;0.0;0
+1;1;Francine Souza;1;1;francine;15.0;15
+2;1;Kenya Borges;0;0;kenya;0.0;0
+2;2;Kenya Borges;1;0;kenya;0.0;13
+2;3;Kenya Borges;0;0;kenya;1.0;1
+2;4;Kenya Borges;0;0;kenya;1.0;1
+2;5;Kenya Borges;0;0;kenya;0.0;0
+2;6;Kenya Borges;0;0;kenya;1.0;1
+2;7;Kenya Borges;0;0;kenya;2.0;2
+2;1;Palloma Tamirys;0;0;palloma;0.0;6
+2;2;Palloma Tamirys;0;0;palloma;0.0;11
+2;3;Palloma Tamirys;0;0;palloma;0.0;5
+2;4;Palloma Tamirys;0;0;palloma;0.0;6
+2;5;Palloma Tamirys;1;0;palloma;0.0;8
+2;6;Palloma Tamirys;1;0;palloma;0.0;19
+2;7;Palloma Tamirys;0;0;palloma;0.0;13
+2;1;Tabatha Cuzziol;0;0;tabatha;0.0;2
+2;2;Tabatha Cuzziol;0;0;tabatha;0.0;4
+2;3;Tabatha Cuzziol;0;0;tabatha;0.0;3
+2;4;Tabatha Cuzziol;0;0;tabatha;0.0;6
+2;5;Tabatha Cuzziol;0;0;tabatha;0.0;4
+2;6;Tabatha Cuzziol;1;1;tabatha;0.0;7
+2;1;Ego Oliver;0;0;ego;10.0;10
+2;2;Ego Oliver;0;0;ego;7.0;7
+2;3;Ego Oliver;0;0;ego;7.0;7
+2;4;Ego Oliver;1;0;ego;17.0;17
+2;5;Ego Oliver;1;1;ego;9.0;9
+2;1;Vini Freire;1;0;vini;3.0;3
+2;2;Vini Freire;0;0;vini;10.0;10
+2;3;Vini Freire;1;0;vini;1.0;1
+2;4;Vini Freire;1;1;vini;6.0;6
+2;1;Juliana Haendchen;0;0;juliana;1.0;1
+2;2;Juliana Haendchen;0;0;juliana;0.0;0
+2;3;Juliana Haendchen;1;1;juliana;1.0;1
+2;1;Lea Muller;0;0;lea;0.0;0
+2;2;Lea Muller;1;1;lea;1.0;1
+2;1;Andressah Catty;1;1;andressah;0.0;26
+3;1;Lidyanne Bergman;0;0;lidyanne;48.0;48
+3;2;Lidyanne Bergman;0;0;lidyanne;30.0;30
+3;3;Lidyanne Bergman;1;0;lidyanne;36.0;36
+3;4;Lidyanne Bergman;0;0;lidyanne;42.0;42
+3;5;Lidyanne Bergman;0;0;lidyanne;51.0;51
+3;6;Lidyanne Bergman;0;0;lidyanne;79.0;79
+3;7;Lidyanne Bergman;0;0;lidyanne;110.0;110
+3;8;Lidyanne Bergman;0;0;lidyanne;124.0;124
+3;1;Nathália Mattis;0;0;nathalia;24.0;24
+3;2;Nathália Mattis;0;0;nathalia;24.0;24
+3;3;Nathália Mattis;1;0;nathalia;60.0;60
+3;4;Nathália Mattis;0;0;nathalia;35.0;35
+3;5;Nathália Mattis;1;0;nathalia;55.0;55
+3;6;Nathália Mattis;1;0;nathalia;77.0;77
+3;7;Nathália Mattis;0;0;nathalia;83.0;83
+3;8;Nathália Mattis;0;0;nathalia;84.0;84
+3;1;Paloma Barbiezinha;0;0;paloma;21.0;21
+3;2;Paloma Barbiezinha;1;0;paloma;29.0;29
+3;3;Paloma Barbiezinha;1;0;paloma;44.0;44
+3;4;Paloma Barbiezinha;1;0;paloma;31.0;31
+3;5;Paloma Barbiezinha;1;0;paloma;54.0;54
+3;6;Paloma Barbiezinha;0;0;paloma;73.0;73
+3;7;Paloma Barbiezinha;1;0;paloma;80.0;80
+3;8;Paloma Barbiezinha;0;1;paloma;66.0;66
+3;1;Weel Silva;0;0;weel;41.0;41
+3;2;Weel Silva;0;0;weel;20.0;20
+3;3;Weel Silva;1;0;weel;37.0;37
+3;4;Weel Silva;0;0;weel;55.0;55
+3;5;Weel Silva;0;0;weel;92.0;92
+3;6;Weel Silva;0;0;weel;111.0;111
+3;7;Weel Silva;1;1;weel;92.0;92
+3;1;Luna Scarlett;0;0;luna;84.0;84
+3;2;Luna Scarlett;0;0;luna;48.0;48
+3;3;Luna Scarlett;1;0;luna;48.0;48
+3;4;Luna Scarlett;0;0;luna;51.0;51
+3;5;Luna Scarlett;1;0;luna;73.0;73
+3;6;Luna Scarlett;1;1;luna;110.0;110
+3;1;Gabriel Jordan;1;0;gabriel;90.0;90
+3;2;Gabriel Jordan;0;0;gabriel;51.0;51
+3;3;Gabriel Jordan;1;0;gabriel;36.0;36
+3;4;Gabriel Jordan;0;0;gabriel;45.0;45
+3;5;Gabriel Jordan;1;1;gabriel;59.0;59
+3;1;Jéssica Brazil;0;0;jessica;64.0;64
+3;2;Jéssica Brazil;0;0;jessica;68.0;68
+3;3;Jéssica Brazil;1;0;jessica;40.0;40
+3;4;Jéssica Brazil;1;1;jessica;33.0;33
+3;1;Jade Kotek;0;0;jade;61.0;61
+3;2;Jade Kotek;0;0;jade;40.0;40
+3;3;Jade Kotek;1;1;jade;47.0;47
+3;1;Lye;0;0;lye;30.0;30
+3;2;Lye;1;1;lye;32.0;32
+3;1;Duds Daher;1;1;duds;76.0;76
+4;1;Elay Oliv;0;0;elay;64.0;64
+4;2;Elay Oliv;0;0;elay;39.0;39
+4;3;Elay Oliv;0;0;elay;46.0;46
+4;4;Elay Oliv;0;0;elay;48.0;48
+4;5;Elay Oliv;0;0;elay;75.0;75
+4;6;Elay Oliv;1;0;elay;89.0;89
+4;7;Elay Oliv;0;0;elay;85.0;85
+4;8;Elay Oliv;0;0;elay;79.0;79
+4;1;Jahde Borg;0;0;jahde;48.0;49
+4;2;Jahde Borg;0;0;jahde;33.0;33
+4;3;Jahde Borg;0;0;jahde;50.0;50
+4;4;Jahde Borg;1;0;jahde;59.0;59
+4;5;Jahde Borg;0;0;jahde;54.0;54
+4;6;Jahde Borg;1;0;jahde;94.0;94
+4;7;Jahde Borg;0;0;jahde;69.0;69
+4;8;Jahde Borg;0;0;jahde;63.0;63
+4;1;Erick Neto;0;0;erick;60.0;60
+4;2;Erick Neto;0;0;erick;27.0;27
+4;3;Erick Neto;0;0;erick;57.0;57
+4;4;Erick Neto;0;0;erick;43.0;43
+4;5;Erick Neto;1;0;erick;59.0;59
+4;6;Erick Neto;0;0;erick;99.0;99
+4;7;Erick Neto;0;0;erick;67.0;67
+4;8;Erick Neto;0;0;erick;60.0;60
+4;1;DaCota Monteiro;1;0;dacota;131.0;136
+4;2;DaCota Monteiro;0;0;dacota;73.0;73
+4;3;DaCota Monteiro;0;0;dacota;75.0;75
+4;4;DaCota Monteiro;0;0;dacota;66.0;66
+4;5;DaCota Monteiro;0;0;dacota;85.0;85
+4;6;DaCota Monteiro;0;0;dacota;99.0;99
+4;7;DaCota Monteiro;1;0;dacota;80.0;80
+4;8;DaCota Monteiro;0;1;dacota;67.0;67
+4;1;Rafa Mello;0;0;rafa;49.0;49
+4;2;Rafa Mello;0;0;rafa;6.0;6
+4;3;Rafa Mello;1;0;rafa;74.0;74
+4;4;Rafa Mello;1;0;rafa;13.0;13
+4;5;Rafa Mello;0;0;rafa;40.0;40
+4;6;Rafa Mello;0;0;rafa;110.0;110
+4;7;Rafa Mello;1;1;rafa;83.0;83
+4;1;Paula Renata;0;0;paula;35.0;35
+4;2;Paula Renata;0;0;paula;30.0;30
+4;3;Paula Renata;0;0;paula;69.0;69
+4;4;Paula Renata;0;0;paula;39.0;39
+4;5;Paula Renata;1;1;paula;57.0;57
+4;1;Cris Wraase;0;0;cris;78.0;78
+4;2;Cris Wraase;0;0;cris;69.0;69
+4;3;Cris Wraase;0;0;cris;48.0;48
+4;4;Cris Wraase;1;1;cris;48.0;48
+4;1;Isabela Borges;0;0;isabela;81.0;81
+4;2;Isabela Borges;1;0;isabela;33.0;33
+4;3;Isabela Borges;1;1;isabela;42.0;42
+4;1;Hillary;1;0;hillary;52.0;52
+4;2;Hillary;1;1;hillary;52.0;52
+4;1;Elu Almeida;1;1;elu;94.0;94
+5;1;Huylson;0;0;huylson;0.0;10
+5;2;Huylson;0;0;huylson;0.0;18
+5;3;Huylson;1;0;huylson;0.0;26
+5;4;Huylson;0;0;huylson;0.0;12
+5;5;Huylson;0;0;huylson;0.0;12
+5;6;Huylson;0;0;huylson;0.0;19
+5;7;Huylson;1;0;huylson;0.0;28
+5;8;Huylson;0;0;huylson;0.0;11
+5;9;Huylson;0;0;huylson;0.0;7
+5;1;Barbit;0;0;barbit;6.0;6
+5;2;Barbit;0;0;barbit;9.0;9
+5;3;Barbit;0;0;barbit;8.0;8
+5;4;Barbit;0;0;barbit;6.0;6
+5;5;Barbit;0;0;barbit;13.0;13
+5;6;Barbit;1;0;barbit;26.0;26
+5;7;Barbit;1;0;barbit;26.0;26
+5;8;Barbit;0;0;barbit;8.0;8
+5;9;Barbit;0;0;barbit;14.0;14
+5;1;Ive Gotts;0;0;ive;5.0;5
+5;2;Ive Gotts;0;0;ive;8.0;8
+5;3;Ive Gotts;0;0;ive;4.0;4
+5;4;Ive Gotts;1;0;ive;11.0;11
+5;5;Ive Gotts;0;0;ive;16.0;16
+5;6;Ive Gotts;0;0;ive;11.0;11
+5;7;Ive Gotts;0;0;ive;14.0;14
+5;8;Ive Gotts;0;0;ive;2.0;2
+5;9;Ive Gotts;0;0;ive;4.0;4
+5;1;Alyssah Hernandez;0;0;alyssah;0.0;4
+5;2;Alyssah Hernandez;1;0;alyssah;0.0;7
+5;3;Alyssah Hernandez;0;0;alyssah;0.0;12
+5;4;Alyssah Hernandez;0;0;alyssah;0.0;3
+5;5;Alyssah Hernandez;0;0;alyssah;0.0;19
+5;6;Alyssah Hernandez;0;0;alyssah;0.0;19
+5;7;Alyssah Hernandez;0;0;alyssah;0.0;23
+5;8;Alyssah Hernandez;0;0;alyssah;0.0;3
+5;9;Alyssah Hernandez;0;0;alyssah;0.0;12
+5;1;Luna Hengel;1;0;luna;21.0;21
+5;2;Luna Hengel;1;0;luna;20.0;20
+5;3;Luna Hengel;0;0;luna;18.0;18
+5;4;Luna Hengel;0;0;luna;14.0;14
+5;5;Luna Hengel;0;0;luna;19.0;19
+5;6;Luna Hengel;0;0;luna;18.0;18
+5;7;Luna Hengel;1;0;luna;28.0;28
+5;8;Luna Hengel;0;1;luna;11.0;11
+5;1;Ella;0;0;ella;0.0;0
+5;2;Ella;0;0;ella;0.0;0
+5;3;Ella;0;0;ella;0.0;0
+5;4;Ella;0;0;ella;0.0;0
+5;5;Ella;0;0;ella;0.0;0
+5;6;Ella;0;0;ella;0.0;0
+5;7;Ella;1;1;ella;0.0;0
+5;1;Dizaster;0;0;dizaster;0.0;5
+5;2;Dizaster;0;0;dizaster;0.0;7
+5;3;Dizaster;0;0;dizaster;0.0;8
+5;4;Dizaster;1;0;dizaster;0.0;15
+5;5;Dizaster;1;0;dizaster;0.0;22
+5;6;Dizaster;1;1;dizaster;0.0;29
+5;1;Leone Dantas;1;0;leone;16.0;16
+5;2;Leone Dantas;0;0;leone;12.0;12
+5;3;Leone Dantas;1;0;leone;12.0;12
+5;4;Leone Dantas;0;0;leone;7.0;7
+5;5;Leone Dantas;1;1;leone;19.0;19
+5;1;Wanessa Brazil;0;0;wanessa;0.0;13
+5;2;Wanessa Brazil;0;0;wanessa;0.0;11
+5;3;Wanessa Brazil;0;0;wanessa;0.0;13
+5;4;Wanessa Brazil;1;1;wanessa;0.0;13
+5;1;Felipe Sadrak;1;0;felipe;1.0;4
+5;2;Felipe Sadrak;0;0;felipe;0.0;6
+5;3;Felipe Sadrak;1;1;felipe;1.0;2
+5;1;Fada do Sonho;0;0;fada;11.0;11
+5;2;Fada do Sonho;1;1;fada;14.0;14
+5;1;Dezza;1;1;dezza;0.0;0
+6;1;Palloma Tamirys;0;0;palloma;0.0;19
+6;2;Palloma Tamirys;0;0;palloma;0.0;24
+6;3;Palloma Tamirys;1;0;palloma;0.0;27
+6;4;Palloma Tamirys;1;0;palloma;0.0;22
+6;5;Palloma Tamirys;1;1;palloma;0.0;35
+6;7;Palloma Tamirys;0;0;palloma;0.0;22
+6;8;Palloma Tamirys;1;0;palloma;0.0;21
+6;9;Palloma Tamirys;0;0;palloma;0.0;14
+6;10;Palloma Tamirys;0;0;palloma;0.0;13
+6;1;DaCota Monteiro;0;0;dacota;0.0;11
+6;2;DaCota Monteiro;0;0;dacota;0.0;17
+6;3;DaCota Monteiro;0;0;dacota;1.0;12
+6;4;DaCota Monteiro;0;0;dacota;0.0;16
+6;5;DaCota Monteiro;0;0;dacota;1.0;15
+6;6;DaCota Monteiro;0;0;dacota;0.0;2
+6;7;DaCota Monteiro;1;0;dacota;3.0;20
+6;8;DaCota Monteiro;0;0;dacota;3.0;22
+6;9;DaCota Monteiro;0;0;dacota;0.0;12
+6;10;DaCota Monteiro;0;0;dacota;1.0;25
+6;1;Ju Barbosa;0;0;ju;11.0;11
+6;2;Ju Barbosa;0;0;ju;16.0;16
+6;3;Ju Barbosa;1;0;ju;16.0;16
+6;4;Ju Barbosa;0;0;ju;19.0;19
+6;5;Ju Barbosa;0;0;ju;32.0;32
+6;6;Ju Barbosa;0;0;ju;5.0;5
+6;7;Ju Barbosa;0;0;ju;10.0;10
+6;8;Ju Barbosa;0;0;ju;21.0;21
+6;9;Ju Barbosa;0;0;ju;17.0;17
+6;10;Ju Barbosa;0;0;ju;12.0;12
+6;1;Nathália Mattis;0;0;nathalia;0.0;10
+6;2;Nathália Mattis;0;0;nathalia;0.0;6
+6;3;Nathália Mattis;0;0;nathalia;0.0;9
+6;4;Nathália Mattis;0;0;nathalia;0.0;13
+6;5;Nathália Mattis;1;0;nathalia;0.0;28
+6;6;Nathália Mattis;0;0;nathalia;0.0;2
+6;7;Nathália Mattis;1;0;nathalia;0.0;13
+6;8;Nathália Mattis;1;0;nathalia;0.0;18
+6;9;Nathália Mattis;0;0;nathalia;0.0;10
+6;10;Nathália Mattis;0;1;nathalia;0.0;13
+6;1;Sarah Vika;1;0;sarah;0.0;23
+6;2;Sarah Vika;0;0;sarah;0.0;13
+6;3;Sarah Vika;0;0;sarah;0.0;6
+6;4;Sarah Vika;0;0;sarah;0.0;6
+6;5;Sarah Vika;0;0;sarah;0.0;34
+6;6;Sarah Vika;0;0;sarah;0.0;7
+6;7;Sarah Vika;0;0;sarah;0.0;10
+6;8;Sarah Vika;1;0;sarah;0.0;23
+6;9;Sarah Vika;0;1;sarah;0.0;20
+6;1;Jahde Borg;0;0;jahde;0.0;18
+6;2;Jahde Borg;1;0;jahde;0.0;15
+6;3;Jahde Borg;1;0;jahde;0.0;21
+6;4;Jahde Borg;1;0;jahde;0.0;17
+6;5;Jahde Borg;1;0;jahde;0.0;30
+6;6;Jahde Borg;0;0;jahde;0.0;6
+6;7;Jahde Borg;0;0;jahde;0.0;19
+6;8;Jahde Borg;1;1;jahde;0.0;26
+6;1;Weel Silva;0;0;weel;0.0;0
+6;2;Weel Silva;0;0;weel;0.0;0
+6;3;Weel Silva;0;0;weel;0.0;0
+6;4;Weel Silva;1;0;weel;0.0;0
+6;5;Weel Silva;0;0;weel;0.0;0
+6;6;Weel Silva;0;0;weel;0.0;0
+6;7;Weel Silva;1;1;weel;0.0;0
+6;1;Felipe Sadrak;0;0;felipe;1.0;7
+6;2;Felipe Sadrak;0;0;felipe;0.0;0
+6;3;Felipe Sadrak;0;0;felipe;0.0;0
+6;4;Felipe Sadrak;0;0;felipe;0.0;3
+6;5;Felipe Sadrak;1;1;felipe;0.0;3
+6;1;Hillary;0;0;hillary;6.0;6
+6;2;Hillary;0;0;hillary;21.0;21
+6;3;Hillary;0;0;hillary;10.0;10
+6;4;Hillary;1;1;hillary;10.0;10
+6;1;Vini Freire;1;0;vini;28.0;28
+6;2;Vini Freire;1;0;vini;14.0;14
+6;3;Vini Freire;1;1;vini;15.0;15
+6;1;Luna Scarlett;0;0;luna;6.0;6
+6;2;Luna Scarlett;1;1;luna;21.0;21
+6;1;Ego Oliver;1;1;ego;42.0;42
+7;1;Kitty Kawakubo;0;0;kitty;0.0;13
+7;2;Kitty Kawakubo;1;0;kitty;0.0;22
+7;3;Kitty Kawakubo;0;0;kitty;0.0;13
+7;4;Kitty Kawakubo;0;0;kitty;0.0;16
+7;5;Kitty Kawakubo;0;0;kitty;0.0;19
+7;6;Kitty Kawakubo;1;0;kitty;0.0;24
+7;7;Kitty Kawakubo;0;0;kitty;0.0;6
+7;8;Kitty Kawakubo;0;0;kitty;0.0;20
+7;1;Mady;0;0;mady;0.0;11
+7;2;Mady;0;0;mady;0.0;14
+7;3;Mady;1;0;mady;0.0;27
+7;4;Mady;0;0;mady;0.0;27
+7;5;Mady;1;0;mady;0.0;23
+7;6;Mady;0;0;mady;0.0;23
+7;7;Mady;0;0;mady;0.0;3
+7;8;Mady;0;0;mady;0.0;6
+7;1;Madrinha;0;0;madrinha;14.0;14
+7;2;Madrinha;1;0;madrinha;24.0;24
+7;3;Madrinha;0;0;madrinha;14.0;14
+7;4;Madrinha;0;0;madrinha;10.0;10
+7;5;Madrinha;0;0;madrinha;31.0;31
+7;6;Madrinha;1;0;madrinha;33.0;33
+7;7;Madrinha;0;0;madrinha;27.0;27
+7;8;Madrinha;0;0;madrinha;19.0;19
+7;1;Barcellos;0;0;barcellos;0.0;10
+7;2;Barcellos;0;0;barcellos;0.0;10
+7;3;Barcellos;0;0;barcellos;0.0;3
+7;4;Barcellos;0;0;barcellos;0.0;8
+7;5;Barcellos;0;0;barcellos;0.0;17
+7;6;Barcellos;1;0;barcellos;0.0;14
+7;7;Barcellos;0;0;barcellos;0.0;10
+7;8;Barcellos;0;1;barcellos;0.0;18
+7;1;Milena Campos;0;0;milena;12.0;12
+7;2;Milena Campos;0;0;milena;17.0;17
+7;3;Milena Campos;0;0;milena;15.0;15
+7;4;Milena Campos;0;0;milena;10.0;10
+7;5;Milena Campos;1;0;milena;16.0;16
+7;6;Milena Campos;0;0;milena;31.0;31
+7;7;Milena Campos;0;1;milena;16.0;16
+7;1;Jordann Vicente;0;0;jordann;0.0;12
+7;2;Jordann Vicente;1;0;jordann;0.0;32
+7;3;Jordann Vicente;1;0;jordann;0.0;24
+7;4;Jordann Vicente;1;0;jordann;0.0;17
+7;5;Jordann Vicente;0;0;jordann;0.0;16
+7;6;Jordann Vicente;1;1;jordann;0.0;25
+7;1;Manillê;1;0;manille;0.0;17
+7;2;Manillê;0;0;manille;0.0;16
+7;3;Manillê;0;0;manille;0.0;4
+7;4;Manillê;1;0;manille;0.0;6
+7;5;Manillê;1;1;manille;0.0;16
+7;1;Giovanna Visnardi;1;0;giovanna;0.0;24
+7;2;Giovanna Visnardi;0;0;giovanna;0.0;13
+7;3;Giovanna Visnardi;0;0;giovanna;0.0;7
+7;4;Giovanna Visnardi;1;1;giovanna;0.0;10
+7;1;Solita;0;0;solita;15.0;15
+7;2;Solita;0;0;solita;22.0;22
+7;3;Solita;1;1;solita;25.0;25
+7;1;Javi Malpa;1;1;javi;0.0;0
+8;1;Sttefone;0;0;sttefone;0.0;0
+8;2;Sttefone;0;0;sttefone;0.0;0
+8;3;Sttefone;0;0;sttefone;0.0;0
+8;4;Sttefone;0;0;sttefone;0.0;0
+8;5;Sttefone;0;0;sttefone;0.0;0
+8;6;Sttefone;0;0;sttefone;0.0;0
+8;1;Aysha Pink;1;0;aysha;0.0;6
+8;2;Aysha Pink;0;0;aysha;0.0;9
+8;3;Aysha Pink;0;0;aysha;0.0;9
+8;4;Aysha Pink;1;0;aysha;0.0;8
+8;5;Aysha Pink;1;0;aysha;0.0;12
+8;6;Aysha Pink;0;0;aysha;0.0;11
+8;1;Gabriel Queiroz;0;0;gabriel;7.0;7
+8;2;Gabriel Queiroz;1;0;gabriel;17.0;17
+8;3;Gabriel Queiroz;0;0;gabriel;24.0;24
+8;4;Gabriel Queiroz;0;0;gabriel;22.0;22
+8;5;Gabriel Queiroz;0;0;gabriel;33.0;33
+8;6;Gabriel Queiroz;0;0;gabriel;22.0;22
+8;1;Bárbara;0;0;barbara;13.0;13
+8;2;Bárbara;0;0;barbara;9.0;9
+8;3;Bárbara;0;0;barbara;14.0;14
+8;4;Bárbara;0;0;barbara;23.0;23
+8;5;Bárbara;1;0;barbara;28.0;28
+8;6;Bárbara;0;0;barbara;23.0;23
+8;1;Latyffa Romayale;0;0;latyffa;0.0;5
+8;2;Latyffa Romayale;0;0;latyffa;0.0;11
+8;3;Latyffa Romayale;0;0;latyffa;0.0;11
+8;4;Latyffa Romayale;0;0;latyffa;0.0;28
+8;5;Latyffa Romayale;0;0;latyffa;0.0;21
+8;6;Latyffa Romayale;1;0;latyffa;0.0;29
+8;1;Talitah Sampaio;1;0;talitah;0.0;20
+8;2;Talitah Sampaio;0;0;talitah;0.0;19
+8;3;Talitah Sampaio;1;0;talitah;0.0;22
+8;4;Talitah Sampaio;0;0;talitah;0.0;23
+8;5;Talitah Sampaio;1;0;talitah;0.0;31
+8;6;Talitah Sampaio;1;0;talitah;0.0;34
+8;1;Jheny Albano;0;0;jheny;0.0;7
+8;2;Jheny Albano;1;0;jheny;0.0;9
+8;3;Jheny Albano;0;0;jheny;0.0;13
+8;4;Jheny Albano;0;0;jheny;0.0;10
+8;5;Jheny Albano;0;0;jheny;0.0;20
+8;6;Jheny Albano;1;1;jheny;0.0;16
+8;1;Matthel;0;0;matthel;0.0;12
+8;2;Matthel;0;0;matthel;0.0;10
+8;3;Matthel;1;0;matthel;0.0;22
+8;4;Matthel;1;0;matthel;0.0;32
+8;5;Matthel;1;0;matthel;0.0;32
+8;6;Matthel;1;1;matthel;0.0;31
+8;1;Breia;1;0;breia;32.0;32
+8;2;Breia;0;0;breia;40.0;40
+8;3;Breia;1;0;breia;15.0;15
+8;4;Breia;1;1;breia;29.0;29
+8;1;Rhanyane;0;0;rhanyane;0.0;4
+8;2;Rhanyane;1;0;rhanyane;0.0;5
+8;3;Rhanyane;1;1;rhanyane;0.0;5
+8;1;Paizinhodos Looks;0;0;paizinho;23.0;23
+8;2;Paizinhodos Looks;1;0;paizinho;17.0;17
+8;1;Peter Poc;1;1;peter;19.0;19
