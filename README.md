@@ -19,7 +19,7 @@ A [Corrida das Blogueiras](https://www.youtube.com/@DivaDepressao) é um reality
 Prever resultados de reality shows com dados não é novo. *RuPaul's Drag Race*, com formato muito parecido (as duas piores disputam um *lip sync*), tem modelos desde 2013 e já teve uma [competição aberta de previsão](https://dataforprogress.org/rpdr/2019/2/14/announcing-the-data-for-progress-rupauls-drag-race-machine-learning-competition). No *Survivor*, já houve [modelos a partir dos confessionários](https://mspries.github.io/Team_Survivor.html). No Brasil, estudos sobre o BBB usam o [Twitter/X](https://doi.org/10.1590/1808-5245.31.142154), não a fala do programa.
 
 O que este projeto acrescenta:
-- a primeira modelagem da Corrida das Blogueiras;
+- uma modelagem da Corrida das Blogueiras: não encontrei outra publicada (uma busca na web em 13/12/2026, sem varredura sistemática);
 - o uso da **fala do próprio programa**, em português, numa eliminação decidida por júri;
 - uma previsão feita só a partir da fala, sem dados estruturados de desempenho como entrada.
 
@@ -50,18 +50,37 @@ Depois, os notebooks em `notebooks/`, na ordem das fases.
 
 ## Estrutura do repositório
 
-```
-coleta/      código usado no navegador para coletar as legendas
-data/        raw/ (brutos) e processed/ (gerados por código)
-docs/        coleta.md (origem dos dados) e decisoes.md (registro de decisões)
-notebooks/   um notebook por fase do CRISP-DM, com texto, código e resultados
-reports/     tabelas e figuras de resultado
-src/         funções reutilizáveis e scripts que geram as tabelas
-```
+> Estrutura-alvo definida na [decisão sobre estrutura e escopo](docs/decisoes.md#d28) (`src/` vira `previsao_cdb/`, tabelas intermediárias vão para `data/interim/`, `docs/coleta.md` e `docs/referencias.md` vão para `references/`). A tabela abaixo mostra o estado atual, até a migração ser feita.
 
-| Notebook | Fase | Conteúdo |
+| Caminho | O que contém | Quando atualizar |
 |---|---|---|
-| [`02_entendimento_dos_dados.ipynb`](notebooks/02_entendimento_dos_dados.ipynb) | 2. Entendimento dos dados | inventário, conferência do gabarito, qualidade das legendas |
+| `README.md` | Vitrine do projeto: pergunta, objetivo, dados, como rodar e esta estrutura | quando mudar um resultado, a estrutura ou o jeito de rodar |
+| `docs/01_entendimento_do_negocio.md` | Produtos da fase 1: objetivos, situação, metas de mineração de dados e plano | quando uma decisão mudar o escopo ou o critério |
+| `docs/decisoes.md` | Registro de cada decisão (data, opções, motivo). Fonte da verdade das decisões; o quadro do plano só as resume | a cada decisão nova |
+| `docs/tarefas/` | Uma especificação curta por tarefa do quadro (objetivo, pronto quando, entradas, saídas, ligações). Documentação de trabalho, publicada junto. Modelo em `_modelo.md` | ao criar, concluir ou mudar uma tarefa |
+| `docs/coleta.md` | Origem e método de coleta dos dados (tarefa 2.1) e o que saber sobre o texto das legendas | quando mudar a coleta ou os dados brutos |
+| `notebooks/` | Um notebook por fase que exige código, com texto, código e saídas salvas. Só chama funções de `src/` | ao concluir ou revisar uma tarefa da fase |
+| `src/dados.py` | Catálogo de episódios e lista dos episódios cuja saída é dita no próprio vídeo | quando a lista de exclusões mudar |
+| `src/wiki.py`, `src/preparar_tabelas.py` | Leem a tabela da wiki e geram o índice de episódios, o progresso e o gabarito | quando mudar a wiki ou as regras do gabarito |
+| `src/montar_base.py` | Monta a base de modelagem (participante × episódio) | quando mudar o formato da base |
+| `src/legendas.py`, `src/nomes.py` | Leitura das legendas e dicionário de nomes (apelidos e grafias) | quando mudar o tratamento do texto |
+| `src/descricao.py` | Descrição dos dados brutos: tamanho e estrutura das legendas por episódio e valores das células da wiki | quando mudar a descrição dos dados |
+| `src/avaliacao.py` | Critério de aprovação: escore de Brier contra o palpite aleatório, teste de permutação e simulação de poder | só se o critério mudar |
+| `data/raw/` | Dados brutos, nunca editados. As legendas completas não vão para o GitHub (veja `.gitignore`) | ao refazer a coleta |
+| `data/processed/` | Tabelas geradas só por código (`python -m src.preparar_tabelas` e `src.montar_base`), CSVs com ";" e UTF-8 com BOM | sempre por código, nunca à mão |
+| `reports/` | Tabelas geradas pelos notebooks, usadas como evidência dos resultados | ao rodar o notebook de novo |
+| `coleta/` | Código usado no navegador para extrair as legendas do YouTube | só se a coleta mudar |
+
+Fora do repositório ficam o quadro "Plano do projeto" (status das tarefas e próximo passo) e o guia do CRISP-DM (`claude/crisp-dm-guia.md`, documento do projeto no Claude), com as tarefas e os produtos oficiais de cada fase.
+
+**Onde fica o produto de cada tarefa:** fase 1 em `docs/01_entendimento_do_negocio.md`; fase 2 no notebook 02 (mais `docs/coleta.md` para a tarefa 2.1); fases 3 a 6 em um notebook por fase, com a lógica em `src/` e as decisões em `docs/decisoes.md`. O campo "Saídas" da especificação de cada tarefa (`docs/tarefas/`) diz onde o produto fica.
+
+Notebooks por fase:
+
+| Arquivo | Fase | Conteúdo |
+|---|---|---|
+| [`docs/01_entendimento_do_negocio.md`](docs/01_entendimento_do_negocio.md) | 1. Entendimento do negócio | objetivo, escopo, avaliação, premissas e riscos, plano |
+| [`notebooks/02_entendimento_dos_dados.ipynb`](notebooks/02_entendimento_dos_dados.ipynb) | 2. Entendimento dos dados | descrição dos dados (tarefa 2.2), exploração da fala sobre o Flop (2.3) e qualidade: gabarito e legendas (2.4) |
 
 Cada escolha metodológica, com as alternativas consideradas e o motivo, está em [`docs/decisoes.md`](docs/decisoes.md).
 
@@ -71,20 +90,20 @@ Cada escolha metodológica, com as alternativas consideradas e o motivo, está e
 - **Entrada:** só a transcrição. A wiki de fãs é o gabarito de quem saiu.
 - **Sem vazamento:** a previsão do episódio N usa a transcrição completa dele e dos anteriores, nunca a do episódio seguinte, em que a eliminação é anunciada. Episódios em que a saída é dita no próprio vídeo ficam fora da avaliação.
 - **Etapas:** desenvolvimento nas temporadas 1 a 7 (treina em seis, testa na que ficou de fora, uma de cada vez); homologação na temporada 8 (eps. 1 a 6), usada uma única vez com o modelo fechado; depois, previsão de episódios ainda não exibidos.
-- **Métricas:** top-1 (a participante mais provável foi a eliminada) e top-2 (a eliminada estava entre as 2 mais prováveis), só em episódios com eliminação.
+- **Métrica e critério de aprovação:** escore de Brier (o erro das probabilidades que o modelo dá às candidatas à eliminação; menor é melhor), comparado ao palpite aleatório por teste de permutação com p < 0,05 nas temporadas 1 a 7 (D21), só em episódios com eliminação.
 - **Referência:** o acerto esperado de um palpite aleatório entre as participantes do Flop que não foram anunciadas como vencedoras ou salvas ao fim do episódio, isto é, o que qualquer espectador sabe ao terminar de assistir.
 
 ## Limitações
 
 - Base pequena: cerca de 60 episódios e 55 eliminações. Os números variam bastante de uma temporada para outra.
-- O gabarito vem de uma wiki de fãs. Os casos duvidosos foram conferidos nas legendas e confirmaram a wiki (notebook 02, seção 2.2).
+- O gabarito vem de uma wiki de fãs. Os casos duvidosos foram conferidos nas legendas e confirmaram a wiki (notebook 02, verificação da qualidade: conferência do gabarito).
 - Formatos especiais (repescagem, maratona, semifinais sem Flop) estão no mesmo modelo dos episódios comuns.
-- A T8 estava em exibição na coleta: entram os episódios 1 a 6.
-- As legendas automáticas escrevem os nomes pelo som e não indicam quem fala (notebook 02, seção 2.3).
+- A T8 estava em exibição na coleta: entram os episódios 1 a 6, reservados para a homologação (só 3 deles são avaliáveis: o ep. 2 teve desistência e nenhuma eliminação, o ep. 5 não teve eliminação e a saída do ep. 6 é dita no próprio vídeo).
+- As legendas automáticas escrevem os nomes pelo som e não indicam quem fala (notebook 02, verificação da qualidade: qualidade das legendas).
 
 ## Próximos passos
 
-- [ ] Conferir se a fala permite identificar quem foi para o Flop e quem se salvou.
+- [x] Conferir se a fala permite identificar quem foi para o Flop e quem se salvou: sim, nos 17 episódios da amostra (notebook 02).
 - [ ] Unificar os nomes das participantes nas legendas (dicionário de nomes).
 - [ ] Extrair as variáveis da fala e refazer a base de modelagem.
 - [ ] Treinar o modelo e compará-lo com a referência.
@@ -93,7 +112,7 @@ Cada escolha metodológica, com as alternativas consideradas e o motivo, está e
 
 - **Código:** [MIT](LICENSE).
 - **Dados derivados da wiki** (`data/raw/cdb_progresso_wiki.json` e tabelas geradas a partir dele): [CC BY-SA](https://creativecommons.org/licenses/by-sa/3.0/), conforme a licença da Wiki Corrida das Blogueiras.
-- **Episódios e legendas:** pertencem ao canal Diva Depressão / DiaTV e não são redistribuídos aqui.
+- **Episódios e legendas:** pertencem ao canal Diva Depressão / DiaTV e não são redistribuídos aqui. O projeto publica só contagens, variáveis derivadas e resultados. A coleta das legendas está descrita em [`docs/coleta.md`](docs/coleta.md); os termos do YouTube restringem o acesso automatizado e o uso do conteúdo sem permissão, e esse risco está registrado em [`docs/decisoes.md`](docs/decisoes.md) (decisão sobre o direito de uso das legendas).
 
 ## Fontes
 

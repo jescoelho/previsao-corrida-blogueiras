@@ -17,10 +17,10 @@ Os dois arquivos de `data/raw/` foram coletados pelo navegador em 07/12/2026, n�
 2. Cada vídeo foi aberto no navegador, e o código de `coleta/extrair_transcricao_youtube.js` foi executado no console da página. Ele abre o painel **"Mostrar transcrição"** do próprio YouTube, rola o painel até carregar tudo, lê os pares tempo-texto e guarda no armazenamento local do navegador (IndexedDB).
 3. Ao final, o conteúdo guardado foi exportado num único JSON: `{fonte, extraido_em, episodios: [{vid, titulo, segmentos}]}`.
 
-**O que saber sobre o texto** (detalhes no notebook `02_entendimento_dos_dados.ipynb`, tarefa 2.3)
+**O que saber sobre o texto** (detalhes no notebook `02_entendimento_dos_dados.ipynb`, tarefa 2.4, qualidade das legendas)
 
 - Nas temporadas 3 e 4 (fora as finais), a legenda foi feita por pessoas e marca quem fala (`[Edu] ...`). Nas demais, é a legenda automática do YouTube, sem indicação de quem fala.
-- A legenda automática escreve os nomes pelo som ("Palloma" → "paloma"). Isso é tratado no dicionário de nomes (tarefa 3.1).
+- A legenda automática escreve os nomes pelo som ("Palloma" → "paloma"). Isso é tratado no dicionário de nomes (ver `docs/decisoes.md`, D9).
 - `[ __ ]` é palavrão censurado pelo próprio YouTube.
 
 **Para refazer:** repetir os passos 1 a 3. As legendas automáticas podem mudar com o tempo, então os números podem variar um pouco.

@@ -1,11 +1,12 @@
 # Registro de decisões
 
-Cada decisão do projeto, na ordem em que foi tomada, com as opções consideradas e o motivo da escolha. O número entre parênteses é a tarefa do plano CRISP-DM em que a decisão aconteceu.
+Cada decisão do projeto, na ordem em que foi tomada, com as opções consideradas e o motivo da escolha. O número entre parênteses é a tarefa (ou a fase) do plano CRISP-DM em que a decisão aconteceu. Até 13/12/2026 as tarefas da fase 2 tinham numeração própria; a correspondência com a numeração oficial do guia está na D22.
 
 Registrar as decisões **antes** de ver o resultado final serve para mostrar que as escolhas não foram ajustadas para favorecer o resultado.
 
 ---
 
+<a id="d1"></a>
 ### D1. Objetivo do projeto (1.1) — 07/12/2026
 
 > **Substituída por D13.**
@@ -14,6 +15,7 @@ Registrar as decisões **antes** de ver o resultado final serve para mostrar que
 
 **Por quê:** o desempenho nas provas (quem foi para o Flop, histórico de vitórias) já prevê boa parte das eliminações. A pergunta interessante é se a fala acrescenta algo a isso, e não apenas se é possível prever.
 
+<a id="d2"></a>
 ### D2. Critério de sucesso (1.2) — 07/12/2026
 
 > **Substituída por D14.**
@@ -29,12 +31,14 @@ Os episódios 1 a 3 de cada temporada, quando ainda quase não há histórico, s
 
 **Por quê C:** com cerca de 53 episódios avaliados, um único acerto a mais muda a taxa em cerca de 2 pontos percentuais. Uma melhora "no geral" pode vir de uma temporada só. Exigir consistência entre temporadas e estabilidade no bootstrap protege contra conclusões tiradas do acaso.
 
+<a id="d3"></a>
 ### D3. Semifinais sem Flop (1.3) — 07/12/2026
 
-**Decisão:** entram na avaliação, marcadas como "episódio sem Flop" e avaliadas também à parte.
+**Decisão:** entram na avaliação, marcadas como "episódio sem Flop" e avaliadas também à parte. *Revista na 2.4 (ver D20): as que revelam as finalistas no próprio vídeo saem da avaliação.*
 
 **Por quê:** são eliminações reais, mas com outra dinâmica (sem prova de Flop). Misturá-las sem marcação distorceria a comparação.
 
+<a id="d4"></a>
 ### D4. Repescagem (1.3) — 07/12/2026
 
 **Decisão:** o episódio de repescagem **não** é um alvo de previsão. Mas a fala dele é usada para os episódios seguintes, e quem volta mantém o histórico acumulado, com uma marca "voltou".
@@ -43,32 +47,37 @@ Os episódios 1 a 3 de cada temporada, quando ainda quase não há histórico, s
 
 **Por quê:** ninguém é eliminado por Flop na repescagem, então não há o que prever ali. Mas o que se fala nela (quem volta, como volta) pode influenciar os episódios seguintes.
 
+<a id="d5"></a>
 ### D5. Convenção do episódio de saída (2.2) — 07/12/2026
 
 **Decisão:** a eliminação pertence ao episódio em que a participante **perdeu o Flop**, e não ao episódio em que a saída foi anunciada (que é o seguinte).
 
 **Por quê:** é o que a wiki usa, e evita vazamento: o anúncio acontece no começo do episódio seguinte, depois do momento em que a previsão é feita.
 
+<a id="d6"></a>
 ### D6. A wiki é o gabarito (2.2) — 07/12/2026
 
 **Decisão:** a tabela da wiki é o gabarito de quem saiu em cada episódio.
 
 **Evidência:** nos 4 casos em que um rascunho anterior discordava da wiki (T1 Mariana, T3 Paloma Barbiezinha, T8 Aysha, T8 eps. 5–6), a legenda confirmou a wiki. Ver notebook 02, seção 2.2.
 
-### D7. Escopo da T8 (1.3, revista na 2.2) — 07/12/2026
+<a id="d7"></a>
+### D7. Escopo da T8 (1.3, revista na 2.2 e em D14) — 07/12/2026
 
-**Decisão:** a temporada 8, em exibição, é avaliada até o ep. 6. Os episódios seguintes ficam para a previsão ao vivo (tarefa opcional 6.4), que começa quando o ep. 7 (repescagem) for ao ar.
+**Decisão:** da temporada 8, em exibição na coleta, entram os eps. 1 a 6. Eles formam a etapa de homologação (D14). Os episódios seguintes ficam para a etapa de produção, a previsão ao vivo, que começa quando o ep. 7 (repescagem) for ao ar.
 
 **Por quê:** a análise principal não depende do ep. 7 (ver D4), então não há motivo para esperar por ele.
 
+<a id="d8"></a>
 ### D8. Nome da participante Mhanuela com H (2.2) — 07/12/2026
 
 **Decisão:** separar dois usos do nome.
 
-- **Na busca nas legendas (modelo):** vale o nome usado **na época do programa**, porque é o que aparece na fala. Ele entra como variação no dicionário de nomes (3.1).
+- **Na busca nas legendas (modelo):** vale o nome usado **na época do programa**, porque é o que aparece na fala. Ele entra como variação no dicionário de nomes (D9).
 - **Na identificação e nos relatórios:** a participante é identificada pelo nome atual, **Mhanuela com H**, como na wiki, e é assim que aparece em tabelas, gráficos e textos.
 
-### D9. Dicionário de nomes: regra para grafias e apelidos (2.3 → 3.1) — 07/12/2026
+<a id="d9"></a>
+### D9. Dicionário de nomes: regra para grafias e apelidos (2.3; aplicada na fase 3) — 07/12/2026
 
 **Decisão:** o dicionário inclui, além do nome oficial, apelidos e grafias da legenda. Uma variação entra se **pelo menos 8 de 10 ocorrências sorteadas** forem de fato a participante. Quando não houver forma confiável (caso da Ella, escrita igual ao pronome "ela"), as variáveis de fala dela ficam como **"sem dado"**, e não zero. A lista final é validada pela autora.
 
@@ -76,12 +85,14 @@ Os episódios 1 a 3 de cada temporada, quando ainda quase não há histórico, s
 
 **Por quê:** só com o nome oficial, 44% das participantes em jogo ficam sem nenhuma menção num episódio, e de forma desigual: somem justamente as de nome estilizado. Incluir variações sem checar troca o problema por menções falsas ("ela", "well"). Zero diria ao modelo "ninguém falou dela", o que seria falso; "sem dado" é a informação honesta. Ver notebook 02, seção 2.3.
 
+<a id="d10"></a>
 ### D10. Não usar a informação de quem fala (2.3) — 07/12/2026
 
 **Decisão:** as variáveis de fala não vão depender de saber quem está falando (jurada, apresentador ou participante).
 
 **Por quê:** só as temporadas 3 e 4 marcam quem fala. Variáveis que existem em apenas 2 das 8 temporadas não permitiriam treinar e avaliar o modelo de forma comparável entre temporadas.
 
+<a id="d11"></a>
 ### D11. Organização do código (transversal) — 07/12/2026
 
 **Decisão:** um notebook por fase do CRISP-DM em `notebooks/`, que conta a análise com texto e resultados, e a lógica reutilizável em `src/`. Nenhuma análise fica fora do repositório. As decisões ficam neste arquivo.
@@ -90,6 +101,7 @@ Os episódios 1 a 3 de cada temporada, quando ainda quase não há histórico, s
 
 **Por quê:** os notebooks mostram o raciocínio e os resultados lado a lado, que é o que quem avalia o portfólio lê; o `src/` evita duplicar código entre notebooks e scripts.
 
+<a id="d12"></a>
 ### D12. Dados que não vão para o GitHub (1.4) — 07/12/2026
 
 **Decisão:** as legendas completas não são publicadas, porque são conteúdo do canal. A wiki de fãs é citada com crédito, conforme sua licença (CC BY-SA). Os notebooks mostram só trechos curtos das legendas, como evidência.
@@ -100,7 +112,8 @@ Os episódios 1 a 3 de cada temporada, quando ainda quase não há histórico, s
 
 As decisões D1 e D2 partiam de uma pergunta comparativa: se a fala acrescenta informação ao desempenho registrado na wiki. A intenção original do projeto, porém, é outra: prever a eliminação **a partir das transcrições**. As decisões abaixo registram essa redefinição. D1 e D2 ficam acima, marcadas como substituídas, para manter o histórico.
 
-### D13. Objetivo (substitui D1) — 07/12/2026
+<a id="d13"></a>
+### D13. Objetivo (1.1, substitui D1) — 07/12/2026
 
 **Decisão:** prever, a cada episódio, qual participante será eliminada, usando como dado de entrada **apenas a transcrição dos vídeos**. A wiki de fãs é usada só como gabarito (quem de fato saiu), nunca como entrada do modelo.
 
@@ -108,30 +121,33 @@ As decisões D1 e D2 partiam de uma pergunta comparativa: se a fala acrescenta i
 
 **Consequência:** a linha de base que usava o histórico de provas da wiki (`src/baseline.py`) foi removida do repositório. A base de modelagem (`src/montar_base.py`) ainda usa esse histórico e será refeita na fase 3.
 
-### D14. Avaliação (substitui D2) — 07/12/2026
+<a id="d14"></a>
+### D14. Avaliação (1.2, substitui D2) — 07/12/2026
 
 **Decisão:** começar com uma avaliação enxuta.
 
-- **Métricas:** *top-1* (a participante apontada como mais provável foi a eliminada), principal; e *top-2* (a eliminada estava entre as duas mais prováveis).
+- **Métricas:** *top-1* (a participante apontada como mais provável foi a eliminada), principal; e *top-2* (a eliminada estava entre as duas mais prováveis). *Revisto em 13/12/2026 (D21): o top-1 e o top-2 saíram da avaliação e a métrica passou a ser o escore de Brier.*
 - **Referência:** o acerto esperado de um palpite aleatório entre as participantes do Flop que **não** foram anunciadas como vencedoras ou salvas ao fim do episódio. Ela representa o que qualquer espectador sabe ao terminar de assistir. O resultado do modelo é reportado ao lado dela, sem critério de aprovação.
 - **Etapas, como numa esteira de desenvolvimento:**
   - *desenvolvimento:* temporadas 1 a 7, treinando em seis e testando na que ficou de fora, uma de cada vez;
   - *homologação:* temporada 8 (eps. 1 a 6), guardada sem uso e avaliada uma única vez, com o modelo já fechado;
-  - *produção:* previsão de episódios ainda não exibidos, quando o modelo estiver maduro (tarefa 6.4).
+  - *produção:* previsão de episódios ainda não exibidos, quando o modelo estiver maduro (fase 6).
 
 **Opções consideradas:** critério de aprovação contra uma referência (vencer em pelo menos 6 de 7 temporadas, com *bootstrap*); meta fixa de acerto; comparação com palpites de fãs.
 
 **Por quê:** um número de acerto isolado não diz se o modelo é bom; a referência dá a escala. A esteira separa os dados usados para desenvolver o modelo dos usados para avaliá-lo de forma independente. Critérios mais rigorosos podem ser adicionados depois, se necessário.
 
-### D15. Momento da previsão e vazamento — 07/12/2026
+<a id="d15"></a>
+### D15. Momento da previsão e vazamento (1.3) — 07/12/2026
 
-**Decisão:** a previsão é feita **ao fim do episódio N**, com a transcrição completa dele, inclusive o anúncio de quem venceu ou se salvou do Flop. A transcrição do episódio N+1, em que a eliminação é anunciada, nunca é usada. Episódios em que a eliminação é dita no próprio vídeo (identificados até agora: T6 ep. 5 e T8 ep. 6) ficam marcados e fora da avaliação.
+**Decisão:** a previsão é feita **ao fim do episódio N**, com a transcrição completa dele, inclusive o anúncio de quem venceu ou se salvou do Flop. A transcrição do episódio N+1, em que a eliminação é anunciada, nunca é usada. Episódios em que a eliminação é dita no próprio vídeo (identificados até agora: T6 ep. 5, T8 ep. 6 e, desde a tarefa 2.4, T1 ep. 4 e as semifinais sem Flop T3 ep. 8, T4 ep. 8, T6 ep. 10 e T7 ep. 8) ficam marcados e fora da avaliação. A lista fica em `src/dados.py` (`SAIDA_DITA_NO_VIDEO`).
 
 **Opções consideradas:** cortar a transcrição no anúncio do Flop ou antes do resultado do Flop, o que exigiria mapear as partes de cada episódio.
 
 **Por quê:** reproduz a situação de quem acabou de assistir ao episódio. Com a wiki fora da entrada (D13), não há mais um modelo sem fala com menos informação a ser comparado, então não é preciso cortar o vídeo. O que continua proibido é usar a resposta: o episódio seguinte e os casos em que a saída é dita.
 
-### D16. Primeiras variáveis extraídas da fala — 07/12/2026
+<a id="d16"></a>
+### D16. Primeiras variáveis extraídas da fala (fase 3) — 07/12/2026
 
 **Decisão:** começar com três grupos de variáveis por participante e episódio:
 
@@ -143,3 +159,197 @@ Ficam para depois: o tom das palavras ditas perto do nome (análise de sentiment
 
 **Por quê:** são contagens simples, fáceis de conferir e de explicar. As mais complexas só entram se as simples não bastarem.
 
+<a id="d17"></a>
+### D17. Fases sem código ficam em texto (1.4, ajusta D11) — 07/12/2026
+
+**Decisão:** uma fase que não exige código é documentada como texto em `docs/`, numerado pela fase (ex.: `docs/01_entendimento_do_negocio.md`, que reúne contexto, objetivo, escopo, avaliação, premissas e riscos, restrições e plano). Só as fases com código têm notebook em `notebooks/`.
+
+**Opções consideradas:** um notebook `01` em `notebooks/`; uma seção a mais no README.
+
+**Por quê:** um notebook sem código seria só texto, num formato pensado para código; e o README ficaria longo demais, misturando apresentação com documentação de método.
+
+<a id="d18"></a>
+### D18. Critério de aprovação: decidir depois da tarefa 2.4 (1.2, complementa D14) — 07/12/2026
+
+*Resolvida em 13/12/2026: o critério foi fixado na D21.*
+
+**Decisão:** o critério de aprovação do modelo só será fixado depois da tarefa 2.4, que verifica se a fala permite identificar quem foi para o Flop e quem venceu ou se salvou dele. Até lá, vale a D14 (resultado reportado ao lado da referência, sem critério).
+
+**Opções consideradas:** (A) fixar agora: top-1 nas T1 a T7 somadas acima da referência da D14, por teste de permutação unilateral com p < 0,05, e temporadas, T8, semifinais sem Flop e top-2 apenas descritivos; (B) decidir depois da 2.4; (C) manter sem critério.
+
+**Por quê B:** o número que o critério exige depende da referência, e a referência depende da 2.4. Uma conta preliminar, feita com a tabela da wiki só como gabarito, mostrou:
+
+- **T1 a T7:** 41 episódios com Flop avaliáveis (40 depois da 2.4, ver D19). Sorteando entre todas as participantes do Flop, o acerto ao acaso é de 40% (top-1). Com essa referência, seriam necessários 22 acertos em 41 (54%) para p < 0,05.
+- **Por temporada:** de 4 a 7 episódios avaliáveis. Um acerto muda a taxa em 15 a 25 pontos, então critérios por temporada medem sorte.
+- **Homologação (T8, eps. 1 a 6):** só 3 episódios avaliáveis (ep. 2 com desistência e sem eliminação; ep. 5 sem eliminação; ep. 6 com a saída dita no vídeo). Nenhum teste estatístico é possível ali.
+- **Top-2:** em 21 dos 41 episódios o Flop tem 2 participantes, e o top-2 acerta sempre. Ele só informa nos Flops de 3 ou mais.
+- **Risco:** a referência da D14 tira do sorteio quem foi anunciada como vencedora ou salva do Flop. Se esse anúncio for comum, a referência chega perto de 100% e o critério "superar a referência" deixa de fazer sentido. A 2.4 responde isso.
+
+**Pendência:** essa conta foi feita fora do repositório. *Resolvida em 13/12/2026: o critério foi fixado na D21 (escore de Brier), e a conta de acertos deixou de ser necessária.*
+
+<a id="d19"></a>
+### D19. Conferência da 2.4 por amostra (2.4) — 07/12/2026
+
+**Decisão:** a tarefa 2.4 confere a fala numa amostra sorteada (semente 24) de 2 episódios por temporada da T1 à T7, mais os 3 episódios avaliáveis da T8, num total de 17. A extração completa fica para a fase 3, feita por código.
+
+**Opções consideradas:** (A) amostra de 17 episódios; (B) todos os 44 episódios avaliáveis com Flop.
+
+**Por quê A:** a 2.4 pergunta se a fala serve, e uma amostra que cobre todas as temporadas responde isso sem antecipar o trabalho de extração. O sorteio evita escolher sem querer os episódios mais fáceis.
+
+**Resultado** (notebook 02, seção sobre a fala e o Flop, tarefa 2.3 do guia; `reports/2_3_conferencia_flop_amostra.csv`): a fala identifica o Flop nos 17 episódios. Ao fim do episódio sobram 2 candidatas (13 de 16 episódios válidos) ou 3 (3 de 16). A referência da D14 fica em cerca de 47% na amostra, e não perto de 100%. O critério de aprovação foi fixado depois disso (D21); o notebook mostra o que 40 episódios conseguem provar. Achados de vazamento: (1) na T1 ep. 4 o resultado do Flop é anunciado no próprio vídeo ("foi a Renata... você fica", seguido da despedida da Ju); **decidido em 07/12/2026:** o episódio sai da avaliação, como os outros em que a saída é dita no vídeo (D15), e T1–T7 ficam com 40 episódios avaliáveis. (2) Episódios recentes terminam com uma prévia do episódio seguinte (110 a 190 palavras). **Decidido em 07/12/2026: a prévia fica na legenda.** Ela mostra a próxima prova e trechos soltos, sem resultados, e nos 8 episódios da amostra que têm prévia nenhuma das candidatas à eliminação é citada pelo nome nela (a única ocorrência, "ela", é o pronome); portanto não entrega a resposta nem altera a contagem de menções. (3) O episódio que fecha a final revela as finalistas na maioria das temporadas (T1, T3, T4, T6, T7; não na T2 nem na T5), o que conflita com a D3 nas semifinais sem Flop. **Decidido em 07/12/2026:** ver D20.
+
+<a id="d20"></a>
+### D20. Semifinais sem Flop que revelam as finalistas saem da avaliação (2.4, revê D3) — 07/12/2026
+
+**Decisão:** as semifinais sem Flop em que o próprio vídeo revela quem vai para a final ficam fora da avaliação, como os outros episódios em que a saída é dita no vídeo (D15). São a T3 ep. 8, T4 ep. 8, T6 ep. 10 e T7 ep. 8, incluídas em `src/dados.py` (`SAIDA_DITA_NO_VIDEO`). As demais semifinais sem Flop (T5 ep. 8, T6 ep. 9 e T7 ep. 7) terminam em "é você", com o nome cortado na edição, e continuam na avaliação, marcadas e avaliadas à parte (D3).
+
+**Opções consideradas:** (A) tirar da avaliação; (B) manter, como dizia a D3.
+
+**Por quê A:** com a resposta dita no vídeo, acertar nesses episódios não mede nada. Como eles não têm Flop, a decisão não muda os 40 episódios com Flop avaliáveis da T1 à T7.
+
+**Como foi conferido:** fim da legenda dos 7 episódios com eliminação e sem Flop (tabela `progresso_wiki_longo.csv`), durante a tarefa 2.4.
+
+<a id="d21"></a>
+### D21. Critério de aprovação: escore de Brier contra o palpite aleatório (1.2, completa D14 e D18; tira o top-1 e o top-2) — 13/12/2026
+
+**Decisão:** o modelo é aprovado se o seu **escore de Brier médio** nas temporadas 1 a 7 somadas for melhor que o do palpite aleatório, por teste de permutação unilateral com p < 0,05. É o **único critério de aprovação**. O **top-1 e o top-2 saem da avaliação**: não são critério nem número de apresentação (o top-2 acerta sempre nos episódios com 2 candidatas, 80% do total). Temporadas isoladas, T8 (homologação) e semifinais sem Flop ficam só descritivas.
+
+**O que é o escore de Brier:** para cada candidata à eliminação, mede a diferença entre a probabilidade que o modelo deu e o que aconteceu (1 se foi a eliminada, 0 se não), eleva ao quadrado e soma; depois tira a média dos episódios. Menor é melhor. Um palpite que dá a mesma chance a todas as *k* candidatas tem Brier (*k* − 1) / *k*, cerca de 0,53 nos 40 episódios.
+
+**Opções consideradas:** (A) acertos de primeira contra o sorteio, p < 0,05 (cerca de 25 acertos em 40); (B) ganho mínimo sobre o sorteio (*skill score*), cerca de 23 em 40; (C) sem critério; (D) Brier contra o sorteio.
+
+**Por quê D:** (1) a base é pequena, e contar só acertos e erros desperdiça informação: o Brier também usa a confiança do modelo. Em simulação com 40 episódios, um modelo que acerta 63% das vezes é aprovado em 61% dos casos pela regra de acertos e em 85% pelo Brier, mantendo os falsos positivos em 3% a 5%. (2) O Brier é uma medida "estritamente própria": o melhor para o modelo é informar a probabilidade em que realmente acredita (Gneiting e Raftery, 2007). Testei a probabilidade média dada à eliminada, que tem o mesmo poder, mas recompensa exagerar na confiança, e a descartei. (3) Escolhi o Brier em vez do escore logarítmico porque este castiga muito um único erro grave, e com 40 episódios isso pesa; os dois tiveram o mesmo poder na simulação. (4) O teste de permutação é o recomendado para amostras pequenas na literatura de avaliação de classificadores.
+
+**Limites:** o modelo precisa produzir probabilidades por candidata. Com 40 episódios, só modelos com sinal forte são aprovados com folga (ver tabela no notebook 02, seção 2.4); um modelo razoável pode reprovar, e isso quer dizer "sem prova estatística", não "inútil". A simulação usa um modelo idealizado; o poder real só se conhece na fase 4. O Brier do sorteio (0,53) e o número de episódios serão recalculados na fase 3 com todos os episódios. Código em `src/avaliacao.py`.
+
+<a id="d22"></a>
+### D22. Plano refeito a partir das tarefas oficiais do guia CRISP-DM (todas as fases) — 13/12/2026
+
+**Decisão:** o plano do projeto (quadro) passa a seguir as tarefas e os produtos definidos no guia oficial CRISP-DM 1.0, em vez de tarefas numeradas por nós. O trabalho já feito foi mantido e encaixado nas tarefas oficiais; as lacunas foram marcadas. A referência do guia (tarefas, produtos e princípios) está salva no documento `claude/crisp-dm-guia.md` do projeto no Claude, e uma tarefa só conta como feita se o seu produto existe.
+
+**Opções consideradas:** (A) refatorar mantendo o que já foi validado; (B) recomeçar do zero, descartando decisões e código.
+
+**Por quê A:** as decisões, o código e os resultados não dependem de como as tarefas foram numeradas, e o próprio guia trata o processo como iterativo. Recomeçar do zero descartaria trabalho já testado.
+
+**Motivo da mudança:** o plano antigo misturava tarefas de fases diferentes (por exemplo, a "primeira exploração" estava na fase 2 sem que a descrição e a exploração dos dados estivessem completas), e a fase 2 foi dada como concluída sem todos os produtos do guia.
+
+**Correspondência da numeração antiga da fase 2 com a oficial:**
+
+| Antes | Agora |
+|---|---|
+| 2.1 Inventário | parte de 2.1 Coletar (documento de coleta) e parte de 2.2 Descrever (contagens por temporada) |
+| 2.2 Conferência do gabarito | 2.4 Verificar a qualidade dos dados |
+| 2.3 Qualidade das legendas | 2.4 Verificar a qualidade dos dados |
+| 2.4 A fala diz quem foi para o Flop | 2.3 Explorar os dados |
+| 2.5 Primeira exploração (menções) | 2.3 Explorar os dados (ainda não feita) |
+
+As decisões D5 a D10, D18, D19 e D20 mostram a numeração antiga no título; vale esta tabela.
+
+**Situação depois da refatoração:** fase 1 parcial (faltam o critério de sucesso do projeto como peça de portfólio, o inventário de recursos, o glossário, custos e benefícios, e a avaliação inicial de ferramentas e técnicas); fase 2 com 2.1 feita e 2.2, 2.3 e 2.4 parciais; fases 3 a 6 só com os nomes das tarefas oficiais.
+
+<a id="d23"></a>
+### D23. Critérios de sucesso do negócio (1.1) — 13/12/2026
+
+**Decisão:** o projeto é considerado bem-sucedido, como peça de portfólio, se cumprir três critérios: (1) reprodutível, em dois níveis: a partir das variáveis publicadas, quem seguir o README refaz o modelo, a avaliação e os resultados; a partir das legendas, quem refizer a coleta chega às mesmas variáveis, desde que as legendas continuem iguais no YouTube; (2) honesto: o critério de aprovação e as decisões estão registrados com data anterior ao resultado, e o resultado é publicado como saiu; (3) compreensível: quem não conhece o programa entende a pergunta e o resultado só pelo README.
+
+**Opções consideradas:** os três critérios acima, mais um quarto: "o modelo passa no teste estatístico".
+
+**Por que sem o quarto:** o critério de negócio é diferente do técnico (o guia do CRISP-DM os separa). O teste estatístico já é o critério técnico da tarefa 1.3. Como critério de negócio, tornaria o projeto um fracasso mesmo com um trabalho bem feito e um resultado negativo honesto.
+
+**Base:** o guia do CRISP-DM pede critérios mensuráveis quando possível, ligados a um objetivo, com indicação de quem julga os subjetivos. O critério "compreensível" é subjetivo, e o leitor que o julga ainda será definido.
+
+**Limite e revisão:** as legendas completas não são publicadas, então o nível 2 da reprodutibilidade depende de refazer a coleta (`docs/coleta.md`). A redação em dois níveis foi adotada no mesmo dia, a pedido da autora, depois de notar que o critério original prometia mais do que o projeto consegue entregar. Verificado em 13/12/2026 na ajuda oficial do YouTube: as legendas automáticas podem mudar, porque o YouTube diz melhorar continuamente o reconhecimento de fala e o criador pode editar a legenda (a edição gera uma nova faixa). Não foi encontrada fonte dizendo se legendas antigas são geradas de novo, e a mudança não foi testada nos vídeos do projeto. A data da extração das legendas usadas aqui (07/12/2026) está no próprio arquivo bruto.
+
+<a id="d24"></a>
+### D24. Prazo e escopo da versão 1 (1.2) — 13/12/2026
+
+**Decisão:** a autora quer terminar o projeto em até uma semana. A versão 1 será publicada até 20/12/2026, com as seis fases do guia completas, o teste nas temporadas 1 a 7 e a homologação na temporada 8 (episódios 1 a 6). A previsão ao vivo dos episódios seguintes da T8 fica como continuação, descrita no plano de monitoramento (tarefa 6.2).
+
+**Opções consideradas:** (A) versão 1 sem a previsão ao vivo (escolhida); (B) esperar o fim da T8 para incluir a previsão ao vivo.
+
+**Por que A:** a T8 tem 11 episódios mais a final ao vivo, um por semana, às terças. Em uma semana saem no máximo um ou dois episódios novos, o que não permite um teste ao vivo com sentido. A conta de que o episódio 11 sai por volta de 5 de janeiro é estimativa, não consta nas fontes.
+
+**Calendário estimado (não é teste):** 14/12 fechar fases 1 e 2; 15 e 16/12 fase 3; 17 e 18/12 fase 4; 19/12 fase 5; 20/12 fase 6.
+
+**Riscos:** o modelo pode não passar no teste estatístico com só 40 episódios (resultado negativo é publicado como saiu, ver D23); a fase 3 pode estourar o prazo; o direito de uso das legendas ainda não foi confirmado.
+
+<a id="d25"></a>
+### D25. Direito de uso das legendas (1.2) — 13/12/2026
+
+**Decisão:** manter o plano e registrar o risco com transparência: nenhuma legenda completa vai para o GitHub; a coleta é documentada como foi feita (`docs/coleta.md`); o README avisa que o texto original pertence ao canal e que o projeto publica só contagens, variáveis e resultados.
+
+**Opções consideradas:** (A) manter e registrar o risco (escolhida); (B) pedir permissão escrita ao canal antes de publicar; (C) publicar só código e resultados, sem as tabelas derivadas das legendas.
+
+**Por que A:** não atrasa o prazo da versão 1 (D24) e mantém a reprodutibilidade no nível das variáveis (D23). B pode demorar mais que a semana; C perde parte da reprodutibilidade.
+
+**Base e limites:** os Termos de Serviço do YouTube (versão em inglês, lida em trechos nos resultados de busca; a página oficial não pôde ser aberta) proíbem acessar o serviço por meios automatizados e reproduzir ou usar o conteúdo sem autorização ou permissão escrita. Não foi verificado se a coleta do projeto (via navegador) conta como automatizada, e isto não é parecer jurídico. O risco não desaparece; fica explícito. A permissão do canal (opção B) continua possível a qualquer momento.
+
+<a id="d26"></a>
+### D26. Ordem de trabalho: primeiro uma linha simples de ponta a ponta (1.4) — 13/12/2026
+
+**Decisão:** o trabalho segue a ordem usada na prática, e as tarefas do guia do CRISP-DM ficam como etiquetas de documentação. Seis passos: (1) problema e métrica; (2) dados; (3) teste de sinal mais simples: a candidata mais citada no episódio é quem sai? (sem modelo, nos 17 episódios já conferidos; exploratório, não conta para o critério de aprovação); (4) primeira linha completa, com menções cruas, modelo simples, escore de Brier e teste de permutação; (5) melhorar: dicionário de nomes, desempenho anunciado na fala e histórico, decididos antes de olhar o resultado; (6) avaliar e entregar: homologação na T8, relatório e README, com os fracassos incluídos. As lacunas das tarefas 1.2 e 1.4 do guia viram documentação a completar, sem travar os passos seguintes.
+
+**Opções consideradas:** (A) manter uma fase inteira por vez, como estava; (B) a ordem acima (escolhida).
+
+**Por que B:** a prática recomendada é começar por métrica e primeiro modelo simples, com o fluxo de dados correto, e só depois sofisticar (Rules of Machine Learning, do Google; ver docs/referencias.md, R9). No plano anterior, a fase 3 inteira vinha antes de qualquer modelo, e só no fim se saberia se a fala tem sinal. O guia do CRISP-DM diz que a sequência das fases não é rígida (R1).
+
+**Limites:** o guia do Google foi escrito para sistemas de empresa, não para um projeto pessoal; foi lido por trechos, não por inteiro. A ordem proposta é uma adaptação nossa e não foi testada. Atenção: variáveis escolhidas olhando o resultado das T1 a T7 invalidariam o teste de permutação; por isso o passo 5 exige decidir antes de olhar.
+
+
+<a id="d27"></a>
+### D27. Uma especificação curta por tarefa, ligada ao quadro (transversal) — 13/12/2026
+
+**Decisão:** cada cartão do quadro tem um arquivo de especificação em `docs/tarefas/`, a partir de `_modelo.md`: objetivo, "pronto quando" conferível, entradas, saídas, de quem depende, o que alimenta, decisões ligadas e resultado. O quadro traz só o mínimo e aponta para o arquivo. Os arquivos se citam entre si por link direto nos dois sentidos. Limite: cerca de 230 palavras por arquivo (escolha nossa, sem fonte; limitar por linhas não funcionava, porque as linhas podiam ser longas), só os campos do modelo, incluindo "Fora do escopo"; o arquivo só cresce ao preencher o resultado e ao acrescentar links de decisões. Não há conferência automática: a conferência é manual, antes de marcar a tarefa como pronta. A especificação de um cartão é criada quando ele entra em Próximo, não antes (hoje existem 3). Nome do arquivo: fase, número da primeira tarefa do guia que o cartão cobre e assunto (`2_3_teste_de_sinal.md`).
+
+**Publicação:** as especificações vão para o GitHub com o resto do repositório (a autora escolheu publicar, em vez de mantê-las só no computador); o README explica que são documentação de trabalho. Um script de conferência chegou a ser criado e foi apagado no mesmo dia, a pedido da autora: estava fora do guia do CRISP-DM, só conferia a forma (campos, tamanho, links) e nada garantia que alguém o rodasse. Regra da autora: nada fora do guia deve ser criado.
+
+**Opções consideradas:** (A) um arquivo por tarefa (escolhida pela autora); (B) um documento único com uma seção por tarefa (minha recomendação inicial).
+
+**Por que A:** a autora preferiu links diretos e rastro claro entre os arquivos. O custo é ter até 24 arquivos; criá-los só quando o cartão entra em Próximo evita documentos que ninguém lê.
+
+**Base e limites:** combina práticas verificadas em busca: documentação junto do código no mesmo repositório ("docs as code", Write the Docs), critérios de aceitação por item como "definição de pronto" (Atlassian) e a ideia de documentação viva (Martraire), com o aviso de que "viva" sem regra de atualização vira documento parado. Não encontrei fonte para o limite de tamanho nem para o crescimento controlado: são desenho nosso, sem teste. O "pronto quando" aponta para algo que existe ou roda, porque uma lista marcada não prova que o trabalho foi feito. Links para o GitHub só funcionam depois da publicação, que exige autorização da autora.
+
+
+<a id="d28"></a>
+### D28. Estrutura e escopo do repositório (transversal) — 13/12/2026
+
+**Decisão:** o repositório segue o modelo mais usado em ciência de dados (Cookiecutter Data Science), adaptado ao CRISP-DM. O que já existia não limita a estrutura: o que não couber é movido, refeito ou apagado. **Estado: definida; a migração dos arquivos ainda não foi feita** (ver "Migração").
+
+**Estrutura-alvo**
+
+| Caminho | O que contém |
+|---|---|
+| `README.md`, `LICENSE`, `requirements.txt`, `.gitignore` | vitrine, licença, ambiente com versões fixas, o que não vai ao GitHub |
+| `data/raw/` | dados originais, nunca editados (legendas completas fora do GitHub) |
+| `data/interim/` | tabelas intermediárias geradas por código (contagens, amostras, descrições) |
+| `data/processed/` | tabelas finais que entram no modelo, geradas por código |
+| `previsao_cdb/` | todo o código reutilizável (hoje `src/`); notebooks só chamam funções daqui |
+| `notebooks/` | um por fase que precisa de código: `<fase>_<assunto>.ipynb`, com texto e saídas salvas |
+| `docs/` | `01_entendimento_do_negocio.md`, `decisoes.md` e `tarefas/` (uma ficha por tarefa, D27) |
+| `references/` | origem dos dados (`coleta.md`) e fontes consultadas (`referencias.md`) |
+| `reports/` | só os entregáveis da fase 6 (relatório final e figuras); criada quando existir o primeiro |
+| `coleta/` | script de extração das legendas (JavaScript; fica à parte do módulo Python) |
+| `models/` | só se houver modelo treinado salvo (fase 4); não criar antes |
+
+**Regras de escopo**
+1. Todo arquivo é (a) produto de uma tarefa do guia do CRISP-DM, (b) código usado por um notebook, (c) dado, ou (d) apoio listado na tabela acima. Não cabe em nenhum: não entra.
+2. Dado bruto não se edita; toda tabela de `interim/` e `processed/` nasce de código e se refaz rodando de novo (CSV com ";" e UTF-8 com BOM).
+3. Lógica que se repete ou que o notebook precisa de novo vai para `previsao_cdb/`; o notebook explica e chama.
+4. Nome de tabela intermediária: `<nº da tarefa>_<assunto>.csv` (ex.: `2_4_mencoes_por_participante_episodio.csv`).
+5. Pasta nova só com decisão registrada aqui; pasta vazia não existe.
+6. Mudou a estrutura: atualizar a tabela do README e esta decisão no mesmo dia.
+
+**Migração (nada feito ainda)**
+- `src/` → `previsao_cdb/`; trocar os imports do notebook 02.
+- `reports/2_*.csv` (4 tabelas) → `data/interim/`.
+- `docs/coleta.md` e `docs/referencias.md` → `references/`.
+- `docs/revisao_do_plano.md`: seus 4 pontos viram cartões no quadro e o arquivo é apagado.
+- `montar_base.py` e `base_treino.csv` ficam até a tarefa 3.1 (o notebook 02 ainda os lê); depois são refeitos.
+- A contagem de menções, hoje dentro do notebook 02, vai para `previsao_cdb/` na 3.1.
+- Teste de que nada quebrou: antes de mover, commit local de segurança (com autorização); depois, regerar as 4 tabelas de `data/processed/`, comparar com as atuais e rodar o notebook 02 do início ao fim.
+
+**Opções consideradas:** (A) manter a estrutura que já existia e só escrever regras (minha primeira proposta); (B) adotar o modelo de mercado adaptado, mesmo com refatoração (escolhida pela autora); (C) uma pasta por fase do CRISP-DM, como em alguns modelos de exemplo.
+
+**Por que B:** é o formato que quem avalia um portfólio reconhece. C duplica pastas e separa tabelas que o código lê juntas.
+
+**Base e limites:** Cookiecutter Data Science, páginas oficiais (home e "opinions"), lidas por inteiro: dados brutos imutáveis, divisão raw/interim/processed, referências, relatórios, módulo de código e notebooks para explorar e comunicar. Modelos de CRISP-DM em repositórios são livres; só vi trechos. **Escolhas nossas, sem fonte:** `references/` receber `coleta.md` e `referencias.md`; a regra de nome das tabelas; a regra 1. **Não adotados por ora:** `Makefile` (Windows), `pyproject.toml` (só preciso se o módulo for instalado; hoje roda com `python -m` na raiz), iniciais do autor no nome do notebook (projeto de uma pessoa). Não testei a migração.

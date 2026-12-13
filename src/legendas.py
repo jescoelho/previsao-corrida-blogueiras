@@ -6,6 +6,9 @@ import difflib
 import re
 from collections import Counter
 
+import numpy as np
+import pandas as pd
+
 from src.nomes import normalizar
 
 # Marcações entre colchetes que descrevem som, não quem fala. As descrições
@@ -61,3 +64,27 @@ def trechos(segmentos: list, padrao: str, janela=1, limite=300) -> list:
             junto = " ".join(s[1] for s in segmentos[max(0, i - janela): i + janela + 1])
             saida.append((tempo, junto[:limite]))
     return saida
+
+
+# Palavras que marcam os anúncios de Flop, salvas e saída no fim do episódio.
+PADRAO_ANUNCIOS = r"flop|salv|semana que vem|semifinal|sai hoje|deixa a corrida|é você"
+
+
+def final_do_episodio(segmentos: list, fracao=0.85) -> list:
+    """Segmentos do trecho final do episódio (a partir de `fracao` do total),
+    onde ficam os resultados da prova principal e do Flop."""
+    return segmentos[int(len(segmentos) * fracao):]
+
+
+def sortear_amostra(episodios: pd.DataFrame, por_temporada=2, semente=24,
+                    inteiras=(8,)) -> pd.DataFrame:
+    """Sorteia `por_temporada` episódios de cada temporada (sem reposição, em
+    ordem de temporada), com semente fixa. Temporadas em `inteiras` entram completas."""
+    rng = np.random.default_rng(semente)
+    partes = []
+    for t, d in episodios.groupby("temporada"):
+        if t in inteiras:
+            partes.append(d)
+        else:
+            partes.append(d.iloc[sorted(rng.choice(len(d), por_temporada, replace=False))])
+    return pd.concat(partes)
