@@ -57,7 +57,7 @@ Para o projeto como um todo, quero que ele seja:
 
 ### Riscos e cuidados
 
-- **São poucos episódios, cerca de 40.** Pode faltar prova mesmo que a fala ajude. Nesse caso, digo isso.
+- **São poucos episódios: 43.** Pode faltar prova mesmo que a fala ajude. Nesse caso, digo isso.
 - **A legenda escreve os nomes pelo som.** Vou montar uma lista de grafias e conferir por amostra.
 - **A legenda nem sempre mostra quem está falando.** O palpite não vai depender disso.
 - **A wiki pode ter erro.** Casos duvidosos são conferidos na própria fala.

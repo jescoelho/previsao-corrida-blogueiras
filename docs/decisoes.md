@@ -3,7 +3,7 @@
 > **Papel:** registro de cada decisão (data, opções, motivo) e, no topo, a lista das que estão em vigor.  
 > **Escopo:** cobre decisões e seus motivos; não cobre o estado das tarefas nem o código.  
 > **Tarefa do guia:** transversal (apoia 1.4 e 5.2).  
-> **Atualizado em:** 13/12/2026 · **Atualize quando:** toda decisão nova ou substituída, no mesmo dia, incluindo o bloco "Decisões em vigor".
+> **Atualizado em:** 14/12/2026 · **Atualize quando:** toda decisão nova ou substituída, no mesmo dia, incluindo o bloco "Decisões em vigor".
 
 
 Cada decisão do projeto, na ordem em que foi tomada, com as opções consideradas e o motivo da escolha. O número entre parênteses é a tarefa (ou a fase) do plano CRISP-DM em que a decisão aconteceu. Até 13/12/2026 as tarefas da fase 2 tinham numeração própria; a correspondência com a numeração oficial do guia está na D22.
@@ -19,6 +19,9 @@ Registrar as decisões **antes** de ver o resultado final serve para mostrar que
 - **Episódios fora da avaliação (decisões 15 e 20):** T1 ep. 4, T6 ep. 5, T8 ep. 6 e as semifinais T3 ep. 8, T4 ep. 8, T6 ep. 10 e T7 ep. 8, porque a saída é dita no próprio vídeo. As demais semifinais sem Flop entram e são avaliadas também à parte (decisão 3).
 - **Unidade e alvo (decisão 5):** participante por episódio; a eliminação pertence ao episódio em que ela perdeu o Flop, não ao do anúncio.
 - **Gabarito (decisão 6):** a tabela da wiki de fãs diz quem saiu.
+- **Coleta de episódios novos (decisão 40):** manual, vídeo por vídeo, sem robô; a coleta original não é alterada.
+- **Pistas (decisão 39):** como foi no episódio, como vinha indo, quanta atenção recebeu e quanto movimenta o programa (hipótese: quem movimenta mais sai menos).
+- **Candidatas na descrição (decisão 38):** contadas pela wiki, de forma provisória e só para descrever; o palpite continua usando apenas a fala.
 - **Entendimento dos dados recomeçado (decisão 37):** coleta e dados ficam; um notebook por tarefa (`02a_descricao`, `02b_qualidade`, `02c_exploracao`), conclusões em um único texto. Substitui, nesta fase, o "um notebook por fase" das decisões 17 e 28.
 - **Finais (decisão 36):** não são previstas; prever a vencedora fica como extensão futura.
 - **Desistência (decisão 35):** não conta como eliminação.
@@ -467,7 +470,7 @@ As decisões D5 a D10, D18, D19 e D20 mostram a numeração antiga no título; v
 
 **Opções consideradas:** essa regra; deixar o episódio fora da nota.
 
-**Motivo:** há resposta para comparar. É um caso só nas temporadas 1 a 7 (pela wiki). Limite: as porcentagens somam 100%, então o modelo não consegue apostar tudo nas duas. O código da nota (`previsao_cdb/avaliacao.py`) só aceita uma eliminada por episódio e precisa ser ajustado na modelagem.
+**Motivo:** há resposta para comparar. É um caso só nas temporadas 1 a 7 (pela wiki). *Correção de 13/12/2026, ao descrever os dados: esse caso (T6 ep. 5) é um vídeo que revela quem saiu, então fica sem nota; hoje a regra não se aplica a nenhum episódio avaliado.* Limite: as porcentagens somam 100%, então o modelo não consegue apostar tudo nas duas. O código da nota (`previsao_cdb/avaliacao.py`) só aceita uma eliminada por episódio e precisa ser ajustado na modelagem.
 
 ---
 
@@ -501,3 +504,34 @@ As decisões D5 a D10, D18, D19 e D20 mostram a numeração antiga no título; v
 **Opções consideradas:** essa organização; um notebook só, recomeçado em branco.
 
 **Motivo:** o notebook anterior misturava descrição, conferência, qualidade, exploração e critério de sucesso. A qualidade antes, porque contar citações depende de os nomes estarem certos.
+
+---
+
+<a id="d38"></a>
+### D38. Contagem de candidatas na descrição dos dados (2.2) — 13/12/2026
+
+**Decisão:** na descrição, o número de candidatas por episódio é contado pela wiki, marcado como provisório. Não entra no palpite, que usa só a fala.
+
+**Opções consideradas:** contar pela wiki; ler as legendas episódio por episódio.
+
+**Motivo:** ler é mais fiel, mas demora bem mais, e só 17 episódios foram lidos. Limite: o número pode mudar quando a fala for olhada.
+
+---
+
+<a id="d39"></a>
+### D39. Pistas a procurar na fala (2.3) — 14/12/2026
+
+**Decisão:** quatro pistas: como foi no episódio; como vinha indo; quanta atenção recebeu; quanto movimenta o programa (humor, carisma, conflitos, bordões). Hipótese de Jé para a quarta: quem movimenta mais sai menos. Amplia a decisão 16.
+
+**Opções consideradas:** a quarta pista só com carisma e humor; separar em duas; deixar para depois.
+
+**Motivo:** movimentar o programa vai além de ser engraçada, e juntar evita multiplicar pistas com poucos episódios. **Limites:** é a mais difícil de medir (a lista de palavras precisa ser escrita antes) e pode se confundir com a atenção. A hipótese vem de quem assistiu e já conhece os resultados; o teste mais limpo é a temporada 8 e o ao vivo.
+
+<a id="d40"></a>
+### D40. Como coletar episódios novos (2.1) — 14/12/2026
+
+**Decisão:** manual: o programa lê um vídeo por vez no navegador, outro gera o arquivo, e os episódios novos ficam em arquivos separados em `data/raw/`. A coleta original não é alterada.
+
+**Opções consideradas:** (A) manual (escolhida); (B) robô em Python que abre os vídeos sozinho; (C) uma skill ou agente.
+
+**Motivo:** os 68 vídeos já estão coletados, então o trabalho manual é só o de cada episódio novo. O robô seria claramente acesso automatizado ao YouTube, o que aumenta o risco da decisão 25. C dependeria de IA para repetir. **Limites:** refazer a coleta inteira seria trabalhoso; se o YouTube mudar a página, o programa precisa ser ajustado.

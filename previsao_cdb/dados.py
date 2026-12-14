@@ -6,6 +6,7 @@ notebooks leiam os dados sempre do mesmo jeito.
 
 Arquivos brutos (data/raw/), coletados como descrito em references/coleta.md:
   cdb_transcricoes_raw.json  legendas dos episódios no YouTube (não vai para o GitHub)
+  cdb_transcricoes_novas_*.json  episódios coletados depois (também não vão)
   cdb_progresso_wiki.json    tabelas de progresso da wiki de fãs (CC BY-SA)
 """
 import json
@@ -31,9 +32,15 @@ CSV = {"sep": ";", "encoding": "utf-8-sig"}
 
 
 def ler_transcricoes() -> dict:
-    """Legendas por vídeo: {video_id: {"titulo": str, "segmentos": [[tempo, texto], ...]}}."""
-    dados = json.loads(ARQ_TRANSCRICOES.read_text(encoding="utf-8"))
-    return {e["vid"]: e for e in dados["episodios"]}
+    """Legendas por vídeo: {video_id: {"titulo": str, "segmentos": [[tempo, texto], ...]}}.
+
+    Lê a coleta original e, se houver, os arquivos de episódios novos. Um vídeo
+    que já está na coleta original nunca é substituído."""
+    videos = {}
+    for arquivo in [ARQ_TRANSCRICOES, *sorted(BRUTOS.glob("cdb_transcricoes_novas_*.json"))]:
+        for e in json.loads(arquivo.read_text(encoding="utf-8"))["episodios"]:
+            videos.setdefault(e["vid"], e)
+    return videos
 
 
 def ler_wiki() -> dict:

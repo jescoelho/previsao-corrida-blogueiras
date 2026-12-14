@@ -38,7 +38,7 @@ python -m previsao_cdb.preparar_tabelas   # índice de episódios, progresso da 
 python -m previsao_cdb.montar_base        # tabela antiga, com o histórico da wiki; será refeita
 ```
 
-Os notebooks, um por tarefa, ainda serão criados.
+Depois, os notebooks em `notebooks/`, na ordem do nome.
 
 ## Estrutura do repositório
 
@@ -55,7 +55,7 @@ Segue o modelo Cookiecutter Data Science adaptado ao CRISP-DM; as regras estão 
 | `docs/01_…` a `docs/06_…` | Um texto por fase: o que ela responde e entrega. A fase 1 traz também o plano | ao começar ou fechar uma fase |
 | `docs/decisoes.md` | Registro de cada decisão (data, opções, motivo) | a cada decisão nova |
 | `references/` | `coleta.md` (origem e método de coleta) e `referencias.md` (fontes consultadas) | quando mudar a coleta ou surgir fonte nova |
-| `coleta/` | Código usado no navegador para extrair as legendas do YouTube (JavaScript) | só se a coleta mudar |
+| `coleta/` | Código usado no navegador para coletar as legendas do YouTube e as tabelas da wiki (JavaScript) | só se a coleta mudar |
 
 Código em `previsao_cdb/`:
 
@@ -65,6 +65,7 @@ Código em `previsao_cdb/`:
 | `wiki.py`, `preparar_tabelas.py` | Leem a tabela da wiki e geram o índice de episódios, o progresso e o gabarito |
 | `montar_base.py` | Monta a base de modelagem (participante × episódio) |
 | `legendas.py`, `nomes.py` | Leitura das legendas e dicionário de nomes (apelidos e grafias) |
+| `descricao.py` | Descrição dos dados: tamanho das legendas, quais episódios recebem nota e contagem provisória de candidatas |
 | `avaliacao.py` | Regra de aprovação: nota de erro (escore de Brier), teste de sorte e simulação. Ainda não exige erro menor que o do palpite por igual |
 
 Ainda não existem `reports/` (entregáveis da fase 6) nem `models/` (só se houver modelo salvo): são criadas quando houver o primeiro arquivo.
@@ -82,7 +83,7 @@ Fora do repositório ficam o quadro do projeto (andamento das tarefas) e o resum
 | Fase | Texto | Código |
 |---|---|---|
 | Entendimento do negócio | [01](docs/01_entendimento_do_negocio.md) | — |
-| Entendimento dos dados | [02](docs/02_entendimento_dos_dados.md) | ainda não há |
+| Entendimento dos dados | [02](docs/02_entendimento_dos_dados.md) | [descrição](notebooks/02a_descricao.ipynb) |
 | Preparação dos dados | [03](docs/03_preparacao_dos_dados.md) | ainda não há |
 | Modelagem | [04](docs/04_modelagem.md) | ainda não há |
 | Avaliação | [05](docs/05_avaliacao.md) | ainda não há |
@@ -90,7 +91,7 @@ Fora do repositório ficam o quadro do projeto (andamento das tarefas) e o resum
 
 ## Limitações
 
-- Base pequena: cerca de 40 episódios avaliáveis nas temporadas 1 a 7. Os números variam bastante de uma temporada para outra.
+- Base pequena: 43 episódios com nota nas temporadas 1 a 7. Os números variam bastante de uma temporada para outra.
 - O gabarito vem de uma wiki de fãs. Os casos duvidosos foram conferidos nas legendas e confirmaram a wiki (coluna `observacao` de `data/processed/eliminacoes.csv`).
 - Formatos especiais (repescagem, maratona, semifinais sem Flop) estão no mesmo modelo dos episódios comuns.
 - A T8 estava em exibição na coleta: entram os episódios 1 a 6, reservados para a homologação (só 3 deles são avaliáveis: o ep. 2 teve desistência e nenhuma eliminação, o ep. 5 não teve eliminação e a saída do ep. 6 é dita no próprio vídeo).

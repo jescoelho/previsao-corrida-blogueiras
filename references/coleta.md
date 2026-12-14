@@ -3,7 +3,7 @@
 > **Papel:** relatório de coleta dos dados brutos.  
 > **Escopo:** cobre origem, método, problemas e como refazer a coleta; não cobre a descrição nem a qualidade dos dados (fase 2).  
 > **Tarefa do guia:** 2.1 Coletar os dados iniciais.  
-> **Atualizado em:** 13/12/2026 · **Atualize quando:** mudar a coleta ou os dados brutos.
+> **Atualizado em:** 14/12/2026 · **Atualize quando:** mudar a coleta ou os dados brutos.
 
 
 Os dois arquivos de `data/raw/` foram coletados pelo navegador em 07/12/2026, não por um script Python. Este documento descreve como, para que a coleta possa ser refeita e auditada.
@@ -29,7 +29,15 @@ Os dois arquivos de `data/raw/` foram coletados pelo navegador em 07/12/2026, n�
 - A legenda automática escreve os nomes pelo som ("Palloma" → "paloma"). Isso é tratado no dicionário de nomes (ver `docs/decisoes.md`, D9).
 - `[ __ ]` é palavrão censurado pelo próprio YouTube.
 
-**Para refazer:** repetir os passos 1 a 3. As legendas automáticas podem mudar com o tempo, então os números podem variar um pouco.
+**Para coletar um episódio novo**
+
+1. Abra o vídeo no navegador, abra o console (F12), cole `coleta/extrair_transcricao_youtube.js` e aperte Enter. Ele responde com o número de trechos lidos.
+2. Com todos os novos lidos, cole `coleta/exportar_transcricoes_youtube.js` no console. Ele baixa `cdb_transcricoes_novas_AAAA-MM-DD.json`. O arquivo traz tudo o que o navegador tem guardado; vídeos repetidos são ignorados na leitura.
+3. Mova o arquivo para `data/raw/` e rode `python -m previsao_cdb.preparar_tabelas`. A coleta original não é alterada. Para o episódio ter resultado no gabarito, a tabela da wiki também precisa estar atualizada.
+
+Os 68 vídeos já coletados estão listados, com o link de cada um, em `data/processed/indice_episodios.csv`. O programa de exportação foi escrito em 14/12/2026; o usado na coleta original não foi guardado.
+
+**Teste em 14/12/2026:** a leitura repetida em um vídeo com legenda feita por pessoas e em um com legenda automática saiu igual à cópia original, ignorando espaços. As legendas automáticas podem mudar com o tempo.
 
 ## 2. Tabelas de progresso da wiki — `cdb_progresso_wiki.json`
 
@@ -40,7 +48,9 @@ Os dois arquivos de `data/raw/` foram coletados pelo navegador em 07/12/2026, n�
 | **Coletado em** | 2026-12-07 (campo `extraido_em`) |
 | **Conteúdo** | Para cada temporada, a tabela "progresso das participantes": uma linha por participante, uma coluna por episódio, com o resultado (VENCEU, BOM, SALVA, RUIM, FLOP, ELIM, etc.) |
 
-**Como foi coletado:** cada página de temporada foi aberta no navegador, e o texto de cada célula da tabela de progresso foi lido linha a linha e salvo como lista de listas, sem nenhuma edição: `{fonte, extraido_em, temporadas: {"1": linhas, ...}}`. Em cada tabela, a linha 0 é o cabeçalho, a linha 1 traz o nome das provas e as demais são uma participante cada. O código usado nessa leitura não foi guardado; o JSON é a cópia fiel do que a wiki mostrava naquela data.
+**Como foi coletado:** cada página de temporada foi aberta no navegador, e o texto de cada célula da tabela de progresso foi lido linha a linha e salvo como lista de listas, sem nenhuma edição: `{fonte, extraido_em, temporadas: {"1": linhas, ...}}`. Em cada tabela, a linha 0 é o cabeçalho, a linha 1 traz o nome das provas e as demais são uma participante cada. O código usado nessa leitura não foi guardado; o JSON é a cópia do que a wiki mostrava naquela data.
+
+**Para refazer:** `coleta/extrair_tabela_wiki.js`, escrito em 14/12/2026. Rodado nesse dia e comparado com o arquivo original, ignorando espaços: as temporadas 1 a 7 saíram iguais. A temporada 8, ainda em exibição, mudou: ganhou a coluna do episódio 8, detalhes no episódio 7 e outra ordem das linhas. O arquivo original não foi substituído.
 
 **Efeitos da leitura que o código do projeto corrige:**
 
