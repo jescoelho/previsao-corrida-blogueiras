@@ -5,7 +5,7 @@
 // "Mostrar transcrição" do próprio YouTube, rola o painel até carregar tudo,
 // lê os pares [tempo, texto] e guarda no IndexedDB do navegador (banco "cdb").
 // Depois de passar por todos os episódios, o conteúdo do banco foi exportado
-// para data/raw/cdb_transcricoes_raw.json. Detalhes em docs/coleta.md.
+// para data/raw/cdb_transcricoes_raw.json. Detalhes em references/coleta.md.
 //
 // O painel mostra a legenda que o YouTube tiver para o vídeo: feita por
 // pessoas, quando existe (temporadas 3 e 4), ou gerada automaticamente.

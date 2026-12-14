@@ -9,7 +9,7 @@ from collections import Counter
 import numpy as np
 import pandas as pd
 
-from src.nomes import normalizar
+from previsao_cdb.nomes import normalizar
 
 # Marcações entre colchetes que descrevem som, não quem fala. As descrições
 # de som em minúscula ("[risadas]", "[participantes vibram]") já são

@@ -10,15 +10,15 @@ para o Flop, que é revelado no fim do episódio N, antes do anúncio da
 eliminação (que só acontece no começo do N+1).
 
 Saída: data/processed/base_treino.csv
-Uso (na raiz do projeto): python -m src.montar_base
+Uso (na raiz do projeto): python -m previsao_cdb.montar_base
 """
 import json
 from pathlib import Path
 
 import pandas as pd
 
-from src.nomes import limpar_nome
-from src.wiki import EM_JOGO, resultado_base
+from previsao_cdb.nomes import limpar_nome
+from previsao_cdb.wiki import EM_JOGO, resultado_base
 
 RAIZ = Path(__file__).resolve().parents[1]
 ENTRADA = RAIZ / "data" / "raw" / "cdb_progresso_wiki.json"

@@ -4,7 +4,7 @@ Leitura dos dados do projeto.
 Concentra os caminhos de arquivo e as funções de leitura, para que scripts e
 notebooks leiam os dados sempre do mesmo jeito.
 
-Arquivos brutos (data/raw/), coletados como descrito em docs/coleta.md:
+Arquivos brutos (data/raw/), coletados como descrito em references/coleta.md:
   cdb_transcricoes_raw.json  legendas dos episódios no YouTube (não vai para o GitHub)
   cdb_progresso_wiki.json    tabelas de progresso da wiki de fãs (CC BY-SA)
 """
@@ -16,7 +16,7 @@ import pandas as pd
 RAIZ = Path(__file__).resolve().parents[1]
 BRUTOS = RAIZ / "data" / "raw"
 PROCESSADOS = RAIZ / "data" / "processed"
-RELATORIOS = RAIZ / "reports"
+INTERMEDIARIAS = RAIZ / "data" / "interim"
 
 ARQ_TRANSCRICOES = BRUTOS / "cdb_transcricoes_raw.json"
 ARQ_WIKI = BRUTOS / "cdb_progresso_wiki.json"

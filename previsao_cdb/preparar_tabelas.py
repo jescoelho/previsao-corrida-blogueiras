@@ -8,15 +8,15 @@ Gera, a partir dos dados brutos, as tabelas de apoio do projeto:
 A conferência do gabarito com as transcrições (tarefa 2.2) está no notebook
 02_entendimento_dos_dados.ipynb; o resultado dela entra aqui como observação.
 
-Uso (na raiz do projeto): python -m src.preparar_tabelas
+Uso (na raiz do projeto): python -m previsao_cdb.preparar_tabelas
 """
 import re
 
 import pandas as pd
 
-from src import dados
-from src.nomes import limpar_nome
-from src.wiki import POSICOES_FINAIS, resultado_base, sem_acento_maiusculo
+from previsao_cdb import dados
+from previsao_cdb.nomes import limpar_nome
+from previsao_cdb.wiki import POSICOES_FINAIS, resultado_base, sem_acento_maiusculo
 
 # Resultado da conferência do gabarito (tarefa 2.2, ver notebook 02).
 # Nos quatro casos em que o rascunho inicial discordava da wiki, a
@@ -69,7 +69,7 @@ def montar_indice(transcricoes: dict) -> pd.DataFrame:
 
 def montar_progresso(wiki: dict) -> pd.DataFrame:
     """Uma linha por participante e episódio, com a célula original da wiki e
-    a categoria (ver src/wiki.py). A linha 1 da tabela traz o nome das provas,
+    a categoria (ver previsao_cdb/wiki.py). A linha 1 da tabela traz o nome das provas,
     na mesma ordem dos episódios."""
     linhas = []
     for temporada, tabela in wiki.items():

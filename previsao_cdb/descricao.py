@@ -7,8 +7,8 @@ from collections import Counter
 
 import pandas as pd
 
-from src import legendas
-from src.wiki import resultado_base
+from previsao_cdb import legendas
+from previsao_cdb.wiki import resultado_base
 
 MARCAS_DE_SOM = {"música", "aplausos", "risadas", "risos"}
 

@@ -1,5 +1,11 @@
 # Prevendo eliminações na Corrida das Blogueiras com transcrições e machine learning
 
+> **Papel:** vitrine do projeto e mapa do repositório (primeiro arquivo a ler).  
+> **Escopo:** cobre pergunta, dados, como rodar, estrutura, regras de escopo, limitações e licença; não cobre decisões (ficam em `docs/decisoes.md`) nem o estado das tarefas (fica em `docs/01_entendimento_do_negocio.md`, seção "Estado do projeto").  
+> **Tarefa do guia:** 6.3 (relatório final), versão resumida.  
+> **Atualizado em:** 13/12/2026 · **Atualize quando:** mudar um resultado, a estrutura ou o jeito de rodar.
+
+
 > **Pergunta de pesquisa:** é possível prever quem será eliminada em cada episódio usando apenas o que é falado nele?
 
 A [Corrida das Blogueiras](https://www.youtube.com/@DivaDepressao) é um reality show do canal Diva Depressão. A cada episódio, as participantes disputam uma prova, as piores vão para o **Flop** e uma delas é eliminada pelos jurados. Este projeto tenta prever essa eliminação, episódio a episódio, ao longo de 8 temporadas.
@@ -34,7 +40,7 @@ O que este projeto acrescenta:
 | `data/processed/indice_episodios.csv` | Catálogo dos vídeos (temporada, ordem, link) | Sim |
 | `data/processed/base_treino.csv` | Base de modelagem: participante × episódio. A versão atual usa o histórico da wiki e será refeita na fase 3 com variáveis da fala | Sim |
 
-As transcrições ficam só na máquina local, fora do controle de versão (veja o `.gitignore`). O repositório publica apenas variáveis derivadas delas e trechos curtos usados como evidência. Como cada arquivo bruto foi coletado está em [`docs/coleta.md`](docs/coleta.md); todas as tabelas de `data/processed/` são geradas por código.
+As transcrições ficam só na máquina local, fora do controle de versão (veja o `.gitignore`). O repositório publica apenas variáveis derivadas delas e trechos curtos usados como evidência. Como cada arquivo bruto foi coletado está em [`references/coleta.md`](references/coleta.md); todas as tabelas de `data/processed/` são geradas por código.
 
 ## Como rodar
 
@@ -42,38 +48,54 @@ Na raiz do projeto:
 
 ```bash
 pip install -r requirements.txt
-python -m src.preparar_tabelas   # índice de episódios, progresso da wiki e gabarito
-python -m src.montar_base        # base de modelagem: data/processed/base_treino.csv
+python -m previsao_cdb.preparar_tabelas   # índice de episódios, progresso da wiki e gabarito
+python -m previsao_cdb.montar_base        # base de modelagem: data/processed/base_treino.csv
 ```
 
 Depois, os notebooks em `notebooks/`, na ordem das fases.
 
 ## Estrutura do repositório
 
-> Estrutura-alvo definida na [decisão sobre estrutura e escopo](docs/decisoes.md#d28) (`src/` vira `previsao_cdb/`, tabelas intermediárias vão para `data/interim/`, `docs/coleta.md` e `docs/referencias.md` vão para `references/`). A tabela abaixo mostra o estado atual, até a migração ser feita.
+Segue o modelo Cookiecutter Data Science adaptado ao CRISP-DM; as regras estão na [decisão sobre estrutura e escopo](docs/decisoes.md#d28).
 
 | Caminho | O que contém | Quando atualizar |
 |---|---|---|
 | `README.md` | Vitrine do projeto: pergunta, objetivo, dados, como rodar e esta estrutura | quando mudar um resultado, a estrutura ou o jeito de rodar |
+| `data/raw/` | Dados brutos, nunca editados. As legendas completas não vão para o GitHub (veja `.gitignore`) | ao refazer a coleta |
+| `data/interim/` | Tabelas intermediárias geradas pelos notebooks (descrição dos dados, contagens, amostras), nomeadas `<nº da tarefa>_<assunto>.csv` | ao rodar o notebook de novo |
+| `data/processed/` | Tabelas finais geradas só por código (`python -m previsao_cdb.preparar_tabelas` e `previsao_cdb.montar_base`), CSVs com ";" e UTF-8 com BOM | sempre por código, nunca à mão |
+| `previsao_cdb/` | Código reutilizável; os notebooks só o chamam (detalhe abaixo) | quando mudar a lógica |
+| `notebooks/` | Um notebook por fase que exige código, com texto, código e saídas salvas | ao concluir ou revisar uma tarefa da fase |
 | `docs/01_entendimento_do_negocio.md` | Produtos da fase 1: objetivos, situação, metas de mineração de dados e plano | quando uma decisão mudar o escopo ou o critério |
 | `docs/decisoes.md` | Registro de cada decisão (data, opções, motivo). Fonte da verdade das decisões; o quadro do plano só as resume | a cada decisão nova |
-| `docs/tarefas/` | Uma especificação curta por tarefa do quadro (objetivo, pronto quando, entradas, saídas, ligações). Documentação de trabalho, publicada junto. Modelo em `_modelo.md` | ao criar, concluir ou mudar uma tarefa |
-| `docs/coleta.md` | Origem e método de coleta dos dados (tarefa 2.1) e o que saber sobre o texto das legendas | quando mudar a coleta ou os dados brutos |
-| `notebooks/` | Um notebook por fase que exige código, com texto, código e saídas salvas. Só chama funções de `src/` | ao concluir ou revisar uma tarefa da fase |
-| `src/dados.py` | Catálogo de episódios e lista dos episódios cuja saída é dita no próprio vídeo | quando a lista de exclusões mudar |
-| `src/wiki.py`, `src/preparar_tabelas.py` | Leem a tabela da wiki e geram o índice de episódios, o progresso e o gabarito | quando mudar a wiki ou as regras do gabarito |
-| `src/montar_base.py` | Monta a base de modelagem (participante × episódio) | quando mudar o formato da base |
-| `src/legendas.py`, `src/nomes.py` | Leitura das legendas e dicionário de nomes (apelidos e grafias) | quando mudar o tratamento do texto |
-| `src/descricao.py` | Descrição dos dados brutos: tamanho e estrutura das legendas por episódio e valores das células da wiki | quando mudar a descrição dos dados |
-| `src/avaliacao.py` | Critério de aprovação: escore de Brier contra o palpite aleatório, teste de permutação e simulação de poder | só se o critério mudar |
-| `data/raw/` | Dados brutos, nunca editados. As legendas completas não vão para o GitHub (veja `.gitignore`) | ao refazer a coleta |
-| `data/processed/` | Tabelas geradas só por código (`python -m src.preparar_tabelas` e `src.montar_base`), CSVs com ";" e UTF-8 com BOM | sempre por código, nunca à mão |
-| `reports/` | Tabelas geradas pelos notebooks, usadas como evidência dos resultados | ao rodar o notebook de novo |
-| `coleta/` | Código usado no navegador para extrair as legendas do YouTube | só se a coleta mudar |
+| `docs/tarefas/` | Uma especificação curta por tarefa do quadro. Documentação de trabalho, publicada junto. Modelo em `_modelo.md` | ao criar, concluir ou mudar uma tarefa |
+| `references/` | `coleta.md` (origem e método de coleta, tarefa 2.1) e `referencias.md` (fontes consultadas) | quando mudar a coleta ou surgir fonte nova |
+| `coleta/` | Código usado no navegador para extrair as legendas do YouTube (JavaScript) | só se a coleta mudar |
+
+Código em `previsao_cdb/`:
+
+| Arquivo | O que faz |
+|---|---|
+| `dados.py` | Catálogo de episódios, caminhos e lista dos episódios cuja saída é dita no próprio vídeo |
+| `wiki.py`, `preparar_tabelas.py` | Leem a tabela da wiki e geram o índice de episódios, o progresso e o gabarito |
+| `montar_base.py` | Monta a base de modelagem (participante × episódio) |
+| `legendas.py`, `nomes.py` | Leitura das legendas e dicionário de nomes (apelidos e grafias) |
+| `descricao.py` | Descrição dos dados brutos: legendas por episódio e valores das células da wiki |
+| `avaliacao.py` | Critério de aprovação: escore de Brier contra o palpite aleatório, teste de permutação e simulação de poder |
+
+Ainda não existem `reports/` (entregáveis da fase 6) nem `models/` (só se houver modelo salvo): são criadas quando houver o primeiro arquivo.
+
+**Regras de escopo** (a decisão e os motivos estão em [`docs/decisoes.md`](docs/decisoes.md#d28)):
+1. Todo arquivo é produto de uma tarefa do guia do CRISP-DM, código usado por um notebook, dado, ou apoio listado na tabela acima. Se não cabe, não entra.
+2. Dado bruto não se edita. Toda tabela de `data/interim/` e `data/processed/` nasce de código e se refaz rodando de novo.
+3. Lógica que se repete vai para `previsao_cdb/`; o notebook explica e chama.
+4. Tabela intermediária se chama `<nº da tarefa>_<assunto>.csv`.
+5. Pasta nova só com decisão registrada; pasta vazia não existe.
+6. Mudou a estrutura: atualizar esta tabela e a decisão no mesmo dia.
 
 Fora do repositório ficam o quadro "Plano do projeto" (status das tarefas e próximo passo) e o guia do CRISP-DM (`claude/crisp-dm-guia.md`, documento do projeto no Claude), com as tarefas e os produtos oficiais de cada fase.
 
-**Onde fica o produto de cada tarefa:** fase 1 em `docs/01_entendimento_do_negocio.md`; fase 2 no notebook 02 (mais `docs/coleta.md` para a tarefa 2.1); fases 3 a 6 em um notebook por fase, com a lógica em `src/` e as decisões em `docs/decisoes.md`. O campo "Saídas" da especificação de cada tarefa (`docs/tarefas/`) diz onde o produto fica.
+**Onde fica o produto de cada tarefa:** fase 1 em `docs/01_entendimento_do_negocio.md`; fase 2 no notebook 02 (mais `references/coleta.md` para a tarefa 2.1); fases 3 a 6 em um notebook por fase, com a lógica em `previsao_cdb/` e as decisões em `docs/decisoes.md`. O campo "Saídas" da especificação de cada tarefa (`docs/tarefas/`) diz onde o produto fica.
 
 Notebooks por fase:
 
@@ -112,7 +134,7 @@ Cada escolha metodológica, com as alternativas consideradas e o motivo, está e
 
 - **Código:** [MIT](LICENSE).
 - **Dados derivados da wiki** (`data/raw/cdb_progresso_wiki.json` e tabelas geradas a partir dele): [CC BY-SA](https://creativecommons.org/licenses/by-sa/3.0/), conforme a licença da Wiki Corrida das Blogueiras.
-- **Episódios e legendas:** pertencem ao canal Diva Depressão / DiaTV e não são redistribuídos aqui. O projeto publica só contagens, variáveis derivadas e resultados. A coleta das legendas está descrita em [`docs/coleta.md`](docs/coleta.md); os termos do YouTube restringem o acesso automatizado e o uso do conteúdo sem permissão, e esse risco está registrado em [`docs/decisoes.md`](docs/decisoes.md) (decisão sobre o direito de uso das legendas).
+- **Episódios e legendas:** pertencem ao canal Diva Depressão / DiaTV e não são redistribuídos aqui. O projeto publica só contagens, variáveis derivadas e resultados. A coleta das legendas está descrita em [`references/coleta.md`](references/coleta.md); os termos do YouTube restringem o acesso automatizado e o uso do conteúdo sem permissão, e esse risco está registrado em [`docs/decisoes.md`](docs/decisoes.md) (decisão sobre o direito de uso das legendas).
 
 ## Fontes
 

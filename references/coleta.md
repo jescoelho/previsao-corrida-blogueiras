@@ -1,5 +1,11 @@
 # Coleta dos dados brutos
 
+> **Papel:** relatório de coleta dos dados brutos.  
+> **Escopo:** cobre origem, método, problemas e como refazer a coleta; não cobre a descrição nem a qualidade dos dados (notebook 02).  
+> **Tarefa do guia:** 2.1 Coletar os dados iniciais.  
+> **Atualizado em:** 13/12/2026 · **Atualize quando:** mudar a coleta ou os dados brutos.
+
+
 Os dois arquivos de `data/raw/` foram coletados pelo navegador em 07/12/2026, não por um script Python. Este documento descreve como, para que a coleta possa ser refeita e auditada.
 
 ## 1. Legendas dos episódios — `cdb_transcricoes_raw.json`
@@ -38,14 +44,14 @@ Os dois arquivos de `data/raw/` foram coletados pelo navegador em 07/12/2026, n�
 
 **Efeitos da leitura que o código do projeto corrige:**
 
-- Os nomes vêm com as palavras coladas ("JuBarbosa"); `src/nomes.py` separa.
-- Algumas células trazem texto extra ("SALVOLider doTime", "SALVA(Desafio 3)"); `src/wiki.py` reduz cada célula a uma categoria.
+- Os nomes vêm com as palavras coladas ("JuBarbosa"); `previsao_cdb/nomes.py` separa.
+- Algumas células trazem texto extra ("SALVOLider doTime", "SALVA(Desafio 3)"); `previsao_cdb/wiki.py` reduz cada célula a uma categoria.
 
 ## 3. Das fontes brutas às tabelas do projeto
 
 Todas as tabelas de `data/processed/` são geradas por código, na raiz do projeto:
 
 ```bash
-python -m src.preparar_tabelas   # indice_episodios.csv, progresso_wiki_longo.csv, eliminacoes.csv
-python -m src.montar_base        # base_treino.csv
+python -m previsao_cdb.preparar_tabelas   # indice_episodios.csv, progresso_wiki_longo.csv, eliminacoes.csv
+python -m previsao_cdb.montar_base        # base_treino.csv
 ```
