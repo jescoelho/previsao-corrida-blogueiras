@@ -55,9 +55,9 @@ Nas temporadas 1 a 7, **43 dos 62 vídeos recebem nota**. Os outros 19:
 
 Na temporada 8, guardada para a prova final, 3 dos 6 vídeos recebem nota.
 
-Candidatas nos 43 episódios, contadas pela wiki, de forma provisória:
+Em cada episódio, só algumas participantes podem sair (as **candidatas**): as do Flop ou, sem Flop, todas que ainda competem. Quanto menos candidatas, mais fácil acertar no chute. Para contar, usei a wiki; no palpite, isso terá de vir da fala.
 
-| Candidatas | Episódios |
+| Candidatas no episódio | Quantos episódios |
 |---|---|
 | 2 | 20 |
 | 3 | 12 |
