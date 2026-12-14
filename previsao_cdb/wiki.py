@@ -32,3 +32,22 @@ def resultado_base(valor: str) -> str:
         if v.startswith(prefixo):
             return categoria
     return "FORA_DO_JOGO"  # vazio, convidada, final, repescagem, TBA etc.
+
+
+def jogou_depois_de_sair(progresso, eliminacoes) -> list:
+    """(temporada, participante, saiu no episódio, episódios depois) de quem aparece
+    competindo depois de eliminada sem ter voltado na repescagem."""
+    achados = []
+    sairam = eliminacoes[eliminacoes.ep_saida.notna() & (eliminacoes.voltou_na_repescagem == 0)]
+    for r in sairam.itertuples():
+        depois = progresso[(progresso.temporada == r.temporada) & (progresso.participante == r.participante)
+                           & (progresso.episodio > r.ep_saida) & progresso.resultado.isin(EM_JOGO)]
+        if len(depois):
+            achados.append((r.temporada, r.participante, int(r.ep_saida), sorted(depois.episodio.tolist())))
+    return achados
+
+
+def flop_sem_saida(progresso) -> list:
+    """(temporada, episódio) com Flop e sem ninguém eliminada nem desistente."""
+    grupos = progresso.groupby(["temporada", "episodio"]).resultado.agg(set)
+    return [chave for chave, r in grupos.items() if "FLOP" in r and not r & {"ELIM", "DESIST"}]

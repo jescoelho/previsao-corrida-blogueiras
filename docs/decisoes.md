@@ -13,7 +13,7 @@ Registrar as decisões **antes** de ver o resultado final serve para mostrar que
 ## Decisões em vigor (resumo; o texto completo de cada uma está abaixo)
 
 - **Objetivo (decisões 13 e 30):** dar a chance de cada candidata sair, só pelo que se falou até ali; a wiki é só o gabarito. O leitor é alguém curioso, sem conhecimento de dados.
-- **Critério de aprovação (decisões 21 e 30):** nas T1 a T7, o escore de Brier médio precisa ser menor que o do palpite por igual **e** passar no teste de permutação (p < 0,05). O código ainda não confere a primeira condição.
+- **Critério de aprovação (decisões 21 e 30):** nas T1 a T7, o escore de Brier médio precisa ser menor que o do palpite por igual **e** passar no teste de permutação (p < 0,05). O código que faz essa conta será escrito na modelagem (decisão 44).
 - **Avaliação por etapas (decisão 14):** desenvolvimento nas T1 a T7, homologação na T8 usada uma única vez, produção ao vivo depois.
 - **Momento da previsão e vazamento (decisão 15):** a previsão usa o episódio N inteiro e os anteriores, nunca o seguinte.
 - **Episódios fora da avaliação (decisões 15 e 20):** T1 ep. 4, T6 ep. 5, T8 ep. 6 e as semifinais T3 ep. 8, T4 ep. 8, T6 ep. 10 e T7 ep. 8, porque a saída é dita no próprio vídeo. As demais semifinais sem Flop entram e são avaliadas também à parte (decisão 3).
@@ -22,6 +22,7 @@ Registrar as decisões **antes** de ver o resultado final serve para mostrar que
 - **Coleta de episódios novos (decisão 40):** manual, vídeo por vídeo, sem robô; a coleta original não é alterada.
 - **Nomes na legenda automática (decisão 41):** a qualidade é medida comparando as duas legendas, sem conferência manual; cada participante terá uma lista de grafias (regra da decisão 9).
 - **Código anterior ao recomeço (decisão 42):** o código e a tabela de modelagem que usavam a wiki como informação foram apagados; a base será construída na preparação, a partir da fala.
+- **O que está fora das regras (decisão 44):** é reavaliado e fica ou sai; saíram o código da nota de erro, que nada usava, e a tabela do Flop preenchida à mão. A exploração usa a wiki para saber quem estava no Flop, só para explorar.
 - **Nomes dos arquivos (decisão 43):** tabelas e notebooks pela tarefa, código pelo assunto, programas de navegador por ação, coisa e lugar; a regra está no README.
 - **Pistas (decisão 39):** como foi no episódio, como vinha indo, quanta atenção recebeu e quanto movimenta o programa (hipótese: quem movimenta mais sai menos).
 - **Candidatas na descrição (decisão 38):** contadas pela wiki, de forma provisória e só para descrever; o palpite continua usando apenas a fala.
@@ -238,7 +239,7 @@ Ficam para depois: o tom das palavras ditas perto do nome (análise de sentiment
 
 **Por quê A:** a 2.4 pergunta se a fala serve, e uma amostra que cobre todas as temporadas responde isso sem antecipar o trabalho de extração. O sorteio evita escolher sem querer os episódios mais fáceis.
 
-**Resultado** (notebook 02, seção sobre a fala e o Flop, tarefa 2.3 do guia; `data/interim/2_3_conferencia_flop_amostra.csv`): a fala identifica o Flop nos 17 episódios. Ao fim do episódio sobram 2 candidatas (13 de 16 episódios válidos) ou 3 (3 de 16). A referência da D14 fica em cerca de 47% na amostra, e não perto de 100%. O critério de aprovação foi fixado depois disso (D21); o notebook mostra o que 40 episódios conseguem provar. Achados de vazamento: (1) na T1 ep. 4 o resultado do Flop é anunciado no próprio vídeo ("foi a Renata... você fica", seguido da despedida da Ju); **decidido em 07/12/2026:** o episódio sai da avaliação, como os outros em que a saída é dita no vídeo (D15), e T1–T7 ficam com 40 episódios avaliáveis. (2) Episódios recentes terminam com uma prévia do episódio seguinte (110 a 190 palavras). **Decidido em 07/12/2026: a prévia fica na legenda.** Ela mostra a próxima prova e trechos soltos, sem resultados, e nos 8 episódios da amostra que têm prévia nenhuma das candidatas à eliminação é citada pelo nome nela (a única ocorrência, "ela", é o pronome); portanto não entrega a resposta nem altera a contagem de menções. (3) O episódio que fecha a final revela as finalistas na maioria das temporadas (T1, T3, T4, T6, T7; não na T2 nem na T5), o que conflita com a D3 nas semifinais sem Flop. **Decidido em 07/12/2026:** ver D20.
+**Resultado** (notebook 02, seção sobre a fala e o Flop, tarefa 2.3 do guia; tabela apagada pela decisão 44; continua no histórico do Git): a fala identifica o Flop nos 17 episódios. Ao fim do episódio sobram 2 candidatas (13 de 16 episódios válidos) ou 3 (3 de 16). A referência da D14 fica em cerca de 47% na amostra, e não perto de 100%. O critério de aprovação foi fixado depois disso (D21); o notebook mostra o que 40 episódios conseguem provar. Achados de vazamento: (1) na T1 ep. 4 o resultado do Flop é anunciado no próprio vídeo ("foi a Renata... você fica", seguido da despedida da Ju); **decidido em 07/12/2026:** o episódio sai da avaliação, como os outros em que a saída é dita no vídeo (D15), e T1–T7 ficam com 40 episódios avaliáveis. (2) Episódios recentes terminam com uma prévia do episódio seguinte (110 a 190 palavras). **Decidido em 07/12/2026: a prévia fica na legenda.** Ela mostra a próxima prova e trechos soltos, sem resultados, e nos 8 episódios da amostra que têm prévia nenhuma das candidatas à eliminação é citada pelo nome nela (a única ocorrência, "ela", é o pronome); portanto não entrega a resposta nem altera a contagem de menções. (3) O episódio que fecha a final revela as finalistas na maioria das temporadas (T1, T3, T4, T6, T7; não na T2 nem na T5), o que conflita com a D3 nas semifinais sem Flop. **Decidido em 07/12/2026:** ver D20.
 
 <a id="d20"></a>
 ### D20. Semifinais sem Flop que revelam as finalistas saem da avaliação (2.4, revê D3) — 07/12/2026
@@ -564,3 +565,13 @@ As decisões D5 a D10, D18, D19 e D20 mostram a numeração antiga no título; v
 **Opções consideradas:** dar ao código o nome da tarefa; deixar os programas sem regra.
 
 **Motivo:** o nome da tarefa diz quando o código foi usado, não o que faz, e o código pode servir a várias tarefas. Não há padrão único no mercado; a regra segue o que o projeto já fazia, perto do modelo Cookiecutter Data Science, e fica escrita. **Limites:** a regra para programas de navegador é escolha do projeto.
+
+<a id="d44"></a>
+### D44. O que está fora das regras do repositório (transversal) — 14/12/2026
+
+**Decisão:** apagar `previsao_cdb/avaliacao.py` e `data/interim/2_3_conferencia_flop_amostra.csv`. Na exploração, quem estava no Flop vem da wiki, nos 43 episódios com nota.
+
+**Opções consideradas:** manter os dois como exceções anotadas.
+
+**Motivo:** nada usava o código, que estava incompleto; a regra de aprovação está escrita no documento da fase 1. A tabela foi preenchida à mão e cobria 17 episódios. **Limites:** a exploração passa a usar o gabarito para escolher as candidatas, o que o palpite não pode fazer; o resultado dela não mede o modelo. Os dois arquivos continuam no histórico do Git.
+

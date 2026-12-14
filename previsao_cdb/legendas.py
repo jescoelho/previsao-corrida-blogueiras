@@ -88,3 +88,56 @@ def sortear_amostra(episodios: pd.DataFrame, por_temporada=2, semente=24,
         else:
             partes.append(d.iloc[sorted(rng.choice(len(d), por_temporada, replace=False))])
     return pd.concat(partes)
+
+
+# Frases que podem revelar quem saiu. Escritas em 14/12/2026, antes da leitura
+# dos trechos (texto sem acentos e em minúsculas).
+FRASES_DE_SAIDA = re.compile(
+    r"voces? (fica|ficam|continua|continuam|permanece)\b|(esta|ta|estao) (fora|eliminad)|"
+    r"eliminad[ao]|se despede|despedida|deixa(r|ndo)? ([ao] )?(competicao|corrida|disputa)|"
+    r"quem (sai|deixa|vai embora)|nao continua|chegou ao fim")
+
+
+def _segundos(tempo: str) -> int:
+    total = 0
+    for parte in tempo.split(":"):
+        total = total * 60 + int(parte)
+    return total
+
+
+def trechos_de_saida(segmentos: list, minutos_finais: int = 12) -> list[tuple[str, str]]:
+    """(tempo, trecho) de cada frase de saída nos últimos minutos do vídeo, com o
+    segmento anterior e o seguinte para dar contexto."""
+    inicio = _segundos(segmentos[-1][0]) - minutos_finais * 60
+    achados = []
+    for i, (tempo, texto) in enumerate(segmentos):
+        if _segundos(tempo) >= inicio and FRASES_DE_SAIDA.search(normalizar(texto)):
+            vizinhos = segmentos[max(i - 1, 0):i + 2]
+            achados.append((tempo, " ".join(s[1] for s in vizinhos)))
+    return achados
+
+
+def previa_do_proximo(segmentos: list) -> str:
+    """Texto (normalizado) depois da última chamada de "próximo episódio", se ela
+    estiver nos últimos 20% do vídeo; vazio se não houver."""
+    completo = normalizar(" ".join(s[1] for s in segmentos))
+    chamadas = [m for m in re.finditer("proximo episodio", completo) if m.start() > 0.8 * len(completo)]
+    return completo[chamadas[-1].end():] if chamadas else ""
+
+
+# Critérios de "legenda com pedaços faltando", escritos em 14/12/2026, antes de rodar.
+MINUTOS_SEM_FALA = 5     # intervalo entre dois trechos com fala
+FRACAO_DO_RITMO = 0.5    # palavras por minuto, contra a mediana da temporada
+
+
+def maior_intervalo_sem_fala(segmentos: list) -> tuple:
+    """(minutos, tempo em que começa) do maior intervalo sem fala. Marcas como
+    [Música] não contam como fala."""
+    falados = [_segundos(t) for t, texto in segmentos if re.sub(r"\[[^\]]*\]", "", texto).strip()]
+    marcos = [0] + falados
+    maior, inicio = max((b - a, a) for a, b in zip(marcos, marcos[1:]))
+    return round(maior / 60, 1), f"{inicio // 60}:{inicio % 60:02d}"
+
+
+def cita_flop(segmentos: list) -> bool:
+    return "flop" in normalizar(" ".join(texto for _, texto in segmentos))

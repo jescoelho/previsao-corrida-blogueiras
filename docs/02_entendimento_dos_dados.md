@@ -1,50 +1,27 @@
 # Entendimento dos dados
 
-*O que os dados mostram?*
+*Dá para responder quem sai com esses dados?*
 
-## Coleta
+Cada parte responde um pedaço dessa pergunta e parte do que a anterior deixou:
 
-*O que foi coletado e dá para refazer?* O passo a passo está no [registro da coleta](../references/coleta.md).
+1. **Coleta:** temos o material?
+2. **Descrição:** quanto dele serve?
+3. **Qualidade:** dá para confiar no que serve?
+4. **Exploração:** nele, aparece alguma pista?
 
-### O que foi coletado?
+## Coleta: temos o material?
 
-As **legendas** de 68 vídeos, das temporadas 1 a 8, e a **tabela de resultados da wiki**, uma por temporada. As duas coletas foram feitas pelo navegador em 07/12/2026.
+**Sim.** Temos as **legendas** de 68 vídeos, das temporadas 1 a 8, que são o que se falou, e a **tabela de resultados da wiki** feita por fãs, que diz quem saiu. As duas foram coletadas em 07/12/2026.
 
-### De onde vem cada uma?
+Dá para coletar de novo: em 14/12, dois vídeos relidos saíram iguais, e a wiki só mudou na temporada 8, que ainda está no ar. A cópia de 07/12 continua sendo a base. O passo a passo está no [registro da coleta](../references/coleta.md). As legendas ficam só no computador, porque são conteúdo do canal.
 
-- **Legendas:** do painel "Mostrar transcrição" do YouTube, em cada vídeo. Ficam só no computador, porque são conteúdo do canal.
-- **Wiki:** das páginas de temporada da wiki feita por fãs, sem editar o texto.
+**Falta saber quanto desse material serve para testar um palpite.**
 
-### Dá para refazer?
+## Descrição: quanto dele serve?
 
-- **Wiki:** sim. O [programa](../coleta/extrair_tabela_wiki.js) foi escrito em 14/12/2026 e, nas temporadas 1 a 7, trouxe o mesmo que a cópia original. A temporada 8 mudou porque ainda está no ar.
-- **Legendas:** sim, vídeo por vídeo. Há um [programa que lê um vídeo](../coleta/extrair_legendas_youtube.js) e outro que [gera o arquivo](../coleta/exportar_legendas_youtube.js). Em 14/12, dois vídeos relidos saíram iguais à cópia original. Legendas automáticas podem mudar com o tempo.
+**Nas temporadas 1 a 7, 43 dos 62 vídeos recebem nota**, ou seja, entram na conta de acertos e erros. A temporada 8 fica guardada para a prova final, com 3 de 6 vídeos. As contas estão no [notebook de descrição](../notebooks/02a_descricao.ipynb).
 
-### O que isso muda?
-
-A cópia de 07/12 é a base do projeto. Uma coleta nova não a substitui.
-
-## Descrição
-
-*O que há nas legendas e na wiki?* As contas estão no [notebook de descrição](../notebooks/02a_descricao.ipynb).
-
-### De onde vêm os dados?
-
-De duas fontes: as **legendas** dos vídeos no YouTube e a **tabela da wiki** feita por fãs. As duas se ligam pela temporada e pelo número do episódio. Todo vídeo tem o seu episódio na wiki; só o episódio 7 da temporada 8 está na wiki e não tem vídeo.
-
-### Quanto há?
-
-São 8 temporadas, 68 vídeos, 94 horas e cerca de 940 mil palavras. Há 80 participações, de 69 pessoas diferentes (algumas voltaram em outra temporada).
-
-### O que há em cada fonte?
-
-Cada **legenda** é uma lista de trechos, com o momento do vídeo e o que foi dito. Só 17 vídeos dizem quem está falando: todos os da temporada 3 e quase todos os da 4.
-
-A **wiki** traz, para cada participante, o nome, a colocação final, foto, idade e cidade (na temporada 6, a temporada e a colocação originais) e o resultado em cada episódio. São 706 linhas de resultado, e 195 estão vazias. O projeto usa o nome, a colocação e os resultados; foto, idade e cidade ficam de fora.
-
-### O que dá para aproveitar?
-
-Nas temporadas 1 a 7, **43 dos 62 vídeos recebem nota**. Os outros 19:
+Os outros 19 vídeos ficam de fora:
 
 | Motivo | Vídeos |
 |---|---|
@@ -53,9 +30,7 @@ Nas temporadas 1 a 7, **43 dos 62 vídeos recebem nota**. Os outros 19:
 | Ninguém sai | 5 |
 | Repescagem | 1 |
 
-Na temporada 8, guardada para a prova final, 3 dos 6 vídeos recebem nota.
-
-Em cada episódio, só algumas participantes podem sair (as **candidatas**): as do Flop ou, sem Flop, todas que ainda competem. Quanto menos candidatas, mais fácil acertar no chute. Para contar, usei a wiki; no palpite, isso terá de vir da fala.
+Em cada episódio, só algumas participantes podem sair (as **candidatas**): as do Flop ou, sem Flop, todas que ainda competem. Quanto menos candidatas, mais fácil acertar no chute.
 
 | Candidatas no episódio | Quantos episódios |
 |---|---|
@@ -65,42 +40,32 @@ Em cada episódio, só algumas participantes podem sair (as **candidatas**): as 
 | 5 | 3 |
 | 8 | 1 |
 
-Os vídeos que revelam quem saiu são só os já identificados. Se aparecerem outros, os 43 diminuem.
+O que mais importa do material:
 
-### O que isso muda?
+- **É uma base pequena:** 43 episódios podem ser poucos para provar que a fala ajuda.
+- **Os episódios têm tamanhos muito diferentes:** de 6 mil a 56 mil palavras, com 13 mil no episódio típico. Contar citações terá de levar isso em conta.
+- **Na maioria das legendas não se sabe quem fala:** só 17 vídeos, das temporadas 3 e 4, dizem.
 
-- **Os episódios têm tamanhos muito diferentes:** de 6 mil a 56 mil palavras, com 13 mil no episódio típico. Contar quantas vezes alguém é citada terá de levar isso em conta.
-- **Na maioria das legendas não se sabe quem fala**, como já se supunha.
-- **A base é pequena:** 43 episódios pode ser pouco para provar que a fala ajuda.
+**Falta saber se o que está nas legendas e na wiki é confiável.**
 
-## Qualidade
+## Qualidade: dá para confiar no que serve?
 
-*Dá para confiar nas legendas?*
+**Sim, com uma ressalva nos nomes.** As conferências estão no [notebook de qualidade](../notebooks/02b_qualidade.ipynb).
 
-### A legenda automática acerta os nomes?
+- **As legendas estão inteiras?** Nos vídeos que recebem nota, não há sinal de pedaço faltando: nem mais de 5 minutos sem fala, nem pouca fala para a temporada, nem Flop sem a palavra "flop". Um corte no fim passaria, porque não temos a duração real dos vídeos.
+- **O vídeo entrega a resposta?** Não achamos caso novo além dos já retirados. Uma pista sem nome passaria.
+- **O gabarito faz sentido?** A wiki não se contradiz: ninguém compete depois de eliminada, e os Flops sem saída se confirmam no que veio depois. Isso não prova que cada eliminada está certa.
+- **Os nomes aparecem certos?** Nem sempre. Comparando quatro vídeos que têm legenda feita por pessoas e automática, a automática escreve o nome igual em 5 de cada 10 vezes, e em quase 9 se contarmos grafias próprias, como "dakota" para DaCota. Alguns continuam ruins: Weel (4 em 10), Luna (6), Elay e Elu (7) ([contagens](../data/interim/qualidade_nomes_legenda.csv)). O "9 em 10" é otimista, porque as grafias foram escolhidas depois de ver os erros.
 
-Em quatro vídeos das temporadas 3 e 4, que têm no YouTube a legenda feita por pessoas e a automática, comparamos as duas com um [programa](../coleta/extrair_nomes_youtube.js); as contas estão no [notebook de qualidade](../notebooks/02b_qualidade.ipynb). Das 394 vezes em que as pessoas escreveram o nome de uma participante, a automática:
+Por causa dos nomes, a preparação terá uma lista de grafias por participante; uma grafia entra se for a participante em pelo menos 8 de 10 trechos sorteados. Sem grafia confiável, o nome fica como "sem dado", nunca zero.
 
-- escreveu o nome igual em 209 (5 em cada 10);
-- escreveu igual ou com uma grafia própria, como "dakota" para DaCota, em 342 (quase 9 em cada 10).
+**Falta saber se, nesse material, aparece alguma pista sobre quem sai.**
 
-As [contagens por nome](../data/interim/qualidade_nomes_legenda.csv) mostram que alguns continuam ruins: Weel (4 em cada 10), Luna (6), Elay e Elu (7).
+## Exploração: aparece alguma pista?
 
-### O que isso muda?
+**Ainda não sabemos.**
 
-- Procurar só o nome certo não basta. Na preparação, cada participante terá uma lista de grafias; uma grafia entra se for a participante em pelo menos 8 de 10 trechos sorteados.
-- Sem grafia confiável, o nome fica como "sem dado", nunca zero.
-- Contar citações pode prejudicar quem tem nome difícil.
-
-Limites: só quatro vídeos, das temporadas 3 e 4; as grafias foram escolhidas depois de ver os erros, então o "9 em 10" é otimista.
-
-### O que falta conferir?
-
-Se há pedaços faltando nos 68 vídeos e se o julgamento aparece em todos.
-
-## Exploração
-
-**Pistas a procurar na fala**, anotadas antes de comparar com quem saiu:
+Pistas a procurar na fala, anotadas antes de comparar com quem saiu:
 
 1. **Como foi neste episódio:** elogios e críticas dos jurados, e quem foi anunciada no Flop.
 2. **Como vinha indo:** quantas vezes já esteve no Flop ou venceu, segundo o que se falou.
@@ -110,8 +75,8 @@ Se há pedaços faltando nos 68 vídeos e se o julgamento aparece em todos.
 A primeira exploração olha a terceira pista, a mais simples de contar.
 
 - **Entrega:** primeiros achados, incluindo a resposta para "a candidata mais citada é quem sai?", comparada com o palpite por igual.
-- **Como:** nos episódios das temporadas 1 a 7 em que a fala já foi [conferida](../data/interim/2_3_conferencia_flop_amostra.csv) e que recebem nota. Antes, anotar o nome das candidatas de cada um.
+- **Como:** nos 43 episódios das temporadas 1 a 7 que recebem nota, com um programa. Quem estava no Flop vem da wiki, só para explorar: no palpite final, isso terá de vir da fala.
 - **Pronto quando:** há uma linha por episódio e um parágrafo dizendo o que isso muda no plano. São poucos episódios: indica um caminho, não prova nada.
 - **Depende de:** descrição e qualidade.
 
-*Situação: coleta e descrição feitas; a qualidade está em andamento.*
+*Situação: coleta, descrição e qualidade feitas; falta a exploração.*
