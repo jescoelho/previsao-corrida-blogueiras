@@ -12,13 +12,18 @@ Registrar as decisões **antes** de ver o resultado final serve para mostrar que
 
 ## Decisões em vigor (resumo; o texto completo de cada uma está abaixo)
 
-- **Objetivo (decisão 13):** prever, a cada episódio, quem será eliminada, usando só a transcrição; a wiki é só o gabarito. Substitui a decisão 1.
-- **Critério de aprovação (decisão 21):** o modelo passa se o escore de Brier médio nas T1 a T7 for melhor que o do palpite aleatório, por teste de permutação unilateral com p < 0,05; top-1 e top-2 não entram. Substitui as decisões 2 e 18. **Correção proposta, ainda não decidida:** exigir também Brier menor que o do palpite aleatório, porque o código atual pode aprovar modelo pior que ele.
+- **Objetivo (decisões 13 e 30):** dar a chance de cada candidata sair, só pelo que se falou até ali; a wiki é só o gabarito. O leitor é alguém curioso, sem conhecimento de dados.
+- **Critério de aprovação (decisões 21 e 30):** nas T1 a T7, o escore de Brier médio precisa ser menor que o do palpite por igual **e** passar no teste de permutação (p < 0,05). O código ainda não confere a primeira condição.
 - **Avaliação por etapas (decisão 14):** desenvolvimento nas T1 a T7, homologação na T8 usada uma única vez, produção ao vivo depois.
 - **Momento da previsão e vazamento (decisão 15):** a previsão usa o episódio N inteiro e os anteriores, nunca o seguinte.
 - **Episódios fora da avaliação (decisões 15 e 20):** T1 ep. 4, T6 ep. 5, T8 ep. 6 e as semifinais T3 ep. 8, T4 ep. 8, T6 ep. 10 e T7 ep. 8, porque a saída é dita no próprio vídeo. As demais semifinais sem Flop entram e são avaliadas também à parte (decisão 3).
 - **Unidade e alvo (decisão 5):** participante por episódio; a eliminação pertence ao episódio em que ela perdeu o Flop, não ao do anúncio.
 - **Gabarito (decisão 6):** a tabela da wiki de fãs diz quem saiu.
+- **Finais (decisão 36):** não são previstas; prever a vencedora fica como extensão futura.
+- **Desistência (decisão 35):** não conta como eliminação.
+- **Eliminação dupla (decisão 34):** o episódio recebe nota, com as duas como eliminadas.
+- **Episódio sem eliminação (decisão 33):** não recebe nota; a fala dele continua valendo para os seguintes; o resultado lista quais foram.
+- **Flop não dito (decisão 32):** se a fala não diz quem está no Flop, todas que ainda estão na competição, pelo que se falou até ali, viram candidatas.
 - **Repescagem (decisão 4):** não é alvo de previsão; a fala dela alimenta os episódios seguintes.
 - **Temporada 8 (decisão 7):** entram os episódios 1 a 6, como homologação; o resto é produção ao vivo, fora da versão 1.
 - **Nome (decisão 8):** nome atual (Mhanuela, com H) para identificar e relatar; o nome usado na época, para buscar nas legendas.
@@ -28,11 +33,10 @@ Registrar as decisões **antes** de ver o resultado final serve para mostrar que
 - **Conferência por amostra (decisão 19):** a fala foi conferida em 17 episódios sorteados; a extração completa é por código na fase 3.
 - **Código e documentos (decisões 11, 17 e 28):** um notebook por fase com código; fases sem código ficam em texto em `docs/`; código reutilizável em `previsao_cdb/`.
 - **Dados que não vão ao GitHub (decisões 12 e 25):** legendas completas ficam fora; a wiki é citada com crédito; o risco com os termos do YouTube está registrado.
-- **Plano e sucesso (decisões 22, 23 e 24):** plano a partir das 24 tarefas do guia; três critérios de sucesso do negócio; versão 1 até 20/12/2026 com as seis fases.
-- **Ordem de trabalho (decisão 26):** problema e métrica, dados, teste de sinal simples, primeira linha completa, melhorar, avaliar e entregar. Substitui o calendário da decisão 24.
-- **Fichas por tarefa (decisão 27):** uma ficha curta em `docs/tarefas/` quando o cartão entra em "Próximo".
+- **Plano e sucesso (decisões 22, 23 e 30):** plano a partir do guia; o projeto deve ser honesto, refazível e compreensível (quem julga: decisão 31); sem prazo por enquanto.
+- **Fases recomeçadas (decisão 30):** os dados coletados ficam; um texto por fase em `docs/`, com as tarefas do guia como títulos; só a próxima fase é detalhada. Substitui as decisões 24, 26 e 27.
 - **Estrutura do repositório (decisão 28):** modelo Cookiecutter Data Science adaptado; regras de escopo no README.
-- **Sistema de trabalho e contexto (decisão 29):** três camadas de leitura (mapa, estado, decisões em vigor), cabeçalho de metadados nos documentos, uma meta por dia e revisão por agente independente no fim de cada fase.
+- **Sistema de trabalho e contexto (decisões 29 e 30):** o andamento fica no quadro, não mais em um texto de `docs/`; uma meta por dia e revisão independente no fim de cada fase.
 
 
 ---
@@ -294,6 +298,8 @@ As decisões D5 a D10, D18, D19 e D20 mostram a numeração antiga no título; v
 <a id="d24"></a>
 ### D24. Prazo e escopo da versão 1 (1.2) — 13/12/2026
 
+> **Substituída pela D30 (sem prazo por enquanto).**
+
 **Decisão:** a autora quer terminar o projeto em até uma semana. A versão 1 será publicada até 20/12/2026, com as seis fases do guia completas, o teste nas temporadas 1 a 7 e a homologação na temporada 8 (episódios 1 a 6). A previsão ao vivo dos episódios seguintes da T8 fica como continuação, descrita no plano de monitoramento (tarefa 6.2).
 
 **Opções consideradas:** (A) versão 1 sem a previsão ao vivo (escolhida); (B) esperar o fim da T8 para incluir a previsão ao vivo.
@@ -318,6 +324,8 @@ As decisões D5 a D10, D18, D19 e D20 mostram a numeração antiga no título; v
 <a id="d26"></a>
 ### D26. Ordem de trabalho: primeiro uma linha simples de ponta a ponta (1.4) — 13/12/2026
 
+> **Substituída pela D30.**
+
 **Decisão:** o trabalho segue a ordem usada na prática, e as tarefas do guia do CRISP-DM ficam como etiquetas de documentação. Seis passos: (1) problema e métrica; (2) dados; (3) teste de sinal mais simples: a candidata mais citada no episódio é quem sai? (sem modelo, nos 17 episódios já conferidos; exploratório, não conta para o critério de aprovação); (4) primeira linha completa, com menções cruas, modelo simples, escore de Brier e teste de permutação; (5) melhorar: dicionário de nomes, desempenho anunciado na fala e histórico, decididos antes de olhar o resultado; (6) avaliar e entregar: homologação na T8, relatório e README, com os fracassos incluídos. As lacunas das tarefas 1.2 e 1.4 do guia viram documentação a completar, sem travar os passos seguintes.
 
 **Opções consideradas:** (A) manter uma fase inteira por vez, como estava; (B) a ordem acima (escolhida).
@@ -329,6 +337,8 @@ As decisões D5 a D10, D18, D19 e D20 mostram a numeração antiga no título; v
 
 <a id="d27"></a>
 ### D27. Uma especificação curta por tarefa, ligada ao quadro (transversal) — 13/12/2026
+
+> **Substituída pela D30 (as fichas foram apagadas).**
 
 **Decisão:** cada cartão do quadro tem um arquivo de especificação em `docs/tarefas/`, a partir de `_modelo.md`: objetivo, "pronto quando" conferível, entradas, saídas, de quem depende, o que alimenta, decisões ligadas e resultado. O quadro traz só o mínimo e aponta para o arquivo. Os arquivos se citam entre si por link direto nos dois sentidos. Limite: cerca de 230 palavras por arquivo (escolha nossa, sem fonte; limitar por linhas não funcionava, porque as linhas podiam ser longas), só os campos do modelo, incluindo "Fora do escopo"; o arquivo só cresce ao preencher o resultado e ao acrescentar links de decisões. Não há conferência automática: a conferência é manual, antes de marcar a tarefa como pronta. A especificação de um cartão é criada quando ele entra em Próximo, não antes (hoje existem 3). Nome do arquivo: fase, número da primeira tarefa do guia que o cartão cobre e assunto (`2_3_teste_de_sinal.md`).
 
@@ -396,3 +406,86 @@ As decisões D5 a D10, D18, D19 e D20 mostram a numeração antiga no título; v
 **Por que A:** reaproveita documentos que já existem e mantém uma fonte única para cada tipo de informação. Em 13/12/2026 um agente independente leu o repositório inteiro em cerca de seis minutos e achou o erro do critério de aprovação, o que mostra o valor da revisão externa.
 
 **Base e limites:** desenho nosso, sem fonte e sem teste: o cabeçalho, o limite de tamanho e a ordem de leitura. A primeira conversa nova mostrará se a leitura inicial basta. As instruções do projeto só a autora edita; o texto sugerido para elas foi entregue no chat.
+
+
+<a id="d30"></a>
+### D30. Recomeço das fases, novo foco e um texto por fase (transversal) — 13/12/2026
+
+**Decisão:** recomeçar as fases mantendo os dados coletados.
+
+- **Pergunta:** só pelo que se falou até ali, qual é a chance de cada uma sair? E esse palpite é melhor do que dividir por igual?
+- **Leitor:** alguém curioso, talvez conheça o programa, sem conhecimento de dados.
+- **Frase que o leitor deve pensar:** ela conduz um projeto do começo ao fim, transforma texto falado em previsão e sabe dizer quanto dá para confiar nela.
+- **Critério:** erro menor que o do palpite por igual e chance menor que 1 em 20 de ser sorte.
+- **Documentos:** um por fase em `docs/`, com as tarefas do guia como títulos, sem citar o método; o plano fica na fase 1; só a próxima fase é detalhada. As fichas, o plano separado e a revisão do plano foram apagados (seguem no histórico).
+- **Prazo:** deixado de lado por enquanto.
+
+**Por que:** a autora quis uma versão que um leitor de fora consiga ler, decidida passo a passo.
+
+**Limite:** com cerca de 40 episódios, "não deu para provar" é um resultado possível.
+
+---
+
+<a id="d31"></a>
+### D31. Quem julga se o projeto é compreensível (1.1) — 13/12/2026
+
+**Decisão:** uma pessoa que conheça o programa, mas não entenda de dados, lê o texto e conta com as palavras dela a pergunta e a resposta.
+
+**Opções consideradas:** essa leitora; a própria Jé.
+
+**Motivo:** quem escreveu já sabe o que o texto quis dizer. Completa a decisão 23, que deixava o leitor por definir.
+
+---
+
+<a id="d32"></a>
+### D32. Quando a fala não diz quem está no Flop (1.2) — 13/12/2026
+
+**Decisão:** todas que ainda estão na competição, pelo que se falou até ali (nunca pela wiki), viram candidatas; o episódio continua na avaliação.
+
+**Opções consideradas:** essa regra; tirar o episódio da avaliação e informar quantos saíram.
+
+**Motivo:** há poucos episódios para perder, e o palpite por igual se divide entre as mesmas candidatas, então a comparação continua justa. Não se sabe ainda em quantos episódios isso acontece.
+
+---
+
+<a id="d33"></a>
+### D33. Episódios em que ninguém sai (1.2) — 13/12/2026
+
+**Decisão:** não recebem nota; a fala deles continua valendo para os palpites seguintes; o resultado lista quais foram.
+
+**Opções consideradas:** essa regra; contar o episódio com todas as candidatas como "não saiu".
+
+**Motivo:** não há eliminada para comparar. Pela tabela atual, são 6 nas temporadas 1 a 7 (um é repescagem, três não tiveram Flop, dois tiveram Flop e ninguém saiu), contagem da wiki ainda sem conferir na fala. Limite: ao vivo, o palpite seria dado sem saber que ninguém sairia.
+
+---
+
+<a id="d34"></a>
+### D34. Episódio em que saem duas (1.2) — 13/12/2026
+
+**Decisão:** recebe nota, com as duas contando como eliminadas.
+
+**Opções consideradas:** essa regra; deixar o episódio fora da nota.
+
+**Motivo:** há resposta para comparar. É um caso só nas temporadas 1 a 7 (pela wiki). Limite: as porcentagens somam 100%, então o modelo não consegue apostar tudo nas duas. O código da nota (`previsao_cdb/avaliacao.py`) só aceita uma eliminada por episódio e precisa ser ajustado na modelagem.
+
+---
+
+<a id="d35"></a>
+### D35. Desistência (1.2) — 13/12/2026
+
+**Decisão:** não conta como eliminação. Se for a única saída do episódio, ele não recebe nota; depois, a participante deixa de ser candidata.
+
+**Opções consideradas:** essa regra; contar como saída comum.
+
+**Motivo:** o projeto prevê a escolha dos jurados, e a fala não indicaria uma decisão pessoal. Há um caso nos dados da wiki.
+
+---
+
+<a id="d36"></a>
+### D36. Finais (1.1) — 13/12/2026
+
+**Decisão:** as finais não são previstas. Prever a vencedora pode ser uma extensão futura.
+
+**Opções consideradas:** essa regra; prever também a vencedora.
+
+**Motivo:** o projeto trata de quem sai, não de quem vence; seria outra pergunta, com só 7 finais nas temporadas 1 a 7 para aprender.
