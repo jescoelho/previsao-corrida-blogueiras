@@ -60,12 +60,6 @@ def salvar_csv(tabela: pd.DataFrame, caminho: Path) -> None:
     tabela.to_csv(caminho, index=False, **CSV)
 
 
-def textos_por_episodio(transcricoes: dict, indice: pd.DataFrame) -> dict:
-    """{(temporada, episodio): lista de segmentos} usando o índice de episódios."""
-    return {(r.temporada, r.ordem): transcricoes[r.video_id]["segmentos"]
-            for r in indice.itertuples()}
-
-
 # Episódios em que o próprio vídeo revela quem saiu. Ficam fora da avaliação,
 # porque neles a resposta está na entrada do modelo (docs/decisoes.md, D15).
 SAIDA_DITA_NO_VIDEO = {

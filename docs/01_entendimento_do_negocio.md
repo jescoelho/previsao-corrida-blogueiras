@@ -51,7 +51,7 @@ Para o projeto como um todo, quero que ele seja:
 ### Recursos
 
 - Legendas de 68 vídeos, das temporadas 1 a 8, coletadas em 07/12/2026: feitas por pessoas nas temporadas 3 e 4, automáticas nas demais.
-- A tabela da wiki, com 80 participantes.
+- A tabela da wiki, com 80 participações, de 69 pessoas diferentes.
 - Um computador pessoal e programas gratuitos (Python e Git).
 - Uma pessoa, que faz e decide, com um assistente de IA (Claude) como apoio.
 

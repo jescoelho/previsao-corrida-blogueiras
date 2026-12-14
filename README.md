@@ -63,6 +63,7 @@ Código em `previsao_cdb/`:
 | `dados.py` | Catálogo de episódios, caminhos e lista dos episódios cuja saída é dita no próprio vídeo |
 | `wiki.py`, `preparar_tabelas.py` | Leem a tabela da wiki, geram o índice de episódios, o progresso e o gabarito e conferem se o gabarito se contradiz |
 | `legendas.py`, `nomes.py` | Leitura e conferência das legendas e dicionário de nomes (apelidos e grafias) |
+| `citacoes.py` | Conta quantas vezes cada candidata é citada e sugere grafias faltando |
 | `descricao.py` | Descrição dos dados: tamanho das legendas, quais episódios recebem nota e contagem provisória de candidatas |
 
 Ainda não existem `reports/` (entregáveis da fase 6) nem `models/` (só se houver modelo salvo): são criadas quando houver o primeiro arquivo.
@@ -84,7 +85,7 @@ Fora do repositório ficam o quadro do projeto (andamento das tarefas) e o resum
 | Fase | Texto | Código |
 |---|---|---|
 | Entendimento do negócio | [01](docs/01_entendimento_do_negocio.md) | — |
-| Entendimento dos dados | [02](docs/02_entendimento_dos_dados.md) | [descrição](notebooks/02a_descricao.ipynb), [qualidade](notebooks/02b_qualidade.ipynb) |
+| Entendimento dos dados | [02](docs/02_entendimento_dos_dados.md) | [descrição](notebooks/02a_descricao.ipynb), [qualidade](notebooks/02b_qualidade.ipynb), [exploração](notebooks/02c_exploracao.ipynb) |
 | Preparação dos dados | [03](docs/03_preparacao_dos_dados.md) | ainda não há |
 | Modelagem | [04](docs/04_modelagem.md) | ainda não há |
 | Avaliação | [05](docs/05_avaliacao.md) | ainda não há |

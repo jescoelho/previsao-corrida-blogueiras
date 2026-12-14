@@ -23,6 +23,7 @@ Registrar as decisões **antes** de ver o resultado final serve para mostrar que
 - **Nomes na legenda automática (decisão 41):** a qualidade é medida comparando as duas legendas, sem conferência manual; cada participante terá uma lista de grafias (regra da decisão 9).
 - **Código anterior ao recomeço (decisão 42):** o código e a tabela de modelagem que usavam a wiki como informação foram apagados; a base será construída na preparação, a partir da fala.
 - **O que está fora das regras (decisão 44):** é reavaliado e fica ou sai; saíram o código da nota de erro, que nada usava, e a tabela do Flop preenchida à mão. A exploração usa a wiki para saber quem estava no Flop, só para explorar.
+- **O que a exploração responde (decisão 45):** se dá para contar cada candidata, sem olhar quem saiu; a comparação espera a lista de nomes.
 - **Nomes dos arquivos (decisão 43):** tabelas e notebooks pela tarefa, código pelo assunto, programas de navegador por ação, coisa e lugar; a regra está no README.
 - **Pistas (decisão 39):** como foi no episódio, como vinha indo, quanta atenção recebeu e quanto movimenta o programa (hipótese: quem movimenta mais sai menos).
 - **Candidatas na descrição (decisão 38):** contadas pela wiki, de forma provisória e só para descrever; o palpite continua usando apenas a fala.
@@ -39,7 +40,7 @@ Registrar as decisões **antes** de ver o resultado final serve para mostrar que
 - **Quem fala (decisão 10):** as variáveis de fala não dependem de saber quem fala.
 - **Variáveis iniciais (decisão 16):** desempenho anunciado na fala, menções e o histórico delas.
 - **Conferência por amostra (decisão 19):** a fala foi conferida em 17 episódios sorteados; a extração completa é por código na fase 3.
-- **Código e documentos (decisões 11, 17 e 28):** um notebook por fase com código; fases sem código ficam em texto em `docs/`; código reutilizável em `previsao_cdb/`.
+- **Código e documentos (decisões 11, 17, 28 e 37):** um notebook por tarefa que exige código; fases sem código ficam em texto em `docs/`; código reutilizável em `previsao_cdb/`.
 - **Dados que não vão ao GitHub (decisões 12 e 25):** legendas completas ficam fora; a wiki é citada com crédito; o risco com os termos do YouTube está registrado.
 - **Plano e sucesso (decisões 22, 23 e 30):** plano a partir do guia; o projeto deve ser honesto, refazível e compreensível (quem julga: decisão 31); sem prazo por enquanto.
 - **Fases recomeçadas (decisão 30):** os dados coletados ficam; um texto por fase em `docs/`, com as tarefas do guia como títulos; só a próxima fase é detalhada. Substitui as decisões 24, 26 e 27.
@@ -574,4 +575,13 @@ As decisões D5 a D10, D18, D19 e D20 mostram a numeração antiga no título; v
 **Opções consideradas:** manter os dois como exceções anotadas.
 
 **Motivo:** nada usava o código, que estava incompleto; a regra de aprovação está escrita no documento da fase 1. A tabela foi preenchida à mão e cobria 17 episódios. **Limites:** a exploração passa a usar o gabarito para escolher as candidatas, o que o palpite não pode fazer; o resultado dela não mede o modelo. Os dois arquivos continuam no histórico do Git.
+
+<a id="d45"></a>
+### D45. O que a exploração responde (2.3) — 14/12/2026
+
+**Decisão:** a exploração verifica se dá para contar quantas vezes cada candidata é citada, sem olhar quem saiu. A comparação com quem saiu fica para depois da lista de nomes.
+
+**Opções consideradas:** comparar já "a mais citada é quem sai?" e marcar como preliminar.
+
+**Motivo:** hoje só há o primeiro nome e poucas grafias; uma candidata com poucas citações pode ser só um nome mal escrito pela legenda, e o resultado enganaria. **Limites:** a fase 2 termina sem nenhum indício de que a fala ajuda a prever.
 
