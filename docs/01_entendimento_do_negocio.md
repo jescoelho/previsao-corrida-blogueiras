@@ -63,7 +63,7 @@ Para o projeto como um todo, quero que ele seja:
 - **A wiki pode ter erro.** Casos duvidosos são conferidos na própria fala.
 - **A fala pode não dizer quem está no Flop.** Nos 17 episódios que conferi, diz. Nos outros, ainda é suposição. Quando não disser, todas que ainda estão na competição, pelo que se falou até ali, viram candidatas.
 - **As legendas podem mudar no YouTube.** A data da coleta fica registrada.
-- **O direito de usar as legendas não está confirmado.** Os termos do YouTube restringem coleta automática e reprodução. Publico só contagens e resultados, nunca as legendas completas.
+- **O direito de usar as legendas não está confirmado.** Os termos do YouTube restringem coleta automática e reprodução. Publico contagens, resultados e trechos curtos usados como evidência, nunca as legendas completas.
 
 ### O que estou supondo
 

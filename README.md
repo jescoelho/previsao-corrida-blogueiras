@@ -21,7 +21,7 @@ O que este projeto acrescenta:
 |---|---|---|
 | `data/raw/cdb_transcricoes_raw.json` | Legendas dos 68 vídeos da competição (T1–T8): feitas por pessoas nas T3 e T4, automáticas nas demais | **Não**: conteúdo do canal, não redistribuído |
 | `data/raw/cdb_progresso_wiki.json` | Tabela de progresso por episódio da [Wiki Corrida das Blogueiras](https://corridadasblogueiras.fandom.com/pt-br/) | Sim (CC BY-SA) |
-| `data/processed/eliminacoes.csv` | Gabarito: quem saiu em qual episódio, conferido com as legendas | Sim |
+| `data/processed/eliminacoes.csv` | Gabarito: quem saiu em qual episódio, conferido nas legendas nos casos duvidosos | Sim |
 | `data/processed/progresso_wiki_longo.csv` | Resultado de cada participante em cada episódio | Sim |
 | `data/processed/indice_episodios.csv` | Catálogo dos vídeos (temporada, ordem, link) | Sim |
 | `data/processed/base_treino.csv` | Base de modelagem: participante × episódio. A versão atual usa o histórico da wiki, que o palpite não pode usar; será refeita na preparação dos dados | Sim |
@@ -101,7 +101,7 @@ Fora do repositório ficam o quadro do projeto (andamento das tarefas) e o resum
 
 - **Código:** [MIT](LICENSE).
 - **Dados derivados da wiki** (`data/raw/cdb_progresso_wiki.json` e tabelas geradas a partir dele): [CC BY-SA](https://creativecommons.org/licenses/by-sa/3.0/), conforme a licença da Wiki Corrida das Blogueiras.
-- **Episódios e legendas:** pertencem ao canal Diva Depressão / DiaTV e não são redistribuídos aqui. O projeto publica só contagens, variáveis derivadas e resultados. A coleta das legendas está descrita em [`references/coleta.md`](references/coleta.md); os termos do YouTube restringem o acesso automatizado e o uso do conteúdo sem permissão, e esse risco está registrado em [`docs/decisoes.md`](docs/decisoes.md) (decisão sobre o direito de uso das legendas).
+- **Episódios e legendas:** pertencem ao canal Diva Depressão / DiaTV e não são redistribuídos aqui. O projeto publica só contagens, variáveis derivadas, resultados e trechos curtos usados como evidência. A coleta das legendas está descrita em [`references/coleta.md`](references/coleta.md); os termos do YouTube restringem o acesso automatizado e o uso do conteúdo sem permissão, e esse risco está registrado em [`docs/decisoes.md`](docs/decisoes.md) (decisão sobre o direito de uso das legendas).
 
 ## Fontes
 
