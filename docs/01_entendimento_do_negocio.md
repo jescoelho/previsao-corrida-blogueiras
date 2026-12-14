@@ -93,7 +93,7 @@ flowchart LR
   A[Episódios anteriores] --> B[Episódio de agora] --> P((Palpite)) -.-> C[Episódio seguinte: fica de fora]
 ```
 
-Uma tabela feita por fãs (a wiki do programa) diz quem saiu de verdade. Ela serve só para corrigir o palpite, nunca para fazê-lo.
+Uma tabela feita por fãs (a wiki do programa) diz quem saiu de verdade. Ela serve para corrigir o palpite e, na hora de fazê-lo, só como lista de nomes do elenco, para saber quem procurar na fala. Quem está no Flop e quem saiu não vêm dela.
 
 ### Critério de sucesso
 

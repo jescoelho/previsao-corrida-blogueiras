@@ -12,7 +12,7 @@ Registrar as decisões **antes** de ver o resultado final serve para mostrar que
 
 ## Decisões em vigor (resumo; o texto completo de cada uma está abaixo)
 
-- **Objetivo (decisões 13 e 30):** dar a chance de cada candidata sair, só pelo que se falou até ali; a wiki é só o gabarito. O leitor é alguém curioso, sem conhecimento de dados.
+- **Objetivo (decisões 13 e 30):** dar a chance de cada candidata sair, só pelo que se falou até ali; a wiki é o gabarito e, além disso, só a lista de nomes do elenco (decisão 47). O leitor é alguém curioso, sem conhecimento de dados.
 - **Critério de aprovação (decisões 21 e 30):** nas T1 a T7, o escore de Brier médio precisa ser menor que o do palpite por igual **e** passar no teste de permutação (p < 0,05). O código que faz essa conta será escrito na modelagem (decisão 44).
 - **Avaliação por etapas (decisão 14):** desenvolvimento nas T1 a T7, homologação na T8 usada uma única vez, produção ao vivo depois.
 - **Momento da previsão e vazamento (decisão 15):** a previsão usa o episódio N inteiro e os anteriores, nunca o seguinte.
@@ -25,6 +25,7 @@ Registrar as decisões **antes** de ver o resultado final serve para mostrar que
 - **O que está fora das regras (decisão 44):** é reavaliado e fica ou sai; saíram o código da nota de erro, que nada usava, e a tabela do Flop preenchida à mão. A exploração usa a wiki para saber quem estava no Flop, só para explorar.
 - **O que a exploração responde (decisão 45):** se dá para contar cada candidata, sem olhar quem saiu; a comparação espera a lista de nomes.
 - **Prévia do próximo episódio (decisão 46):** fica na fala do episódio, em todas as contas.
+- **Nomes do elenco (decisão 47):** a wiki diz quem participa de cada temporada, para saber quem procurar na fala; quem está no Flop e quem saiu não entram no palpite.
 - **Nomes dos arquivos (decisão 43):** tabelas e notebooks pela tarefa, código pelo assunto, programas de navegador por ação, coisa e lugar; a regra está no README.
 - **Pistas (decisão 39):** como foi no episódio, como vinha indo, quanta atenção recebeu e quanto movimenta o programa (hipótese: quem movimenta mais sai menos).
 - **Candidatas na descrição (decisão 38):** contadas pela wiki, de forma provisória e só para descrever; o palpite continua usando apenas a fala.
@@ -594,4 +595,13 @@ As decisões D5 a D10, D18, D19 e D20 mostram a numeração antiga no título; v
 **Opções consideradas:** cortar tudo depois da chamada do próximo episódio (recomendação do assistente).
 
 **Motivo:** escolha da autora. Nos vídeos que recebem nota, a busca não achou nome de candidata na prévia (notebook de qualidade). A contagem de citações passou a incluí-la; os totais de casos sem citação e com menos de 3 não mudaram. **Limites:** a prévia traz cenas do episódio seguinte e pode mostrar, sem dizer o nome, quem continua.
+
+<a id="d47"></a>
+### D47. A wiki como lista de nomes do elenco (1.3) — 14/12/2026
+
+**Decisão:** o palpite pode usar da wiki os nomes de quem participa de cada temporada, para saber quem procurar na fala. Quem está no Flop, o desempenho e quem saiu continuam fora.
+
+**Opções consideradas:** tirar os nomes da própria fala, das apresentações no primeiro episódio.
+
+**Motivo:** o elenco é conhecido antes do resultado e não diz quem saiu; tirar os nomes da legenda automática erraria mais. **Limites:** é uma exceção à regra de que o modelo só ouve a fala; quem usava outro nome na época pode não ser encontrada só com essa lista; a lista da wiki é a da temporada inteira, e quem entrou no meio não era conhecido no começo.
 
