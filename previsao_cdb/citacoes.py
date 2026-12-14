@@ -9,7 +9,7 @@ from collections import Counter
 
 import pandas as pd
 
-from previsao_cdb import dados, legendas
+from previsao_cdb import dados
 from previsao_cdb.nomes import GRAFIAS_VISTAS, chave_busca, normalizar
 from previsao_cdb.wiki import EM_JOGO
 
@@ -29,12 +29,10 @@ def candidatas(progresso: pd.DataFrame, temporada: int, episodio: int) -> list:
 
 
 def fala_do_episodio(segmentos: list) -> str:
-    """Texto normalizado, sem a prévia do próximo episódio e sem o que vem entre
-    colchetes: nas temporadas 3 e 4 é o rótulo de quem fala ("[Elay]"), que não é
-    citação (decisão 10)."""
-    limpos = [[tempo, re.sub(r"\[[^\]]*\]", " ", texto)] for tempo, texto in segmentos]
-    completo = normalizar(" ".join(texto for _, texto in limpos))
-    return completo[:len(completo) - len(legendas.previa_do_proximo(limpos))]
+    """Texto normalizado do vídeo inteiro, com a prévia do próximo episódio
+    (decisão 46), sem o que vem entre colchetes: nas temporadas 3 e 4 é o rótulo
+    de quem fala ("[Elay]"), que não é citação (decisão 10)."""
+    return normalizar(" ".join(re.sub(r"\[[^\]]*\]", " ", texto) for _, texto in segmentos))
 
 
 def formas(nome: str) -> set:

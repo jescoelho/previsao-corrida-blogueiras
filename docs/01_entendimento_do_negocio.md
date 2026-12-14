@@ -62,18 +62,19 @@ Para o projeto como um todo, quero que ele seja:
 - **A legenda nem sempre mostra quem está falando.** O palpite não vai depender disso.
 - **A wiki pode ter erro.** Casos duvidosos são conferidos na própria fala.
 - **A fala pode não dizer quem está no Flop.** Nos 17 episódios que conferi, diz. Nos outros, ainda é suposição. Quando não disser, todas que ainda estão na competição, pelo que se falou até ali, viram candidatas.
+- **Há quem volte em outra temporada.** São 80 participações de 69 pessoas. Antes de montar o histórico, falta decidir se o que aconteceu em uma temporada anterior conta.
 - **As legendas podem mudar no YouTube.** A data da coleta fica registrada.
 - **O direito de usar as legendas não está confirmado.** Os termos do YouTube restringem coleta automática e reprodução. Publico contagens, resultados e trechos curtos usados como evidência, nunca as legendas completas.
 
 ### O que estou supondo
 
-Coisas que o projeto toma como verdade sem ter provado:
+Coisas que o projeto toma como verdade sem ter provado (revistas em 14/12, depois do [entendimento dos dados](02_entendimento_dos_dados.md)):
 
 - O que se fala no episódio traz alguma pista sobre quem sai.
 - A wiki acerta quem saiu.
 - Pela fala dá para saber quem ainda está na competição.
 - As temporadas são parecidas o bastante: o que o modelo aprende em umas vale nas outras.
-- A legenda é boa o bastante: os erros dela não apagam as pistas.
+- A legenda é boa o bastante: os erros dela não apagam as pistas. **Em dúvida desde 14/12:** 40 de 127 candidatas ficaram sem nenhuma citação, provavelmente porque a legenda automática escreve o nome de outro jeito. A preparação precisa resolver isso.
 
 ### Custo e benefício
 

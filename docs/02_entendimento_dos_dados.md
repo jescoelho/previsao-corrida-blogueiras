@@ -42,6 +42,7 @@ Em cada episódio, só algumas participantes podem sair (as **candidatas**): as 
 
 O que mais importa do material:
 
+- **Há quem volte em outra temporada:** são 80 participações de 69 pessoas. Falta decidir, na preparação, se o histórico de antes conta.
 - **É uma base pequena:** 43 episódios podem ser poucos para provar que a fala ajuda.
 - **Os episódios têm tamanhos diferentes:** nos 43, de 6 mil a 16 mil palavras, com 13 mil no episódio típico. Contar citações terá de levar isso em conta.
 - **Na maioria das legendas não se sabe quem fala:** só 17 vídeos, das temporadas 3 e 4, dizem.
@@ -53,7 +54,7 @@ O que mais importa do material:
 **Sim, com uma ressalva nos nomes.** As conferências estão no [notebook de qualidade](../notebooks/02b_qualidade.ipynb).
 
 - **As legendas estão inteiras?** Nos vídeos que recebem nota, não há sinal de pedaço faltando: nem mais de 5 minutos sem fala, nem pouca fala para a temporada, nem Flop sem a palavra "flop". Um corte no fim passaria, porque não temos a duração real dos vídeos.
-- **O vídeo entrega a resposta?** Não achamos caso novo além dos já retirados. Uma pista sem nome passaria.
+- **O vídeo entrega a resposta?** Não achamos caso novo além dos já retirados. Uma pista sem nome passaria. A prévia do próximo episódio, no fim do vídeo, continua na fala ([decisão 46](decisoes.md#d46)); ela pode mostrar quem continua.
 - **O gabarito faz sentido?** A wiki não se contradiz: ninguém compete depois de eliminada, e os Flops sem saída se confirmam no que veio depois. Isso não prova que cada eliminada está certa.
 - **Os nomes aparecem certos?** Nem sempre. Comparando quatro vídeos que têm legenda feita por pessoas e automática, a automática escreve o nome igual em 5 de cada 10 vezes, e em quase 9 se contarmos grafias próprias, como "dakota" para DaCota. Alguns continuam ruins: Weel (4 em 10), Luna (6), Elay e Elu (7) ([contagens](../data/interim/qualidade_nomes_legenda.csv)). O "9 em 10" é otimista, porque as grafias foram escolhidas depois de ver os erros.
 
@@ -68,6 +69,8 @@ Nos 17 episódios sorteados e lidos antes ([decisão 19](decisoes.md#d19)), diss
 ## Exploração: conseguimos contar cada candidata?
 
 **Ainda não.** Onde a legenda é automática, muitas somem da contagem porque o nome é escrito de outro jeito. As contas estão no [notebook de exploração](../notebooks/02c_exploracao.ipynb). Não olhamos quem saiu.
+
+O gráfico no notebook mostra o problema por temporada: sem citação ficam 16 de 21 casos na temporada 7 e nenhum nas temporadas 3 e 4.
 
 Nos 43 episódios, há 127 casos de "uma candidata em um episódio":
 
@@ -89,4 +92,4 @@ O que a preparação precisa resolver:
 3. **Quanta atenção recebeu:** quantas vezes é citada, considerando o tamanho do episódio.
 4. **Quanto ela movimenta o programa:** humor, carisma, conflitos e bordões ligados ao nome dela. Hipótese: quem movimenta mais sai menos.
 
-*Situação: coleta, descrição, qualidade e exploração feitas; falta a revisão da fase.*
+*Situação: coleta, descrição, qualidade e exploração feitas; a revisão independente foi feita em 14/12 e os pontos dela, corrigidos.*

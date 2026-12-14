@@ -24,6 +24,7 @@ Registrar as decisões **antes** de ver o resultado final serve para mostrar que
 - **Código anterior ao recomeço (decisão 42):** o código e a tabela de modelagem que usavam a wiki como informação foram apagados; a base será construída na preparação, a partir da fala.
 - **O que está fora das regras (decisão 44):** é reavaliado e fica ou sai; saíram o código da nota de erro, que nada usava, e a tabela do Flop preenchida à mão. A exploração usa a wiki para saber quem estava no Flop, só para explorar.
 - **O que a exploração responde (decisão 45):** se dá para contar cada candidata, sem olhar quem saiu; a comparação espera a lista de nomes.
+- **Prévia do próximo episódio (decisão 46):** fica na fala do episódio, em todas as contas.
 - **Nomes dos arquivos (decisão 43):** tabelas e notebooks pela tarefa, código pelo assunto, programas de navegador por ação, coisa e lugar; a regra está no README.
 - **Pistas (decisão 39):** como foi no episódio, como vinha indo, quanta atenção recebeu e quanto movimenta o programa (hipótese: quem movimenta mais sai menos).
 - **Candidatas na descrição (decisão 38):** contadas pela wiki, de forma provisória e só para descrever; o palpite continua usando apenas a fala.
@@ -584,4 +585,13 @@ As decisões D5 a D10, D18, D19 e D20 mostram a numeração antiga no título; v
 **Opções consideradas:** comparar já "a mais citada é quem sai?" e marcar como preliminar.
 
 **Motivo:** hoje só há o primeiro nome e poucas grafias; uma candidata com poucas citações pode ser só um nome mal escrito pela legenda, e o resultado enganaria. **Limites:** a fase 2 termina sem nenhum indício de que a fala ajuda a prever.
+
+<a id="d46"></a>
+### D46. A prévia do próximo episódio fica na fala (2.4, confirma D19) — 14/12/2026
+
+**Decisão:** manter a prévia que o vídeo mostra no fim como parte da fala do episódio.
+
+**Opções consideradas:** cortar tudo depois da chamada do próximo episódio (recomendação do assistente).
+
+**Motivo:** escolha da autora. Nos vídeos que recebem nota, a busca não achou nome de candidata na prévia (notebook de qualidade). A contagem de citações passou a incluí-la; os totais de casos sem citação e com menos de 3 não mudaram. **Limites:** a prévia traz cenas do episódio seguinte e pode mostrar, sem dizer o nome, quem continua.
 
