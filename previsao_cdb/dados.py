@@ -24,7 +24,6 @@ ARQ_WIKI = BRUTOS / "cdb_progresso_wiki.json"
 ARQ_INDICE = PROCESSADOS / "indice_episodios.csv"
 ARQ_PROGRESSO = PROCESSADOS / "progresso_wiki_longo.csv"
 ARQ_ELIMINACOES = PROCESSADOS / "eliminacoes.csv"
-ARQ_BASE = PROCESSADOS / "base_treino.csv"
 
 # Padrão dos CSVs do projeto: separador ";" e UTF-8 com BOM, para abrir
 # certo no Excel em português.

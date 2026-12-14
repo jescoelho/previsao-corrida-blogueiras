@@ -31,3 +31,27 @@ def chave_busca(nome: str) -> str:
     """Palavra usada para achar a participante no texto: em geral, o primeiro
     nome normalizado ("Nathália Mattis" -> "nathalia")."""
     return CHAVE_ESPECIAL.get(nome, normalizar(nome.split()[0]))
+
+
+# Grafias que a legenda automática usou no lugar do nome, vistas na comparação
+# com a legenda feita por pessoas (quatro vídeos, T3 e T4). Provisórias: servem
+# só para essa medida. A lista de busca é montada na preparação (decisão 41).
+GRAFIAS_VISTAS = {"lidyanne": "lidiane", "nathalia": "natalia", "weel": "well",
+                  "lye": "lie", "isabela": "isabella", "dacota": "dakota",
+                  "erick": "eric", "jahde": "jade", "elay": "elain"}
+
+
+def acertos_da_automatica(contagens: dict) -> list[dict]:
+    """Uma linha por vídeo e nome, a partir do arquivo gerado por
+    coleta/extrair_nomes_youtube.js: quantas vezes o nome foi dito, quantas a
+    automática escreveu igual e quantas com a grafia de GRAFIAS_VISTAS."""
+    linhas = []
+    for video in contagens["videos"]:
+        for nome, c in video["nomes"].items():
+            grafia = GRAFIAS_VISTAS.get(nome, "")
+            outra = min(c["no_lugar"].get(grafia, 0), c["ditas"] - c["certas"])
+            linhas.append({"temporada": video["temporada"], "episodio": video["episodio"],
+                           "video_id": video["id"], "nome": nome, "ditas": c["ditas"],
+                           "certas": c["certas"], "outra_grafia": grafia if outra else "",
+                           "com_outra_grafia": outra})
+    return linhas

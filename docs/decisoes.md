@@ -20,6 +20,9 @@ Registrar as decisões **antes** de ver o resultado final serve para mostrar que
 - **Unidade e alvo (decisão 5):** participante por episódio; a eliminação pertence ao episódio em que ela perdeu o Flop, não ao do anúncio.
 - **Gabarito (decisão 6):** a tabela da wiki de fãs diz quem saiu.
 - **Coleta de episódios novos (decisão 40):** manual, vídeo por vídeo, sem robô; a coleta original não é alterada.
+- **Nomes na legenda automática (decisão 41):** a qualidade é medida comparando as duas legendas, sem conferência manual; cada participante terá uma lista de grafias (regra da decisão 9).
+- **Código anterior ao recomeço (decisão 42):** o código e a tabela de modelagem que usavam a wiki como informação foram apagados; a base será construída na preparação, a partir da fala.
+- **Nomes dos arquivos (decisão 43):** tabelas e notebooks pela tarefa, código pelo assunto, programas de navegador por ação, coisa e lugar; a regra está no README.
 - **Pistas (decisão 39):** como foi no episódio, como vinha indo, quanta atenção recebeu e quanto movimenta o programa (hipótese: quem movimenta mais sai menos).
 - **Candidatas na descrição (decisão 38):** contadas pela wiki, de forma provisória e só para descrever; o palpite continua usando apenas a fala.
 - **Entendimento dos dados recomeçado (decisão 37):** coleta e dados ficam; um notebook por tarefa (`02a_descricao`, `02b_qualidade`, `02c_exploracao`), conclusões em um único texto. Substitui, nesta fase, o "um notebook por fase" das decisões 17 e 28.
@@ -158,7 +161,7 @@ As decisões D1 e D2 partiam de uma pergunta comparativa: se a fala acrescenta i
 
 **Por quê:** é a pergunta original do projeto. Usar a wiki como entrada misturaria duas fontes e deixaria de responder o que a fala, sozinha, permite prever.
 
-**Consequência:** a linha de base que usava o histórico de provas da wiki (`src/baseline.py`) foi removida do repositório. A base de modelagem (`src/montar_base.py`) ainda usa esse histórico e será refeita na fase 3.
+**Consequência:** a linha de base que usava o histórico de provas da wiki (`src/baseline.py`) foi removida do repositório.
 
 <a id="d14"></a>
 ### D14. Avaliação (1.2, substitui D2) — 07/12/2026
@@ -389,7 +392,6 @@ As decisões D5 a D10, D18, D19 e D20 mostram a numeração antiga no título; v
 - `reports/2_*.csv` (4 tabelas) → `data/interim/`.
 - `docs/coleta.md` e `docs/referencias.md` → `references/`.
 - `docs/revisao_do_plano.md`: seus 4 pontos viram cartões no quadro e o arquivo é apagado.
-- `montar_base.py` e `base_treino.csv` ficam até a tarefa 3.1 (o notebook 02 ainda os lê); depois são refeitos.
 - A contagem de menções, hoje dentro do notebook 02, vai para `previsao_cdb/` na 3.1.
 - Teste de que nada quebrou: antes de mover, commit local de segurança (com autorização); depois, regerar as 4 tabelas de `data/processed/`, comparar com as atuais e rodar o notebook 02 do início ao fim.
 
@@ -535,3 +537,30 @@ As decisões D5 a D10, D18, D19 e D20 mostram a numeração antiga no título; v
 **Opções consideradas:** (A) manual (escolhida); (B) robô em Python que abre os vídeos sozinho; (C) uma skill ou agente.
 
 **Motivo:** os 68 vídeos já estão coletados, então o trabalho manual é só o de cada episódio novo. O robô seria claramente acesso automatizado ao YouTube, o que aumenta o risco da decisão 25. C dependeria de IA para repetir. **Limites:** refazer a coleta inteira seria trabalhoso; se o YouTube mudar a página, o programa precisa ser ajustado.
+
+<a id="d41"></a>
+### D41. Como conferir e corrigir os nomes (2.4) — 14/12/2026
+
+**Decisão:** medir o acerto de nomes comparando, no mesmo vídeo, a legenda feita por pessoas com a automática; corrigir com uma lista de grafias por participante, montada na preparação com a regra da decisão 9 (os trechos são lidos pelo Claude).
+
+**Opções consideradas:** Jé assistir a trechos sorteados (descartada: ela não fará trabalho manual); só sinais automáticos, sem referência.
+
+**Motivo:** usa vídeos inteiros e não depende de ouvir. Procurando só o nome certo, a automática acerta 209 de 394 citações; com as grafias dela, 342. **Limites:** quatro vídeos, das temporadas 3 e 4; grafias escolhidas depois de ver os erros; os trechos serão lidos, não ouvidos.
+
+<a id="d42"></a>
+### D42. Base de modelagem anterior ao recomeço (2.4) — 14/12/2026
+
+**Decisão:** apagar o código e a tabela de modelagem feitos antes do recomeço.
+
+**Opções consideradas:** manter com um aviso até a preparação.
+
+**Motivo:** usavam a wiki como informação para a previsão, e o modelo só pode ouvir a transcrição. A versão antiga fica no histórico do Git.
+
+<a id="d43"></a>
+### D43. Como nomear os arquivos (transversal) — 14/12/2026
+
+**Decisão:** tabela intermediária: tarefa e assunto; notebook: número da fase, letra e tarefa; código em Python: o assunto; programa de navegador: ação, coisa e lugar. Três programas de `coleta/` foram renomeados.
+
+**Opções consideradas:** dar ao código o nome da tarefa; deixar os programas sem regra.
+
+**Motivo:** o nome da tarefa diz quando o código foi usado, não o que faz, e o código pode servir a várias tarefas. Não há padrão único no mercado; a regra segue o que o projeto já fazia, perto do modelo Cookiecutter Data Science, e fica escrita. **Limites:** a regra para programas de navegador é escolha do projeto.

@@ -18,7 +18,7 @@ As **legendas** de 68 vídeos, das temporadas 1 a 8, e a **tabela de resultados 
 ### Dá para refazer?
 
 - **Wiki:** sim. O [programa](../coleta/extrair_tabela_wiki.js) foi escrito em 14/12/2026 e, nas temporadas 1 a 7, trouxe o mesmo que a cópia original. A temporada 8 mudou porque ainda está no ar.
-- **Legendas:** sim, vídeo por vídeo. Há um [programa que lê um vídeo](../coleta/extrair_transcricao_youtube.js) e outro que [gera o arquivo](../coleta/exportar_transcricoes_youtube.js). Em 14/12, dois vídeos relidos saíram iguais à cópia original. Legendas automáticas podem mudar com o tempo.
+- **Legendas:** sim, vídeo por vídeo. Há um [programa que lê um vídeo](../coleta/extrair_legendas_youtube.js) e outro que [gera o arquivo](../coleta/exportar_legendas_youtube.js). Em 14/12, dois vídeos relidos saíram iguais à cópia original. Legendas automáticas podem mudar com o tempo.
 
 ### O que isso muda?
 
@@ -75,9 +75,28 @@ Os vídeos que revelam quem saiu são só os já identificados. Se aparecerem ou
 
 ## Qualidade
 
-- **Entrega:** a lista de problemas (legendas incompletas ou estranhas, nomes escritos errado) e o que fazer com cada um.
-- **Pronto quando:** todas as legendas foram conferidas, com a regra do que é "estranho" escrita antes de olhar.
-- **Depende de:** descrição.
+*Dá para confiar nas legendas?*
+
+### A legenda automática acerta os nomes?
+
+Em quatro vídeos das temporadas 3 e 4, que têm no YouTube a legenda feita por pessoas e a automática, comparamos as duas com um [programa](../coleta/extrair_nomes_youtube.js); as contas estão no [notebook de qualidade](../notebooks/02b_qualidade.ipynb). Das 394 vezes em que as pessoas escreveram o nome de uma participante, a automática:
+
+- escreveu o nome igual em 209 (5 em cada 10);
+- escreveu igual ou com uma grafia própria, como "dakota" para DaCota, em 342 (quase 9 em cada 10).
+
+As [contagens por nome](../data/interim/qualidade_nomes_legenda.csv) mostram que alguns continuam ruins: Weel (4 em cada 10), Luna (6), Elay e Elu (7).
+
+### O que isso muda?
+
+- Procurar só o nome certo não basta. Na preparação, cada participante terá uma lista de grafias; uma grafia entra se for a participante em pelo menos 8 de 10 trechos sorteados.
+- Sem grafia confiável, o nome fica como "sem dado", nunca zero.
+- Contar citações pode prejudicar quem tem nome difícil.
+
+Limites: só quatro vídeos, das temporadas 3 e 4; as grafias foram escolhidas depois de ver os erros, então o "9 em 10" é otimista.
+
+### O que falta conferir?
+
+Se há pedaços faltando nos 68 vídeos e se o julgamento aparece em todos.
 
 ## Exploração
 
@@ -95,4 +114,4 @@ A primeira exploração olha a terceira pista, a mais simples de contar.
 - **Pronto quando:** há uma linha por episódio e um parágrafo dizendo o que isso muda no plano. São poucos episódios: indica um caminho, não prova nada.
 - **Depende de:** descrição e qualidade.
 
-*Situação: coleta e descrição feitas; a próxima é a qualidade.*
+*Situação: coleta e descrição feitas; a qualidade está em andamento.*

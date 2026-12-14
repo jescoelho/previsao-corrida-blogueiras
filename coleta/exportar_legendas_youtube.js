@@ -1,5 +1,5 @@
 // Gera um arquivo com as legendas guardadas no navegador por
-// extrair_transcricao_youtube.js.
+// extrair_legendas_youtube.js.
 //
 // Como usar: depois de rodar a extração em cada vídeo novo, abra o console em
 // qualquer página do youtube.com (no mesmo navegador), cole este código e

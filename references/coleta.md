@@ -20,7 +20,7 @@ Os dois arquivos de `data/raw/` foram coletados pelo navegador em 07/12/2026, n�
 **Como foi coletado**
 
 1. A lista de vídeos foi montada a partir da página de vídeos do canal, filtrando os títulos com "Corrida das Blogueiras".
-2. Cada vídeo foi aberto no navegador, e o código de `coleta/extrair_transcricao_youtube.js` foi executado no console da página. Ele abre o painel **"Mostrar transcrição"** do próprio YouTube, rola o painel até carregar tudo, lê os pares tempo-texto e guarda no armazenamento local do navegador (IndexedDB).
+2. Cada vídeo foi aberto no navegador, e o código de `coleta/extrair_legendas_youtube.js` foi executado no console da página. Ele abre o painel **"Mostrar transcrição"** do próprio YouTube, rola o painel até carregar tudo, lê os pares tempo-texto e guarda no armazenamento local do navegador (IndexedDB).
 3. Ao final, o conteúdo guardado foi exportado num único JSON: `{fonte, extraido_em, episodios: [{vid, titulo, segmentos}]}`.
 
 **O que saber sobre o texto**
@@ -31,8 +31,8 @@ Os dois arquivos de `data/raw/` foram coletados pelo navegador em 07/12/2026, n�
 
 **Para coletar um episódio novo**
 
-1. Abra o vídeo no navegador, abra o console (F12), cole `coleta/extrair_transcricao_youtube.js` e aperte Enter. Ele responde com o número de trechos lidos.
-2. Com todos os novos lidos, cole `coleta/exportar_transcricoes_youtube.js` no console. Ele baixa `cdb_transcricoes_novas_AAAA-MM-DD.json`. O arquivo traz tudo o que o navegador tem guardado; vídeos repetidos são ignorados na leitura.
+1. Abra o vídeo no navegador, abra o console (F12), cole `coleta/extrair_legendas_youtube.js` e aperte Enter. Ele responde com o número de trechos lidos.
+2. Com todos os novos lidos, cole `coleta/exportar_legendas_youtube.js` no console. Ele baixa `cdb_transcricoes_novas_AAAA-MM-DD.json`. O arquivo traz tudo o que o navegador tem guardado; vídeos repetidos são ignorados na leitura.
 3. Mova o arquivo para `data/raw/` e rode `python -m previsao_cdb.preparar_tabelas`. A coleta original não é alterada. Para o episódio ter resultado no gabarito, a tabela da wiki também precisa estar atualizada.
 
 Os 68 vídeos já coletados estão listados, com o link de cada um, em `data/processed/indice_episodios.csv`. O programa de exportação foi escrito em 14/12/2026; o usado na coleta original não foi guardado.
@@ -57,11 +57,14 @@ Os 68 vídeos já coletados estão listados, com o link de cada um, em `data/pro
 - Os nomes vêm com as palavras coladas ("JuBarbosa"); `previsao_cdb/nomes.py` separa.
 - Algumas células trazem texto extra ("SALVOLider doTime", "SALVA(Desafio 3)"); `previsao_cdb/wiki.py` reduz cada célula a uma categoria.
 
+## Contagens de nomes — `nomes_legenda_youtube.json`
+
+Coletado em 14/12/2026 com `coleta/extrair_nomes_youtube.js`, em quatro vídeos das temporadas 3 e 4 (os links estão no programa). Para cada nome: quantas vezes a legenda feita por pessoas o escreve, quantas a automática acerta e que palavras parecidas ela escreveu. Nenhuma legenda é guardada. Usado na conferência de qualidade.
+
 ## 3. Das fontes brutas às tabelas do projeto
 
 Todas as tabelas de `data/processed/` são geradas por código, na raiz do projeto:
 
 ```bash
 python -m previsao_cdb.preparar_tabelas   # indice_episodios.csv, progresso_wiki_longo.csv, eliminacoes.csv
-python -m previsao_cdb.montar_base        # base_treino.csv
 ```

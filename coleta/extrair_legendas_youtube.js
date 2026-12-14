@@ -5,7 +5,7 @@
 // "Mostrar transcrição" do próprio YouTube, rola o painel até carregar tudo,
 // lê os pares [tempo, texto] e guarda no IndexedDB do navegador (banco "cdb").
 // Para gerar o arquivo com o que está no banco, use
-// exportar_transcricoes_youtube.js. Detalhes em references/coleta.md.
+// exportar_legendas_youtube.js. Detalhes em references/coleta.md.
 //
 // O painel mostra a legenda que o YouTube tiver para o vídeo: feita por
 // pessoas, quando existe (temporadas 3 e 4), ou gerada automaticamente.
