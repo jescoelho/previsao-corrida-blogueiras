@@ -26,7 +26,7 @@ O que este projeto acrescenta:
 | `data/processed/progresso_wiki_longo.csv` | Resultado de cada participante em cada episódio | Sim |
 | `data/processed/indice_episodios.csv` | Catálogo dos vídeos (temporada, ordem, link) | Sim |
 
-As transcrições ficam só na máquina local, fora do controle de versão (veja o `.gitignore`). O repositório publica apenas variáveis derivadas delas e trechos curtos usados como evidência. Como cada arquivo bruto foi coletado está em [`references/coleta.md`](references/coleta.md); todas as tabelas de `data/processed/` são geradas por código.
+As transcrições ficam só na máquina local, fora do controle de versão (veja o `.gitignore`). O repositório publica apenas variáveis derivadas delas e trechos curtos usados como evidência. Por isso, quem baixar o projeto precisa coletar as legendas de novo no YouTube, e elas podem ter mudado ou saído do ar; nesse caso, números e posições registradas podem não bater. Como cada arquivo bruto foi coletado está em [`references/coleta.md`](references/coleta.md); todas as tabelas de `data/processed/` são geradas por código.
 
 ## Como rodar
 
@@ -53,7 +53,7 @@ Segue o modelo Cookiecutter Data Science adaptado ao CRISP-DM; as regras estão 
 | `notebooks/` | Um notebook por tarefa que exige código, com texto, código e saídas salvas. O nome começa pelo número da fase e uma letra: `02a_descricao`, `02b_qualidade`, `02c_exploracao` | ao concluir ou revisar uma tarefa da fase |
 | `docs/01_…` a `docs/06_…` | Um texto por fase: o que ela responde e entrega. A fase 1 traz também o plano | ao começar ou fechar uma fase |
 | `docs/decisoes.md` | Registro de cada decisão (data, opções, motivo) | a cada decisão nova |
-| `references/` | `coleta.md` (origem e método de coleta) e `referencias.md` (fontes consultadas) | quando mudar a coleta ou surgir fonte nova |
+| `references/` | `coleta.md` (origem e método de coleta), `referencias.md` (fontes consultadas) e `grafias_trechos.csv` (resposta a cada trecho lido) e `grafias_nomes.csv` (como a legenda escreve cada nome, gerado das respostas) | quando mudar a coleta ou surgir fonte nova |
 | `coleta/` | Programas que rodam no navegador, dentro do YouTube ou da wiki, para buscar dados (JavaScript) | só se a coleta mudar |
 
 Código em `previsao_cdb/`:
@@ -63,6 +63,7 @@ Código em `previsao_cdb/`:
 | `dados.py` | Catálogo de episódios, caminhos e lista dos episódios cuja saída é dita no próprio vídeo |
 | `wiki.py`, `preparar_tabelas.py` | Leem a tabela da wiki, geram o índice de episódios, o progresso e o gabarito e conferem se o gabarito se contradiz |
 | `legendas.py`, `nomes.py` | Leitura e conferência das legendas e dicionário de nomes (apelidos e grafias) |
+| `grafias.py` | Sugere como a legenda escreve cada nome, sorteia trechos para leitura e resume as respostas |
 | `citacoes.py` | Conta quantas vezes cada candidata é citada e sugere grafias faltando |
 | `descricao.py` | Descrição dos dados: tamanho das legendas, quais episódios recebem nota e contagem provisória de candidatas |
 
@@ -86,7 +87,7 @@ Fora do repositório ficam o quadro do projeto (andamento das tarefas) e o resum
 |---|---|---|
 | Entendimento do negócio | [01](docs/01_entendimento_do_negocio.md) | — |
 | Entendimento dos dados | [02](docs/02_entendimento_dos_dados.md) | [descrição](notebooks/02a_descricao.ipynb), [qualidade](notebooks/02b_qualidade.ipynb), [exploração](notebooks/02c_exploracao.ipynb) |
-| Preparação dos dados | [03](docs/03_preparacao_dos_dados.md) | ainda não há |
+| Preparação dos dados | [03](docs/03_preparacao_dos_dados.md) | [limpeza](notebooks/03a_limpeza.ipynb) |
 | Modelagem | [04](docs/04_modelagem.md) | ainda não há |
 | Avaliação | [05](docs/05_avaliacao.md) | ainda não há |
 | Implantação | [06](docs/06_implantacao.md) | ainda não há |

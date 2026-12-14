@@ -35,26 +35,36 @@ def fala_do_episodio(segmentos: list) -> str:
     return normalizar(" ".join(re.sub(r"\[[^\]]*\]", " ", texto) for _, texto in segmentos))
 
 
-def formas(nome: str) -> set:
+def formas(nome: str, extras: set | None = None) -> set:
     chave = chave_busca(nome)
-    return {chave, GRAFIAS_VISTAS.get(chave, chave)}
+    if extras is None:
+        return {chave, GRAFIAS_VISTAS.get(chave, chave)}
+    return {chave} | extras
 
 
-def ocorrencias(texto: str, nome: str) -> list:
-    padrao = "|".join(sorted(map(re.escape, formas(nome))))
+def ocorrencias(texto: str, nome: str, extras: set | None = None) -> list:
+    padrao = "|".join(sorted(map(re.escape, formas(nome, extras))))
     return list(re.finditer(rf"\b(?:{padrao})\b", texto))
 
 
 def tabela(transcricoes: dict, indice: pd.DataFrame, progresso: pd.DataFrame,
-           descricao: pd.DataFrame) -> pd.DataFrame:
-    """Uma linha por candidata em cada episódio das temporadas 1 a 7 que recebe nota."""
+           descricao: pd.DataFrame, grafias: dict | None = None) -> pd.DataFrame:
+    """Uma linha por candidata em cada episódio das temporadas 1 a 7 que recebe nota.
+
+    Sem `grafias`, procura o primeiro nome e as grafias da comparação de legendas
+    (é o que a exploração mede). Com `grafias` ({(temporada, participante): formas},
+    a lista da preparação), procura o primeiro nome e essas formas, e quem não é
+    achada fica sem dado, nunca zero (decisão 9)."""
     com_nota = descricao[(descricao.recebe_nota.astype(str) == "True") & (descricao.temporada <= 7)]
     linhas = []
     for r in com_nota.merge(indice[["temporada", "ordem", "video_id"]], on=["temporada", "ordem"]).itertuples():
         texto = fala_do_episodio(transcricoes[r.video_id]["segmentos"])
         palavras = len(texto.split())
         for nome in candidatas(progresso, r.temporada, r.ordem):
-            n = None if chave_busca(nome) in SEM_FORMA_CONFIAVEL else len(ocorrencias(texto, nome))
+            extras = None if grafias is None else grafias.get((r.temporada, nome), set())
+            n = None if chave_busca(nome) in SEM_FORMA_CONFIAVEL else len(ocorrencias(texto, nome, extras))
+            if grafias is not None and n == 0:
+                n = None
             linhas.append({"temporada": r.temporada, "episodio": r.ordem, "participante": nome,
                            "citacoes": n, "palavras_no_episodio": palavras,
                            "por_10_mil_palavras": None if n is None else round(n * 10000 / palavras, 1)})
@@ -68,3 +78,10 @@ def palavras_parecidas(texto: str, nome: str, quantas: int = 2) -> str:
     parecidas = difflib.get_close_matches(chave_busca(nome), list(frequencia), n=8, cutoff=0.75)
     melhores = sorted(parecidas, key=lambda p: -frequencia[p])[:quantas]
     return ", ".join(f"{p} ({frequencia[p]})" for p in melhores)
+
+
+def ler_grafias() -> dict:
+    """{(temporada, participante): formas aprovadas} de references/grafias_nomes.csv."""
+    lista = dados.ler_csv(dados.RAIZ / "references" / "grafias_nomes.csv")
+    lista = lista[lista.entra == "sim"]
+    return {chave: set(g.forma) for chave, g in lista.groupby(["temporada", "participante"])}
