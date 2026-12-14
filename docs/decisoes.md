@@ -19,6 +19,7 @@ Registrar as decisões **antes** de ver o resultado final serve para mostrar que
 - **Episódios fora da avaliação (decisões 15 e 20):** T1 ep. 4, T6 ep. 5, T8 ep. 6 e as semifinais T3 ep. 8, T4 ep. 8, T6 ep. 10 e T7 ep. 8, porque a saída é dita no próprio vídeo. As demais semifinais sem Flop entram e são avaliadas também à parte (decisão 3).
 - **Unidade e alvo (decisão 5):** participante por episódio; a eliminação pertence ao episódio em que ela perdeu o Flop, não ao do anúncio.
 - **Gabarito (decisão 6):** a tabela da wiki de fãs diz quem saiu.
+- **Entendimento dos dados recomeçado (decisão 37):** coleta e dados ficam; um notebook por tarefa (`02a_descricao`, `02b_qualidade`, `02c_exploracao`), conclusões em um único texto. Substitui, nesta fase, o "um notebook por fase" das decisões 17 e 28.
 - **Finais (decisão 36):** não são previstas; prever a vencedora fica como extensão futura.
 - **Desistência (decisão 35):** não conta como eliminação.
 - **Eliminação dupla (decisão 34):** o episódio recebe nota, com as duas como eliminadas.
@@ -489,3 +490,14 @@ As decisões D5 a D10, D18, D19 e D20 mostram a numeração antiga no título; v
 **Opções consideradas:** essa regra; prever também a vencedora.
 
 **Motivo:** o projeto trata de quem sai, não de quem vence; seria outra pergunta, com só 7 finais nas temporadas 1 a 7 para aprender.
+
+---
+
+<a id="d37"></a>
+### D37. Recomeço do entendimento dos dados e um notebook por tarefa (fase 2) — 13/12/2026
+
+**Decisão:** a fase recomeça do zero, mantendo a coleta e os dados brutos. Um notebook por tarefa (`02a_descricao`, `02b_qualidade`, `02c_exploracao`), criado quando a tarefa for feita; as conclusões ficam em `docs/02_entendimento_dos_dados.md`; a qualidade vem antes da exploração. As tabelas intermediárias passam a se chamar `<tarefa>_<assunto>.csv`.
+
+**Opções consideradas:** essa organização; um notebook só, recomeçado em branco.
+
+**Motivo:** o notebook anterior misturava descrição, conferência, qualidade, exploração e critério de sucesso. A qualidade antes, porque contar citações depende de os nomes estarem certos.

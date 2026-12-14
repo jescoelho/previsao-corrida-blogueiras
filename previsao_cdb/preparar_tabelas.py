@@ -5,8 +5,8 @@ Gera, a partir dos dados brutos, as tabelas de apoio do projeto:
   progresso_wiki_longo.csv um resultado por participante e episódio, como está na wiki
   eliminacoes.csv          gabarito: quando e como cada participante saiu
 
-A conferência do gabarito com as transcrições (tarefa 2.2) está no notebook
-02_entendimento_dos_dados.ipynb; o resultado dela entra aqui como observação.
+O resultado da conferência do gabarito com as transcrições entra aqui como
+observação.
 
 Uso (na raiz do projeto): python -m previsao_cdb.preparar_tabelas
 """
@@ -18,7 +18,7 @@ from previsao_cdb import dados
 from previsao_cdb.nomes import limpar_nome
 from previsao_cdb.wiki import POSICOES_FINAIS, resultado_base, sem_acento_maiusculo
 
-# Resultado da conferência do gabarito (tarefa 2.2, ver notebook 02).
+# Resultado da conferência do gabarito com as transcrições.
 # Nos quatro casos em que o rascunho inicial discordava da wiki, a
 # transcrição confirmou a wiki.
 OBSERVACOES = {

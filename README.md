@@ -38,7 +38,7 @@ python -m previsao_cdb.preparar_tabelas   # índice de episódios, progresso da 
 python -m previsao_cdb.montar_base        # tabela antiga, com o histórico da wiki; será refeita
 ```
 
-Depois, os notebooks em `notebooks/`, na ordem das fases.
+Os notebooks, um por tarefa, ainda serão criados.
 
 ## Estrutura do repositório
 
@@ -48,10 +48,10 @@ Segue o modelo Cookiecutter Data Science adaptado ao CRISP-DM; as regras estão 
 |---|---|---|
 | `README.md` | Vitrine do projeto: pergunta, objetivo, dados, como rodar e esta estrutura | quando mudar um resultado, a estrutura ou o jeito de rodar |
 | `data/raw/` | Dados brutos, nunca editados. As legendas completas não vão para o GitHub (veja `.gitignore`) | ao refazer a coleta |
-| `data/interim/` | Tabelas intermediárias geradas pelos notebooks (descrição dos dados, contagens, amostras), nomeadas `<nº da tarefa>_<assunto>.csv` | ao rodar o notebook de novo |
+| `data/interim/` | Tabelas intermediárias geradas pelos notebooks (descrição dos dados, contagens, amostras), nomeadas `<tarefa>_<assunto>.csv`, como `descricao_legendas.csv` | ao rodar o notebook de novo |
 | `data/processed/` | Tabelas finais geradas só por código (`python -m previsao_cdb.preparar_tabelas` e `previsao_cdb.montar_base`), CSVs com ";" e UTF-8 com BOM | sempre por código, nunca à mão |
 | `previsao_cdb/` | Código reutilizável; os notebooks só o chamam (detalhe abaixo) | quando mudar a lógica |
-| `notebooks/` | Um notebook por fase que exige código, com texto, código e saídas salvas | ao concluir ou revisar uma tarefa da fase |
+| `notebooks/` | Um notebook por tarefa que exige código, com texto, código e saídas salvas. O nome começa pelo número da fase e uma letra: `02a_descricao`, `02b_qualidade`, `02c_exploracao` | ao concluir ou revisar uma tarefa da fase |
 | `docs/01_…` a `docs/06_…` | Um texto por fase: o que ela responde e entrega. A fase 1 traz também o plano | ao começar ou fechar uma fase |
 | `docs/decisoes.md` | Registro de cada decisão (data, opções, motivo) | a cada decisão nova |
 | `references/` | `coleta.md` (origem e método de coleta) e `referencias.md` (fontes consultadas) | quando mudar a coleta ou surgir fonte nova |
@@ -65,7 +65,6 @@ Código em `previsao_cdb/`:
 | `wiki.py`, `preparar_tabelas.py` | Leem a tabela da wiki e geram o índice de episódios, o progresso e o gabarito |
 | `montar_base.py` | Monta a base de modelagem (participante × episódio) |
 | `legendas.py`, `nomes.py` | Leitura das legendas e dicionário de nomes (apelidos e grafias) |
-| `descricao.py` | Descrição dos dados brutos: legendas por episódio e valores das células da wiki |
 | `avaliacao.py` | Regra de aprovação: nota de erro (escore de Brier), teste de sorte e simulação. Ainda não exige erro menor que o do palpite por igual |
 
 Ainda não existem `reports/` (entregáveis da fase 6) nem `models/` (só se houver modelo salvo): são criadas quando houver o primeiro arquivo.
@@ -74,7 +73,7 @@ Ainda não existem `reports/` (entregáveis da fase 6) nem `models/` (só se hou
 1. Todo arquivo é produto de uma tarefa do guia do CRISP-DM, código usado por um notebook, dado, ou apoio listado na tabela acima. Se não cabe, não entra.
 2. Dado bruto não se edita. Toda tabela de `data/interim/` e `data/processed/` nasce de código e se refaz rodando de novo.
 3. Lógica que se repete vai para `previsao_cdb/`; o notebook explica e chama.
-4. Tabela intermediária se chama `<nº da tarefa>_<assunto>.csv`.
+4. Tabela intermediária se chama `<tarefa>_<assunto>.csv`.
 5. Pasta nova só com decisão registrada; pasta vazia não existe.
 6. Mudou a estrutura: atualizar esta tabela e a decisão no mesmo dia.
 
@@ -83,7 +82,7 @@ Fora do repositório ficam o quadro do projeto (andamento das tarefas) e o resum
 | Fase | Texto | Código |
 |---|---|---|
 | Entendimento do negócio | [01](docs/01_entendimento_do_negocio.md) | — |
-| Entendimento dos dados | [02](docs/02_entendimento_dos_dados.md) | [notebook 02](notebooks/02_entendimento_dos_dados.ipynb) (material da primeira versão, a revisar) |
+| Entendimento dos dados | [02](docs/02_entendimento_dos_dados.md) | ainda não há |
 | Preparação dos dados | [03](docs/03_preparacao_dos_dados.md) | ainda não há |
 | Modelagem | [04](docs/04_modelagem.md) | ainda não há |
 | Avaliação | [05](docs/05_avaliacao.md) | ainda não há |
@@ -92,10 +91,10 @@ Fora do repositório ficam o quadro do projeto (andamento das tarefas) e o resum
 ## Limitações
 
 - Base pequena: cerca de 40 episódios avaliáveis nas temporadas 1 a 7. Os números variam bastante de uma temporada para outra.
-- O gabarito vem de uma wiki de fãs. Os casos duvidosos foram conferidos nas legendas e confirmaram a wiki (notebook 02, verificação da qualidade: conferência do gabarito).
+- O gabarito vem de uma wiki de fãs. Os casos duvidosos foram conferidos nas legendas e confirmaram a wiki (coluna `observacao` de `data/processed/eliminacoes.csv`).
 - Formatos especiais (repescagem, maratona, semifinais sem Flop) estão no mesmo modelo dos episódios comuns.
 - A T8 estava em exibição na coleta: entram os episódios 1 a 6, reservados para a homologação (só 3 deles são avaliáveis: o ep. 2 teve desistência e nenhuma eliminação, o ep. 5 não teve eliminação e a saída do ep. 6 é dita no próprio vídeo).
-- As legendas automáticas escrevem os nomes pelo som e não indicam quem fala (notebook 02, verificação da qualidade: qualidade das legendas).
+- As legendas automáticas escrevem os nomes pelo som e não indicam quem fala.
 
 ## Licença
 
