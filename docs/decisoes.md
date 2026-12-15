@@ -34,6 +34,7 @@ Registrar as decisões **antes** de ver o resultado final serve para mostrar que
 - **Desistência (decisão 35):** não conta como eliminação.
 - **Eliminação dupla (decisão 34):** o episódio recebe nota, com as duas como eliminadas.
 - **Episódio sem eliminação (decisão 33):** não recebe nota; a fala dele continua valendo para os seguintes; o resultado lista quais foram.
+- **Quem lê o Flop (decisão 48):** um assistente de IA lê a fala de cada episódio e diz quem está no Flop, se incluir todas as do Flop em pelo menos 36 dos 40 episódios com Flop das temporadas 1 a 7; a mesma forma vale na homologação e ao vivo.
 - **Flop não dito (decisão 32):** se a fala não diz quem está no Flop, todas que ainda estão na competição, pelo que se falou até ali, viram candidatas.
 - **Repescagem (decisão 4):** não é alvo de previsão; a fala dela alimenta os episódios seguintes.
 - **Temporada 8 (decisão 7):** entram os episódios 1 a 6, como homologação; o resto é produção ao vivo, fora da versão 1.
@@ -608,3 +609,15 @@ As decisões D5 a D10, D18, D19 e D20 mostram a numeração antiga no título; v
 
 **Motivo:** o elenco é conhecido antes do resultado e não diz quem saiu; tirar os nomes da legenda automática erraria mais. **Limites:** é uma exceção à regra de que o modelo só ouve a fala; quem usava outro nome na época pode não ser encontrada só com essa lista; a lista da wiki é a da temporada inteira, e quem entrou no meio não era conhecido no começo.
 
+<a id="d48"></a>
+### D48. Quem lê o Flop na fala (fase 3) — 14/12/2026
+
+**Decisão:** um assistente de IA lê a fala de um episódio por vez, com o elenco da temporada, e diz quem foi para o Flop. **Condição, fixada antes de ler os 26 episódios que faltavam:** incluir todas as do Flop em pelo menos 36 dos 40 episódios com Flop (o programa de frases consegue 29). Se passar, vale também na temporada 8 e ao vivo.
+
+**Testes antes de decidir:** em 17 episódios (11 em que o programa errava e 6 sorteados), 14 com Flop, incluiu todas nos 14; perguntado sem a fala, disse não saber nenhum dos 17; com os nomes do elenco trocados na fala, a resposta acompanhou a troca em 8 de 8.
+
+**Opções consideradas:** o programa de frases de anúncio, que qualquer pessoa repete igual, mas erra mais.
+
+**Limites:** episódios novos dependem de um assistente de IA; rodar de novo pode mudar respostas; os testes não provam que o modelo não conhece o programa.
+
+**Resultado (14/12):** nos 43 episódios, incluiu todas as do Flop em 40 de 40, com lista igual à da wiki em 36; quem saiu está na lista em 41, e nos outros 2 (semifinais sem Flop) a lista veio vazia. **Adotado.** Roteiro em `references/roteiro_leitor_flop.md`, respostas em `references/flop_leitor.csv`, testes em `references/flop_leitor_testes.json`.

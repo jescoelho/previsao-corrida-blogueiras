@@ -47,6 +47,12 @@ Três tentativas, nos 43 episódios das temporadas 1 a 7 ([notebook](../notebook
 - **Erros em listas com nomes (5 olhados):** um era grafia que faltava (a legenda escreve Weel como "o L"), já corrigido; um é Ella, sem forma confiável; nos outros três o nome é dito um pouco longe da frase de anúncio. Os trechos não foram alargados, para não ajustar sob medida.
 - **Limite:** as formas atuais foram escritas depois de ver a primeira tentativa, nos mesmos episódios usados para medir; o resultado tende a parecer melhor do que é.
 
+**Leitor de IA (adotado, [decisão 48](decisoes.md#d48)).** Um assistente lê a fala de um episódio por vez e diz quem está no Flop ([roteiro](../references/roteiro_leitor_flop.md), [respostas](../references/flop_leitor.csv), [programa](../previsao_cdb/leitor.py)).
+
+- **Resultado:** incluiu todas as do Flop em 40 de 40 episódios (a condição era 36; o programa de frases fez 29). Lista igual à da wiki em 36. Quem saiu está na lista em 41 de 43; os outros 2 são semifinais sem Flop, com lista vazia, e a [decisão 32](decisoes.md#d32) ainda precisa ser programada para eles.
+- **Testes** ([registro](../references/flop_leitor_testes.json)): perguntado sem a fala, disse não saber nenhum de 17 episódios; com os nomes do elenco trocados na fala, a resposta acompanhou a troca em 8 de 8.
+- **Limites:** os testes não provam que o modelo desconhece o programa; rodar de novo pode mudar respostas; episódios novos dependem de um assistente de IA.
+
 As pistas tiradas da fala, como quantas vezes cada uma é citada.
 
 ## Integração
@@ -57,4 +63,4 @@ Uma tabela só, com uma linha por participante em cada episódio.
 
 A tabela pronta para o modelo, sem nenhuma resposta vazada.
 
-*Situação: em andamento. Nomes feitos; quem está no Flop já acha nomes, falta tratar as listas vazias.*
+*Situação: em andamento. Nomes feitos; quem está no Flop resolvido pelo leitor de IA, falta tratar os episódios sem Flop.*

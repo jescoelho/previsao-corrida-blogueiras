@@ -53,7 +53,7 @@ Segue o modelo Cookiecutter Data Science adaptado ao CRISP-DM; as regras estão 
 | `notebooks/` | Um notebook por tarefa que exige código, com texto, código e saídas salvas. O nome começa pelo número da fase e uma letra: `02a_descricao`, `02b_qualidade`, `02c_exploracao` | ao concluir ou revisar uma tarefa da fase |
 | `docs/01_…` a `docs/06_…` | Um texto por fase: o que ela responde e entrega. A fase 1 traz também o plano | ao começar ou fechar uma fase |
 | `docs/decisoes.md` | Registro de cada decisão (data, opções, motivo) | a cada decisão nova |
-| `references/` | `coleta.md` (origem e método de coleta), `referencias.md` (fontes consultadas) e `grafias_trechos.csv` (resposta a cada trecho lido) e `grafias_nomes.csv` (como a legenda escreve cada nome, gerado das respostas) | quando mudar a coleta ou surgir fonte nova |
+| `references/` | `coleta.md` (origem e método de coleta), `referencias.md` (fontes consultadas) e `grafias_trechos.csv` (resposta a cada trecho lido) e `grafias_nomes.csv` (como a legenda escreve cada nome, gerado das respostas), `roteiro_leitor_flop.md`, `flop_leitor.csv` e `flop_leitor_testes.json` (a leitura do Flop por IA e os testes) | quando mudar a coleta ou surgir fonte nova |
 | `coleta/` | Programas que rodam no navegador, dentro do YouTube ou da wiki, para buscar dados (JavaScript) | só se a coleta mudar |
 
 Código em `previsao_cdb/`:
@@ -64,7 +64,8 @@ Código em `previsao_cdb/`:
 | `wiki.py`, `preparar_tabelas.py` | Leem a tabela da wiki, geram o índice de episódios, o progresso e o gabarito e conferem se o gabarito se contradiz |
 | `legendas.py`, `nomes.py` | Leitura e conferência das legendas e dicionário de nomes (apelidos e grafias) |
 | `grafias.py` | Sugere como a legenda escreve cada nome, sorteia trechos para leitura e resume as respostas |
-| `flop.py` | Descobre pela fala quem está no Flop |
+| `flop.py` | Primeira tentativa, por frases de anúncio, de achar quem está no Flop |
+| `leitor.py` | Monta a leitura do Flop por um assistente de IA e carrega as respostas |
 | `citacoes.py` | Conta quantas vezes cada candidata é citada e sugere grafias faltando |
 | `descricao.py` | Descrição dos dados: tamanho das legendas, quais episódios recebem nota e contagem provisória de candidatas |
 

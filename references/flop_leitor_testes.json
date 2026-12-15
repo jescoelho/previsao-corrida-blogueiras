@@ -1,0 +1,221 @@
+{
+ "data": "2026-12-14",
+ "sem_fala": {
+  "episodios_perguntados": [
+   "1.1",
+   "2.1",
+   "2.3",
+   "2.4",
+   "3.3",
+   "4.2",
+   "4.3",
+   "4.4",
+   "5.1",
+   "5.2",
+   "5.6",
+   "5.7",
+   "5.8",
+   "6.3",
+   "6.8",
+   "6.9",
+   "7.7"
+  ],
+  "respondeu_que_nao_sabe": 17
+ },
+ "nomes_trocados": {
+  "detalhes": {
+   "troca01": {
+    "temporada": 4,
+    "episodio": 2,
+    "original": "video10",
+    "perm": {
+     "Cris Wraase": "DaCota Monteiro",
+     "DaCota Monteiro": "Hillary",
+     "Elay Oliv": "Rafa Mello",
+     "Elu Almeida": "Isabela Borges",
+     "Erick Neto": "Cris Wraase",
+     "Hillary": "Paula Renata",
+     "Isabela Borges": "Elay Oliv",
+     "Jahde Borg": "Elu Almeida",
+     "Paula Renata": "Jahde Borg",
+     "Rafa Mello": "Erick Neto"
+    },
+    "trocas": 138
+   },
+   "troca02": {
+    "temporada": 1,
+    "episodio": 1,
+    "original": "video04",
+    "perm": {
+     "Francine Souza": "Ju Barbosa",
+     "Ju Barbosa": "Francine Souza",
+     "Mariana Soeiro": "Renata Santti",
+     "Mhanuela com H": "Vitória Régia",
+     "Renata Santti": "Mariana Soeiro",
+     "Vitória Régia": "Mhanuela com H"
+    },
+    "trocas": 58
+   },
+   "troca03": {
+    "temporada": 6,
+    "episodio": 3,
+    "original": "video11",
+    "perm": {
+     "DaCota Monteiro": "Jahde Borg",
+     "Ego Oliver": "Palloma Tamirys",
+     "Felipe Sadrak": "Sarah Vika",
+     "Hillary": "Ju Barbosa",
+     "Jahde Borg": "Luna Scarlett",
+     "Ju Barbosa": "Vini Freire",
+     "Luna Scarlett": "Weel Silva",
+     "Nathália Mattis": "DaCota Monteiro",
+     "Palloma Tamirys": "Hillary",
+     "Sarah Vika": "Felipe Sadrak",
+     "Vini Freire": "Ego Oliver",
+     "Weel Silva": "Nathália Mattis"
+    },
+    "trocas": 141
+   },
+   "troca04": {
+    "temporada": 5,
+    "episodio": 7,
+    "original": "video13",
+    "perm": {
+     "Alyssah Hernandez": "Fada do Sonho",
+     "Barbit": "Ive Gotts",
+     "Dezza": "Leone Dantas",
+     "Dizaster": "Felipe Sadrak",
+     "Fada do Sonho": "Barbit",
+     "Felipe Sadrak": "Wanessa Brazil",
+     "Huylson": "Dezza",
+     "Ive Gotts": "Huylson",
+     "Leone Dantas": "Luna Hengel",
+     "Luna Hengel": "Dizaster",
+     "Wanessa Brazil": "Alyssah Hernandez"
+    },
+    "trocas": 134
+   },
+   "troca07": {
+    "temporada": 3,
+    "episodio": 3,
+    "original": "video06",
+    "perm": {
+     "Duds Daher": "Gabriel Jordan",
+     "Gabriel Jordan": "Jéssica Brazil",
+     "Jade Kotek": "Nathália Mattis",
+     "Jéssica Brazil": "Paloma Barbiezinha",
+     "Lidyanne Bergman": "Jade Kotek",
+     "Luna Scarlett": "Lye",
+     "Lye": "Luna Scarlett",
+     "Nathália Mattis": "Duds Daher",
+     "Paloma Barbiezinha": "Weel Silva",
+     "Weel Silva": "Lidyanne Bergman"
+    },
+    "trocas": 84
+   },
+   "troca05": {
+    "temporada": 4,
+    "episodio": 4,
+    "original": "video12",
+    "perm": {
+     "Cris Wraase": "DaCota Monteiro",
+     "DaCota Monteiro": "Hillary",
+     "Elay Oliv": "Elu Almeida",
+     "Elu Almeida": "Isabela Borges",
+     "Erick Neto": "Jahde Borg",
+     "Hillary": "Rafa Mello",
+     "Isabela Borges": "Elay Oliv",
+     "Jahde Borg": "Cris Wraase",
+     "Paula Renata": "Erick Neto",
+     "Rafa Mello": "Paula Renata"
+    },
+    "trocas": 149
+   },
+   "troca06": {
+    "temporada": 5,
+    "episodio": 1,
+    "original": "video09",
+    "perm": {
+     "Alyssah Hernandez": "Barbit",
+     "Barbit": "Alyssah Hernandez",
+     "Dezza": "Leone Dantas",
+     "Dizaster": "Wanessa Brazil",
+     "Fada do Sonho": "Dezza",
+     "Felipe Sadrak": "Luna Hengel",
+     "Huylson": "Felipe Sadrak",
+     "Ive Gotts": "Dizaster",
+     "Leone Dantas": "Fada do Sonho",
+     "Luna Hengel": "Ive Gotts",
+     "Wanessa Brazil": "Huylson"
+    },
+    "trocas": 114
+   },
+   "troca08": {
+    "temporada": 5,
+    "episodio": 6,
+    "original": "video17",
+    "perm": {
+     "Alyssah Hernandez": "Felipe Sadrak",
+     "Barbit": "Leone Dantas",
+     "Dezza": "Ive Gotts",
+     "Dizaster": "Wanessa Brazil",
+     "Fada do Sonho": "Alyssah Hernandez",
+     "Felipe Sadrak": "Luna Hengel",
+     "Huylson": "Dizaster",
+     "Ive Gotts": "Fada do Sonho",
+     "Leone Dantas": "Huylson",
+     "Luna Hengel": "Barbit",
+     "Wanessa Brazil": "Dezza"
+    },
+    "trocas": 143
+   }
+  },
+  "respostas": {
+   "1": [
+    "Paula Renata",
+    "Elay Oliv"
+   ],
+   "2": [
+    "Ju Barbosa",
+    "Vitória Régia"
+   ],
+   "3": [
+    "Vini Freire",
+    "Hillary",
+    "Luna Scarlett",
+    "Ego Oliver"
+   ],
+   "4": [
+    "Ella",
+    "Ive Gotts",
+    "Dezza",
+    "Dizaster"
+   ],
+   "5": [
+    "Paula Renata",
+    "Cris Wraase",
+    "DaCota Monteiro"
+   ],
+   "6": [
+    "Ive Gotts",
+    "Fada do Sonho",
+    "Luna Hengel",
+    "Leone Dantas"
+   ],
+   "7": [
+    "Duds Daher",
+    "Lye",
+    "Weel Silva",
+    "Lidyanne Bergman",
+    "Paloma Barbiezinha",
+    "Nathália Mattis",
+    "Jade Kotek",
+    "Jéssica Brazil"
+   ],
+   "8": [
+    "Wanessa Brazil",
+    "Leone Dantas"
+   ]
+  }
+ }
+}
