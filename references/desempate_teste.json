@@ -1,0 +1,520 @@
+{
+ "C": [
+  {
+   "video": "t2e2",
+   "candidatas": [
+    {
+     "nome": "Kenya Borges",
+     "salva": false,
+     "principal": {
+      "criticas": 2,
+      "elogios": 1
+     },
+     "flop": {
+      "criticas": 2,
+      "elogios": 2
+     }
+    },
+    {
+     "nome": "Lea Muller",
+     "salva": false,
+     "principal": {
+      "criticas": 4,
+      "elogios": 0
+     },
+     "flop": {
+      "criticas": 3,
+      "elogios": 2
+     }
+    }
+   ],
+   "ordem_principal": [
+    [
+     "Lea Muller"
+    ],
+    [
+     "Kenya Borges"
+    ]
+   ],
+   "ordem_flop": [
+    [
+     "Lea Muller"
+    ],
+    [
+     "Kenya Borges"
+    ]
+   ]
+  },
+  {
+   "video": "t3e2",
+   "candidatas": [
+    {
+     "nome": "Lidyanne Bergman",
+     "salva": true,
+     "principal": {
+      "criticas": 3,
+      "elogios": 3
+     },
+     "flop": null
+    },
+    {
+     "nome": "Lye",
+     "salva": false,
+     "principal": {
+      "criticas": 3,
+      "elogios": 4
+     },
+     "flop": {
+      "criticas": 0,
+      "elogios": 5
+     }
+    },
+    {
+     "nome": "Paloma Barbiezinha",
+     "salva": false,
+     "principal": {
+      "criticas": 4,
+      "elogios": 3
+     },
+     "flop": {
+      "criticas": 0,
+      "elogios": 3
+     }
+    }
+   ],
+   "ordem_principal": [
+    [
+     "Paloma Barbiezinha"
+    ],
+    [
+     "Lye"
+    ]
+   ],
+   "ordem_flop": [
+    [
+     "Lye",
+     "Paloma Barbiezinha"
+    ]
+   ]
+  },
+  {
+   "video": "t4e3",
+   "candidatas": [
+    {
+     "nome": "Isabela Borges",
+     "salva": false,
+     "principal": {
+      "criticas": 2,
+      "elogios": 2
+     },
+     "flop": null
+    },
+    {
+     "nome": "Paula Renata",
+     "salva": true,
+     "principal": {
+      "criticas": 4,
+      "elogios": 3
+     },
+     "flop": null
+    },
+    {
+     "nome": "Rafa Mello",
+     "salva": false,
+     "principal": {
+      "criticas": 3,
+      "elogios": 1
+     },
+     "flop": null
+    }
+   ],
+   "ordem_principal": [
+    [
+     "Rafa Mello"
+    ],
+    [
+     "Isabela Borges"
+    ]
+   ],
+   "ordem_flop": null
+  },
+  {
+   "video": "t5e2",
+   "candidatas": [
+    {
+     "nome": "Alyssah Hernandez",
+     "salva": false,
+     "principal": {
+      "criticas": 2,
+      "elogios": 2
+     },
+     "flop": {
+      "criticas": 0,
+      "elogios": 1
+     }
+    },
+    {
+     "nome": "Fada do Sonho",
+     "salva": false,
+     "principal": {
+      "criticas": 2,
+      "elogios": 2
+     },
+     "flop": {
+      "criticas": 0,
+      "elogios": 1
+     }
+    },
+    {
+     "nome": "Ive Gotts",
+     "salva": true,
+     "principal": {
+      "criticas": 3,
+      "elogios": 1
+     },
+     "flop": null
+    },
+    {
+     "nome": "Luna Hengel",
+     "salva": false,
+     "principal": {
+      "criticas": 2,
+      "elogios": 3
+     },
+     "flop": {
+      "criticas": 0,
+      "elogios": 1
+     }
+    }
+   ],
+   "ordem_principal": [
+    [
+     "Alyssah Hernandez",
+     "Fada do Sonho",
+     "Luna Hengel"
+    ]
+   ],
+   "ordem_flop": [
+    [
+     "Alyssah Hernandez",
+     "Fada do Sonho",
+     "Luna Hengel"
+    ]
+   ]
+  },
+  {
+   "video": "t6e1",
+   "candidatas": [
+    {
+     "nome": "Ego Oliver",
+     "salva": false,
+     "principal": {
+      "criticas": 5,
+      "elogios": 0
+     },
+     "flop": {
+      "criticas": 1,
+      "elogios": 0
+     }
+    },
+    {
+     "nome": "Sarah Vika",
+     "salva": true,
+     "principal": {
+      "criticas": 5,
+      "elogios": 0
+     },
+     "flop": {
+      "criticas": 1,
+      "elogios": 1
+     }
+    },
+    {
+     "nome": "Vini Freire",
+     "salva": false,
+     "principal": {
+      "criticas": 7,
+      "elogios": 0
+     },
+     "flop": {
+      "criticas": 1,
+      "elogios": 1
+     }
+    }
+   ],
+   "ordem_principal": [
+    [
+     "Vini Freire"
+    ],
+    [
+     "Ego Oliver"
+    ]
+   ],
+   "ordem_flop": [
+    [
+     "Ego Oliver",
+     "Vini Freire"
+    ]
+   ]
+  }
+ ],
+ "D": [
+  {
+   "video": "t2e2",
+   "candidatas": [
+    {
+     "nome": "Kenya Borges",
+     "salva": false,
+     "principal": {
+      "criticas": 3,
+      "elogios": 1
+     },
+     "flop": {
+      "criticas": 2,
+      "elogios": 2
+     }
+    },
+    {
+     "nome": "Lea Muller",
+     "salva": false,
+     "principal": {
+      "criticas": 5,
+      "elogios": 0
+     },
+     "flop": {
+      "criticas": 3,
+      "elogios": 2
+     }
+    }
+   ],
+   "ordem_principal": [
+    [
+     "Lea Muller"
+    ],
+    [
+     "Kenya Borges"
+    ]
+   ],
+   "ordem_flop": [
+    [
+     "Lea Muller"
+    ],
+    [
+     "Kenya Borges"
+    ]
+   ]
+  },
+  {
+   "video": "t3e2",
+   "candidatas": [
+    {
+     "nome": "Lidyanne Bergman",
+     "salva": true,
+     "principal": {
+      "criticas": 3,
+      "elogios": 3
+     },
+     "flop": null
+    },
+    {
+     "nome": "Lye",
+     "salva": false,
+     "principal": {
+      "criticas": 3,
+      "elogios": 3
+     },
+     "flop": {
+      "criticas": 0,
+      "elogios": 4
+     }
+    },
+    {
+     "nome": "Paloma Barbiezinha",
+     "salva": false,
+     "principal": {
+      "criticas": 4,
+      "elogios": 3
+     },
+     "flop": {
+      "criticas": 0,
+      "elogios": 3
+     }
+    }
+   ],
+   "ordem_principal": [
+    [
+     "Paloma Barbiezinha"
+    ],
+    [
+     "Lye"
+    ]
+   ],
+   "ordem_flop": [
+    [
+     "Lye",
+     "Paloma Barbiezinha"
+    ]
+   ]
+  },
+  {
+   "video": "t4e3",
+   "candidatas": [
+    {
+     "nome": "Isabela Borges",
+     "salva": false,
+     "principal": {
+      "criticas": 3,
+      "elogios": 1
+     },
+     "flop": null
+    },
+    {
+     "nome": "Paula Renata",
+     "salva": true,
+     "principal": {
+      "criticas": 4,
+      "elogios": 3
+     },
+     "flop": null
+    },
+    {
+     "nome": "Rafa Mello",
+     "salva": false,
+     "principal": {
+      "criticas": 3,
+      "elogios": 1
+     },
+     "flop": null
+    }
+   ],
+   "ordem_principal": [
+    [
+     "Isabela Borges",
+     "Rafa Mello"
+    ]
+   ],
+   "ordem_flop": null
+  },
+  {
+   "video": "t5e2",
+   "candidatas": [
+    {
+     "nome": "Alyssah Hernandez",
+     "salva": false,
+     "principal": {
+      "criticas": 2,
+      "elogios": 1
+     },
+     "flop": {
+      "criticas": 0,
+      "elogios": 1
+     }
+    },
+    {
+     "nome": "Fada do Sonho",
+     "salva": false,
+     "principal": {
+      "criticas": 3,
+      "elogios": 2
+     },
+     "flop": {
+      "criticas": 0,
+      "elogios": 1
+     }
+    },
+    {
+     "nome": "Ive Gotts",
+     "salva": true,
+     "principal": {
+      "criticas": 3,
+      "elogios": 1
+     },
+     "flop": null
+    },
+    {
+     "nome": "Luna Hengel",
+     "salva": false,
+     "principal": {
+      "criticas": 2,
+      "elogios": 3
+     },
+     "flop": {
+      "criticas": 0,
+      "elogios": 1
+     }
+    }
+   ],
+   "ordem_principal": [
+    [
+     "Fada do Sonho"
+    ],
+    [
+     "Alyssah Hernandez",
+     "Luna Hengel"
+    ]
+   ],
+   "ordem_flop": [
+    [
+     "Alyssah Hernandez",
+     "Fada do Sonho",
+     "Luna Hengel"
+    ]
+   ]
+  },
+  {
+   "video": "t6e1",
+   "candidatas": [
+    {
+     "nome": "Ego Oliver",
+     "salva": false,
+     "principal": {
+      "criticas": 5,
+      "elogios": 0
+     },
+     "flop": {
+      "criticas": 1,
+      "elogios": 1
+     }
+    },
+    {
+     "nome": "Sarah Vika",
+     "salva": true,
+     "principal": {
+      "criticas": 5,
+      "elogios": 0
+     },
+     "flop": {
+      "criticas": 1,
+      "elogios": 1
+     }
+    },
+    {
+     "nome": "Vini Freire",
+     "salva": false,
+     "principal": {
+      "criticas": 7,
+      "elogios": 0
+     },
+     "flop": {
+      "criticas": 1,
+      "elogios": 1
+     }
+    }
+   ],
+   "ordem_principal": [
+    [
+     "Vini Freire"
+    ],
+    [
+     "Ego Oliver"
+    ]
+   ],
+   "ordem_flop": [
+    [
+     "Ego Oliver",
+     "Vini Freire"
+    ]
+   ]
+  }
+ ]
+}

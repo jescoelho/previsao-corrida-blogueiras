@@ -35,6 +35,7 @@ Registrar as decisões **antes** de ver o resultado final serve para mostrar que
 - **Eliminação dupla (decisão 34):** o episódio recebe nota, com as duas como eliminadas.
 - **Episódio sem eliminação (decisão 33):** não recebe nota; a fala dele continua valendo para os seguintes; o resultado lista quais foram.
 - **Quem lê o Flop (decisão 48):** um assistente de IA lê a fala de cada episódio e diz quem está no Flop, se incluir todas as do Flop em pelo menos 36 dos 40 episódios com Flop das temporadas 1 a 7; a mesma forma vale na homologação e ao vivo.
+- **Pistas da segunda tentativa (decisão 50):** citações no episódio, citações antes, vezes no Flop, saldo de elogios e críticas dos jurados na prova principal e na entrega do Flop (erro de briefing conta como a mais criticada). Quem é salva no episódio fica com 0%.
 - **Primeira tentativa de modelo (decisão 49):** três pistas (fatia das citações no episódio, fatia nos episódios anteriores, vezes no Flop antes) num modelo que divide 100% entre as candidatas; cada tentativa fica registrada. A primeira não passou.
 - **Flop não dito (decisão 32):** se a fala não diz quem está no Flop, todas que ainda estão na competição, pelo que se falou até ali, viram candidatas.
 - **Repescagem (decisão 4):** não é alvo de previsão; a fala dela alimenta os episódios seguintes.
@@ -635,3 +636,24 @@ As decisões D5 a D10, D18, D19 e D20 mostram a numeração antiga no título; v
 **Limite:** se o resultado for fraco e forem acrescentadas pistas, o novo teste usa os mesmos episódios e tende a parecer melhor do que é; todas as tentativas ficam registradas e a temporada 8 continua guardada.
 
 **Resultado (14/12/2026):** reprovado. Erro 0,633 contra 0,622 do palpite por igual, valor p 0,32, nos 43 episódios.
+
+<a id="d50"></a>
+### D50. Pistas da segunda tentativa (fase 4) — 14/12/2026
+
+**Decisão, registrada antes de ler os episódios:** avaliar cinco pistas: (1) fatia das citações no episódio, (2) fatia média nos episódios anteriores, (3) vezes no Flop antes, (4) entrega da prova do Flop segundo os jurados, com erro de briefing quando for dito, e (5) o que os jurados disseram dela na prova principal. Quem é anunciada salva no próprio episódio fica fora da conta, tanto no modelo quanto no palpite por igual. A prévia do episódio seguinte sai da entrada.
+
+**Reserva, não entram agora:** como ela foi parar no Flop, a trajetória nos episódios anteriores e os conflitos.
+
+**Motivo:** com 43 episódios, cada pista a mais aumenta o risco de o modelo se ajustar a coincidências.
+
+**Limite:** é a segunda tentativa nos mesmos episódios, então um resultado bom tende a parecer melhor do que é.
+
+**Como as notas são lidas (acrescentado em 15/12/2026, antes da leitura):** notas de -2 a +2 pelo [roteiro](../references/roteiro_leitor_notas.md); erro de briefing vale -2. **Condição do teste:** em cinco episódios de temporadas diferentes, duas leituras separadas precisam dar a mesma resposta em pelo menos 80% das anotações (duas notas e salva ou não, por candidata). O kappa de Cohen é mostrado junto, como alerta.
+
+**Resultado do teste (15/12/2026):** passou, com 40 de 45 anotações iguais (89%) nos episódios T2 e2, T3 e2, T4 e3, T5 e2 e T6 e1 ([respostas](../references/notas_leitor_teste.json)). Kappa ponderado: 0,80 na entrega do Flop e 0,72 na prova principal; salva ou não, 15 de 15. Problema encontrado: as notas quase sempre empatam entre as candidatas do mesmo episódio. Na T4 e3 não há comentário dos jurados sobre a entrega antes do corte.
+
+**Teste de desempate (15/12/2026, regra fixada antes da leitura):** contagem de críticas e elogios contra comparação direta, nos mesmos cinco episódios. A unidade é o par de candidatas não salvas ("quem foi mais criticada, ou empate"), na prova principal e na entrega. Fica o método em que duas leituras derem a mesma resposta em pelo menos 80% dos pares e que separar mais pares. Os dois leitores aplicam os dois métodos na mesma leitura, então os métodos não são independentes entre si.
+
+**Resultado do desempate:** ficou a **contagem** (saldo de elogios menos críticas): 12 de 14 pares iguais (86%) e 7 separados nas duas leituras. A comparação direta não passou: 11 de 14 (79%), com 4 separados. Na entrega do Flop a contagem separou só 2 de 7 pares ([respostas](../references/desempate_teste.json)).
+
+**Regra do erro de briefing (15/12/2026, substitui o -2):** quem descumpre o pedido conta como a mais criticada naquela prova, na principal ou na entrega do Flop, mesmo com saldo melhor. Se duas descumprirem, empatam. A pergunta não passou pelo teste de desempate; no teste das notas, só uma de duas leituras marcou o único caso. Ter ido direto para o Flop fica na reserva, em "como ela foi parar no Flop", como primeira da fila.

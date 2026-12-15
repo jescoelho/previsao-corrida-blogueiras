@@ -1,0 +1,272 @@
+[
+ {
+  "video": "t2e2",
+  "nome": "Kenya Borges",
+  "leitura": "A",
+  "entrega_flop": 1,
+  "erro_briefing": false,
+  "prova_principal": -2,
+  "salva": false
+ },
+ {
+  "video": "t2e2",
+  "nome": "Kenya Borges",
+  "leitura": "B",
+  "entrega_flop": 1,
+  "erro_briefing": false,
+  "prova_principal": -2,
+  "salva": false
+ },
+ {
+  "video": "t2e2",
+  "nome": "Lea Muller",
+  "leitura": "A",
+  "entrega_flop": -2,
+  "erro_briefing": true,
+  "prova_principal": -2,
+  "salva": false
+ },
+ {
+  "video": "t2e2",
+  "nome": "Lea Muller",
+  "leitura": "B",
+  "entrega_flop": -1,
+  "erro_briefing": false,
+  "prova_principal": -2,
+  "salva": false
+ },
+ {
+  "video": "t3e2",
+  "nome": "Lidyanne Bergman",
+  "leitura": "A",
+  "entrega_flop": null,
+  "erro_briefing": false,
+  "prova_principal": -1,
+  "salva": true
+ },
+ {
+  "video": "t3e2",
+  "nome": "Lidyanne Bergman",
+  "leitura": "B",
+  "entrega_flop": null,
+  "erro_briefing": false,
+  "prova_principal": -1,
+  "salva": true
+ },
+ {
+  "video": "t3e2",
+  "nome": "Lye",
+  "leitura": "A",
+  "entrega_flop": 2,
+  "erro_briefing": false,
+  "prova_principal": 1,
+  "salva": false
+ },
+ {
+  "video": "t3e2",
+  "nome": "Lye",
+  "leitura": "B",
+  "entrega_flop": 2,
+  "erro_briefing": false,
+  "prova_principal": 0,
+  "salva": false
+ },
+ {
+  "video": "t3e2",
+  "nome": "Paloma Barbiezinha",
+  "leitura": "A",
+  "entrega_flop": 2,
+  "erro_briefing": false,
+  "prova_principal": 0,
+  "salva": false
+ },
+ {
+  "video": "t3e2",
+  "nome": "Paloma Barbiezinha",
+  "leitura": "B",
+  "entrega_flop": 2,
+  "erro_briefing": false,
+  "prova_principal": -1,
+  "salva": false
+ },
+ {
+  "video": "t4e3",
+  "nome": "Isabela Borges",
+  "leitura": "A",
+  "entrega_flop": null,
+  "erro_briefing": false,
+  "prova_principal": -1,
+  "salva": false
+ },
+ {
+  "video": "t4e3",
+  "nome": "Isabela Borges",
+  "leitura": "B",
+  "entrega_flop": null,
+  "erro_briefing": false,
+  "prova_principal": -1,
+  "salva": false
+ },
+ {
+  "video": "t4e3",
+  "nome": "Paula Renata",
+  "leitura": "A",
+  "entrega_flop": null,
+  "erro_briefing": false,
+  "prova_principal": -1,
+  "salva": true
+ },
+ {
+  "video": "t4e3",
+  "nome": "Paula Renata",
+  "leitura": "B",
+  "entrega_flop": null,
+  "erro_briefing": false,
+  "prova_principal": -1,
+  "salva": true
+ },
+ {
+  "video": "t4e3",
+  "nome": "Rafa Mello",
+  "leitura": "A",
+  "entrega_flop": null,
+  "erro_briefing": false,
+  "prova_principal": -1,
+  "salva": false
+ },
+ {
+  "video": "t4e3",
+  "nome": "Rafa Mello",
+  "leitura": "B",
+  "entrega_flop": null,
+  "erro_briefing": false,
+  "prova_principal": -1,
+  "salva": false
+ },
+ {
+  "video": "t5e2",
+  "nome": "Alyssah Hernandez",
+  "leitura": "A",
+  "entrega_flop": 1,
+  "erro_briefing": false,
+  "prova_principal": -2,
+  "salva": false
+ },
+ {
+  "video": "t5e2",
+  "nome": "Alyssah Hernandez",
+  "leitura": "B",
+  "entrega_flop": 1,
+  "erro_briefing": false,
+  "prova_principal": -1,
+  "salva": false
+ },
+ {
+  "video": "t5e2",
+  "nome": "Fada do Sonho",
+  "leitura": "A",
+  "entrega_flop": 1,
+  "erro_briefing": false,
+  "prova_principal": -1,
+  "salva": false
+ },
+ {
+  "video": "t5e2",
+  "nome": "Fada do Sonho",
+  "leitura": "B",
+  "entrega_flop": 1,
+  "erro_briefing": false,
+  "prova_principal": -1,
+  "salva": false
+ },
+ {
+  "video": "t5e2",
+  "nome": "Ive Gotts",
+  "leitura": "A",
+  "entrega_flop": null,
+  "erro_briefing": false,
+  "prova_principal": -1,
+  "salva": true
+ },
+ {
+  "video": "t5e2",
+  "nome": "Ive Gotts",
+  "leitura": "B",
+  "entrega_flop": null,
+  "erro_briefing": false,
+  "prova_principal": -1,
+  "salva": true
+ },
+ {
+  "video": "t5e2",
+  "nome": "Luna Hengel",
+  "leitura": "A",
+  "entrega_flop": 1,
+  "erro_briefing": false,
+  "prova_principal": -1,
+  "salva": false
+ },
+ {
+  "video": "t5e2",
+  "nome": "Luna Hengel",
+  "leitura": "B",
+  "entrega_flop": 1,
+  "erro_briefing": false,
+  "prova_principal": -1,
+  "salva": false
+ },
+ {
+  "video": "t6e1",
+  "nome": "Ego Oliver",
+  "leitura": "A",
+  "entrega_flop": 0,
+  "erro_briefing": false,
+  "prova_principal": -2,
+  "salva": false
+ },
+ {
+  "video": "t6e1",
+  "nome": "Ego Oliver",
+  "leitura": "B",
+  "entrega_flop": -1,
+  "erro_briefing": false,
+  "prova_principal": -2,
+  "salva": false
+ },
+ {
+  "video": "t6e1",
+  "nome": "Sarah Vika",
+  "leitura": "A",
+  "entrega_flop": 1,
+  "erro_briefing": false,
+  "prova_principal": -2,
+  "salva": true
+ },
+ {
+  "video": "t6e1",
+  "nome": "Sarah Vika",
+  "leitura": "B",
+  "entrega_flop": 1,
+  "erro_briefing": false,
+  "prova_principal": -2,
+  "salva": true
+ },
+ {
+  "video": "t6e1",
+  "nome": "Vini Freire",
+  "leitura": "A",
+  "entrega_flop": 1,
+  "erro_briefing": false,
+  "prova_principal": -2,
+  "salva": false
+ },
+ {
+  "video": "t6e1",
+  "nome": "Vini Freire",
+  "leitura": "B",
+  "entrega_flop": 1,
+  "erro_briefing": false,
+  "prova_principal": -2,
+  "salva": false
+ }
+]
