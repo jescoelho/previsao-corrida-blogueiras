@@ -42,4 +42,4 @@ Para saber o que daria para perceber, um [teste com dados inventados](../previsa
 
 Uma mudança parcial pode atrapalhar o modelo sem ser percebida, e com pistas fracas fica ainda mais difícil. Decidido: manter um modelo único, acompanhar o erro por temporada e declarar essa limitação.
 
-*Situação: em andamento. Duas tentativas feitas e reprovadas; não entram mais pistas na versão 1.*
+*Situação: concluída em 15/12/2026, com revisão independente. Duas tentativas feitas e reprovadas; não entram mais pistas na versão 1.*
