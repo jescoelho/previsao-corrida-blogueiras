@@ -1,0 +1,186 @@
+{
+ "leitura_A": [
+  {
+   "video": "t1e1",
+   "candidatas": [
+    {
+     "nome": "Francine Souza",
+     "principal": false,
+     "flop": false
+    },
+    {
+     "nome": "Mhanuela com H",
+     "principal": false,
+     "flop": false
+    }
+   ]
+  },
+  {
+   "video": "t2e1",
+   "candidatas": [
+    {
+     "nome": "Andressah Catty",
+     "principal": true,
+     "flop": false
+    },
+    {
+     "nome": "Vini Freire",
+     "principal": true,
+     "flop": false
+    }
+   ]
+  },
+  {
+   "video": "t3e2",
+   "candidatas": [
+    {
+     "nome": "Lidyanne Bergman",
+     "principal": false,
+     "flop": false
+    },
+    {
+     "nome": "Lye",
+     "principal": false,
+     "flop": false
+    },
+    {
+     "nome": "Paloma Barbiezinha",
+     "principal": false,
+     "flop": false
+    }
+   ]
+  },
+  {
+   "video": "t4e2",
+   "candidatas": [
+    {
+     "nome": "Hillary",
+     "principal": false,
+     "flop": true
+    },
+    {
+     "nome": "Isabela Borges",
+     "principal": false,
+     "flop": true
+    }
+   ]
+  },
+  {
+   "video": "t5e1",
+   "candidatas": [
+    {
+     "nome": "Dezza",
+     "principal": true,
+     "flop": false
+    },
+    {
+     "nome": "Felipe Sadrak",
+     "principal": true,
+     "flop": false
+    },
+    {
+     "nome": "Leone Dantas",
+     "principal": true,
+     "flop": false
+    },
+    {
+     "nome": "Luna Hengel",
+     "principal": true,
+     "flop": false
+    }
+   ]
+  }
+ ],
+ "leitura_B": [
+  {
+   "video": "t1e1",
+   "candidatas": [
+    {
+     "nome": "Francine Souza",
+     "principal": false,
+     "flop": false
+    },
+    {
+     "nome": "Mhanuela com H",
+     "principal": false,
+     "flop": false
+    }
+   ]
+  },
+  {
+   "video": "t2e1",
+   "candidatas": [
+    {
+     "nome": "Andressah Catty",
+     "principal": true,
+     "flop": false
+    },
+    {
+     "nome": "Vini Freire",
+     "principal": true,
+     "flop": false
+    }
+   ]
+  },
+  {
+   "video": "t3e2",
+   "candidatas": [
+    {
+     "nome": "Lidyanne Bergman",
+     "principal": false,
+     "flop": false
+    },
+    {
+     "nome": "Lye",
+     "principal": false,
+     "flop": false
+    },
+    {
+     "nome": "Paloma Barbiezinha",
+     "principal": false,
+     "flop": false
+    }
+   ]
+  },
+  {
+   "video": "t4e2",
+   "candidatas": [
+    {
+     "nome": "Hillary",
+     "principal": false,
+     "flop": true
+    },
+    {
+     "nome": "Isabela Borges",
+     "principal": false,
+     "flop": true
+    }
+   ]
+  },
+  {
+   "video": "t5e1",
+   "candidatas": [
+    {
+     "nome": "Dezza",
+     "principal": true,
+     "flop": false
+    },
+    {
+     "nome": "Felipe Sadrak",
+     "principal": true,
+     "flop": false
+    },
+    {
+     "nome": "Leone Dantas",
+     "principal": true,
+     "flop": false
+    },
+    {
+     "nome": "Luna Hengel",
+     "principal": true,
+     "flop": false
+    }
+   ]
+  }
+ ]
+}

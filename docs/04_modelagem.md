@@ -29,9 +29,9 @@ Na segunda, o modelo foi pior que o palpite por igual em 4 das 7 temporadas. A m
 
 ### Limitação: o júri muda entre temporadas
 
-O modelo supõe que cada pista pesa do mesmo jeito em todas as temporadas, e o júri não é o mesmo em todas. Comparando quem saiu com as outras candidatas, as diferenças entre temporadas ficaram dentro do que o acaso produz, o que não prova que o julgamento seja igual.
+O modelo supõe que cada pista pesa do mesmo jeito em todas as temporadas, e o júri não é o mesmo em todas. Comparando quem saiu com as outras candidatas, as diferenças entre temporadas ficaram dentro do que o acaso produz nas três pistas da primeira tentativa. Na segunda, o saldo dos jurados na prova do Flop mudou mais do que o acaso explicaria (valor p 0,014). Como foram oito contas, é um alerta, não uma prova. Ficar dentro do acaso também não prova que o julgamento seja igual.
 
-Para saber o que daria para perceber, um [teste com dados inventados](../previsao_cdb/simulacao.py) (no [notebook](../notebooks/04_modelagem.ipynb)) usa uma pista bem mais forte que as nossas e muda o "júri" em algumas temporadas, 100 rodadas por caso:
+Para saber o que daria para perceber, um [teste com dados inventados](../previsao_cdb/simulacao.py) (no [notebook](../notebooks/04_modelagem.ipynb)) usa o formato da primeira tentativa (todas as candidatas do Flop, sem tirar as salvas) e uma pista bem mais forte que as nossas, e muda o "júri" em algumas temporadas, 100 rodadas por caso. Os percentuais não medem a segunda tentativa, em que quase sempre sobram duas candidatas:
 
 | Caso | Modelo aprovado | Diferença entre temporadas notada |
 |---|---|---|

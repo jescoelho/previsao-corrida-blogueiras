@@ -18,8 +18,8 @@ CENARIOS = {  # nome: (quantas temporadas diferem, peso da pista nelas)
 }
 
 
-def _difere(dif, temporada, rng, n=300):
-    """As temporadas diferem mais que grupos ao acaso? (permutação, p < 0,05)"""
+def _valor_p(dif, temporada, rng, n=300):
+    """As temporadas diferem mais que grupos ao acaso? (valor p por permutação)"""
     nomes = np.unique(temporada)
 
     def espalhamento(t):
@@ -27,7 +27,16 @@ def _difere(dif, temporada, rng, n=300):
 
     visto = espalhamento(temporada)
     maiores = sum(espalhamento(rng.permutation(temporada)) >= visto for _ in range(n))
-    return (1 + maiores) / (n + 1) < 0.05
+    return (1 + maiores) / (n + 1)
+
+
+def diferenca_entre_temporadas(tabela: pd.DataFrame, pistas: list, n: int = 10000, semente: int = 47) -> dict:
+    """Com os dados de verdade: para cada pista, o quanto quem saiu difere da média
+    do episódio muda entre temporadas mais do que o acaso? {pista: valor p}."""
+    t = modelo.preparar(tabela, pistas)
+    saiu = t[t.saiu == 1]
+    return {c: round(float(_valor_p(saiu[c].to_numpy(), saiu.temporada.to_numpy(),
+                                    np.random.default_rng(semente), n)), 3) for c in pistas}
 
 
 def rodar(episodios: pd.DataFrame, rodadas: int = 100, semente: int = 3) -> pd.DataFrame:
@@ -52,7 +61,7 @@ def rodar(episodios: pd.DataFrame, rodadas: int = 100, semente: int = 3) -> pd.D
                 temp.append(t)
             previsto = modelo.prever_deixando_temporada_de_fora(d)[0]
             passou += avaliacao.avaliar(previsto, sorteios=2000)["aprovado"]
-            notou += _difere(np.array(dif), np.array(temp), rng)
+            notou += _valor_p(np.array(dif), np.array(temp), rng) < 0.05
         linhas.append({"cenario": nome, "modelo_aprovado": passou / rodadas,
                        "diferenca_notada": notou / rodadas})
     return pd.DataFrame(linhas)

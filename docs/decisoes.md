@@ -24,7 +24,7 @@ Registrar as decisões **antes** de ver o resultado final serve para mostrar que
 - **Código anterior ao recomeço (decisão 42):** o código e a tabela de modelagem que usavam a wiki como informação foram apagados; a base será construída na preparação, a partir da fala.
 - **O que está fora das regras (decisão 44):** é reavaliado e fica ou sai; saíram o código da nota de erro, que nada usava, e a tabela do Flop preenchida à mão. A exploração usa a wiki para saber quem estava no Flop, só para explorar.
 - **O que a exploração responde (decisão 45):** se dá para contar cada candidata, sem olhar quem saiu; a comparação espera a lista de nomes.
-- **Prévia do próximo episódio (decisão 46):** fica na fala do episódio, em todas as contas.
+- **Prévia do próximo episódio (decisão 46):** fica na fala do episódio. Exceção: a segunda tentativa do modelo (decisão 50) a retira da entrada.
 - **Nomes do elenco (decisão 47):** a wiki diz quem participa de cada temporada, para saber quem procurar na fala; quem está no Flop e quem saiu não entram no palpite.
 - **Nomes dos arquivos (decisão 43):** tabelas e notebooks pela tarefa, código pelo assunto, programas de navegador por ação, coisa e lugar; a regra está no README.
 - **Pistas (decisão 39):** como foi no episódio, como vinha indo, quanta atenção recebeu e quanto movimenta o programa (hipótese: quem movimenta mais sai menos).
@@ -604,6 +604,8 @@ As decisões D5 a D10, D18, D19 e D20 mostram a numeração antiga no título; v
 
 **Motivo:** escolha da autora. Nos vídeos que recebem nota, a busca não achou nome de candidata na prévia (notebook de qualidade). A contagem de citações passou a incluí-la; os totais de casos sem citação e com menos de 3 não mudaram. **Limites:** a prévia traz cenas do episódio seguinte e pode mostrar, sem dizer o nome, quem continua.
 
+**Depois (15/12/2026):** a segunda tentativa do modelo retira a prévia ([decisão 50](#d50)). Tirá-la também da primeira não muda o resultado dela (0,633, valor p 0,32).
+
 <a id="d47"></a>
 ### D47. A wiki como lista de nomes do elenco (1.3) — 14/12/2026
 
@@ -660,7 +662,7 @@ As decisões D5 a D10, D18, D19 e D20 mostram a numeração antiga no título; v
 
 **Regra do erro de briefing (15/12/2026, substitui o -2):** quem descumpre o pedido conta como a mais criticada naquela prova, na principal ou na entrega do Flop, mesmo com saldo melhor. Se duas descumprirem, empatam. A pergunta não passou pelo teste de desempate; no teste das notas, só uma de duas leituras marcou o único caso. Ter ido direto para o Flop fica na reserva, em "como ela foi parar no Flop", como primeira da fila.
 
-**Definição de erro de briefing (15/12/2026, antes de qualquer resultado):** a primeira pergunta marcou 40 de 97 candidatas na prova principal, sinal de que estava vaga. Passa a valer a definição com exemplos do [roteiro](../references/roteiro_leitor_notas.md). **Condição:** em cinco episódios com marcação, duas leituras concordam em pelo menos 80% das respostas e, entre as marcadas por alguma, metade ou mais é marcada pelas duas. Se passar, os demais episódios com marcação são relidos; se não, a regra vale só na entrega do Flop.
+**Definição de erro de briefing (15/12/2026, antes de qualquer resultado):** a primeira pergunta marcou 40 de 97 candidatas na prova principal, sinal de que estava vaga. Passa a valer a definição com exemplos do [roteiro](../references/roteiro_leitor_notas.md). As duas leituras de teste estão em [briefing_teste.json](../references/briefing_teste.json). **Condição:** em cinco episódios com marcação, duas leituras concordam em pelo menos 80% das respostas e, entre as marcadas por alguma, metade ou mais é marcada pelas duas. Se passar, os demais episódios com marcação são relidos; se não, a regra vale só na entrega do Flop.
 
 **Resultado (15/12/2026):** passou. As duas leituras concordaram nas 26 respostas dos cinco episódios de teste, e as 8 marcadas por uma foram marcadas pela outra. Os outros 20 episódios com marcação foram relidos uma vez, sem rodar o modelo antes. Entre as 97 candidatas não salvas, o erro de briefing na prova principal caiu de 40 para 33 marcadas e, na entrega do Flop, foi de 6 para 8. Limite: a concordância vem de cinco episódios, e os leitores são o mesmo modelo, então mede se a pergunta é clara, não se a resposta está certa.
 
