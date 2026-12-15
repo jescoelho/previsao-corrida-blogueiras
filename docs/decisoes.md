@@ -35,7 +35,7 @@ Registrar as decisões **antes** de ver o resultado final serve para mostrar que
 - **Eliminação dupla (decisão 34):** o episódio recebe nota, com as duas como eliminadas.
 - **Episódio sem eliminação (decisão 33):** não recebe nota; a fala dele continua valendo para os seguintes; o resultado lista quais foram.
 - **Quem lê o Flop (decisão 48):** um assistente de IA lê a fala de cada episódio e diz quem está no Flop, se incluir todas as do Flop em pelo menos 36 dos 40 episódios com Flop das temporadas 1 a 7; a mesma forma vale na homologação e ao vivo.
-- **Pistas da segunda tentativa (decisão 50):** citações no episódio, citações antes, vezes no Flop, saldo de elogios e críticas dos jurados na prova principal e na entrega do Flop (erro de briefing conta como a mais criticada). Quem é salva no episódio fica com 0%.
+- **Pistas da segunda tentativa (decisão 50):** citações no episódio, citações antes, vezes no Flop, saldo de elogios e críticas dos jurados na prova principal e na entrega do Flop (erro de briefing conta como a mais criticada). Quem é salva no episódio fica com 0%. A segunda também não passou, e não entram mais pistas na versão 1.
 - **Primeira tentativa de modelo (decisão 49):** três pistas (fatia das citações no episódio, fatia nos episódios anteriores, vezes no Flop antes) num modelo que divide 100% entre as candidatas; cada tentativa fica registrada. A primeira não passou.
 - **Flop não dito (decisão 32):** se a fala não diz quem está no Flop, todas que ainda estão na competição, pelo que se falou até ali, viram candidatas.
 - **Repescagem (decisão 4):** não é alvo de previsão; a fala dela alimenta os episódios seguintes.
@@ -193,6 +193,8 @@ As decisões D1 e D2 partiam de uma pergunta comparativa: se a fala acrescenta i
 ### D15. Momento da previsão e vazamento (1.3) — 07/12/2026
 
 **Decisão:** a previsão é feita **ao fim do episódio N**, com a transcrição completa dele, inclusive o anúncio de quem venceu ou se salvou do Flop. A transcrição do episódio N+1, em que a eliminação é anunciada, nunca é usada. Episódios em que a eliminação é dita no próprio vídeo (identificados até agora: T6 ep. 5, T8 ep. 6 e, desde a tarefa 2.4, T1 ep. 4 e as semifinais sem Flop T3 ep. 8, T4 ep. 8, T6 ep. 10 e T7 ep. 8) ficam marcados e fora da avaliação. A lista fica em `previsao_cdb/dados.py` (`SAIDA_DITA_NO_VIDEO`).
+
+**Correção (15/12/2026):** em várias temporadas a saída é anunciada no fim do próprio episódio N, mas como "é você", sem o nome na legenda. O nome não entra pela fala; depois do anúncio vem só a chamada do episódio seguinte.
 
 **Opções consideradas:** cortar a transcrição no anúncio do Flop ou antes do resultado do Flop, o que exigiria mapear as partes de cada episódio.
 
@@ -657,3 +659,11 @@ As decisões D5 a D10, D18, D19 e D20 mostram a numeração antiga no título; v
 **Resultado do desempate:** ficou a **contagem** (saldo de elogios menos críticas): 12 de 14 pares iguais (86%) e 7 separados nas duas leituras. A comparação direta não passou: 11 de 14 (79%), com 4 separados. Na entrega do Flop a contagem separou só 2 de 7 pares ([respostas](../references/desempate_teste.json)).
 
 **Regra do erro de briefing (15/12/2026, substitui o -2):** quem descumpre o pedido conta como a mais criticada naquela prova, na principal ou na entrega do Flop, mesmo com saldo melhor. Se duas descumprirem, empatam. A pergunta não passou pelo teste de desempate; no teste das notas, só uma de duas leituras marcou o único caso. Ter ido direto para o Flop fica na reserva, em "como ela foi parar no Flop", como primeira da fila.
+
+**Definição de erro de briefing (15/12/2026, antes de qualquer resultado):** a primeira pergunta marcou 40 de 97 candidatas na prova principal, sinal de que estava vaga. Passa a valer a definição com exemplos do [roteiro](../references/roteiro_leitor_notas.md). **Condição:** em cinco episódios com marcação, duas leituras concordam em pelo menos 80% das respostas e, entre as marcadas por alguma, metade ou mais é marcada pelas duas. Se passar, os demais episódios com marcação são relidos; se não, a regra vale só na entrega do Flop.
+
+**Resultado (15/12/2026):** passou. As duas leituras concordaram nas 26 respostas dos cinco episódios de teste, e as 8 marcadas por uma foram marcadas pela outra. Os outros 20 episódios com marcação foram relidos uma vez, sem rodar o modelo antes. Entre as 97 candidatas não salvas, o erro de briefing na prova principal caiu de 40 para 33 marcadas e, na entrega do Flop, foi de 6 para 8. Limite: a concordância vem de cinco episódios, e os leitores são o mesmo modelo, então mede se a pergunta é clara, não se a resposta está certa.
+
+**Resultado da segunda tentativa (15/12/2026):** reprovada. Erro 0,613 contra 0,528 do palpite por igual, valor p 0,57, nos 43 episódios e 97 candidatas não salvas. Antes de rodar, cinco casos de salva em dúvida foram relidos e bateram com o anotado, e nenhum eliminado estava marcado como salvo. O erro não se compara com o da primeira tentativa, porque o palpite por igual agora tira as salvas. Visto depois do resultado, e sem valer como critério: a maior chance caiu em quem saiu em 26 episódios, contra 20 esperados num chute.
+
+**Decisão da Jé (15/12/2026):** parar de acrescentar pistas e seguir para a avaliação. As pistas de reserva não serão testadas na versão 1: nos mesmos episódios, um bom resultado poderia ser só sorte. A temporada 8 continua sem uso.

@@ -93,13 +93,13 @@ Fora do repositório ficam o quadro do projeto (andamento das tarefas) e o resum
 | Entendimento do negócio | [01](docs/01_entendimento_do_negocio.md) | — |
 | Entendimento dos dados | [02](docs/02_entendimento_dos_dados.md) | [descrição](notebooks/02a_descricao.ipynb), [qualidade](notebooks/02b_qualidade.ipynb), [exploração](notebooks/02c_exploracao.ipynb) |
 | Preparação dos dados | [03](docs/03_preparacao_dos_dados.md) | [limpeza](notebooks/03a_limpeza.ipynb), [construção](notebooks/03b_construcao.ipynb) |
-| Modelagem | [04](docs/04_modelagem.md) | [primeira tentativa](notebooks/04_modelagem.ipynb) |
+| Modelagem | [04](docs/04_modelagem.md) | [duas tentativas](notebooks/04_modelagem.ipynb) |
 | Avaliação | [05](docs/05_avaliacao.md) | ainda não há |
 | Implantação | [06](docs/06_implantacao.md) | ainda não há |
 
 ## Limitações
 
-- A primeira tentativa de modelo não superou o palpite por igual ([modelagem](docs/04_modelagem.md)).
+- As duas tentativas de modelo não superaram o palpite por igual ([modelagem](docs/04_modelagem.md)).
 - Base pequena: 43 episódios com nota nas temporadas 1 a 7. Os números variam bastante de uma temporada para outra.
 - O gabarito vem de uma wiki de fãs. Os casos duvidosos foram conferidos nas legendas e confirmaram a wiki (coluna `observacao` de `data/processed/eliminacoes.csv`).
 - Formatos especiais (repescagem, maratona, semifinais sem Flop) estão no mesmo modelo dos episódios comuns.

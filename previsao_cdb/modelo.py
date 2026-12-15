@@ -9,14 +9,17 @@ import numpy as np
 import pandas as pd
 
 PISTAS = ["parte_episodio", "parte_antes", "flops_antes"]
+# Segunda tentativa (decisão 50).
+PISTAS_SEGUNDA = PISTAS + ["saldo_principal", "saldo_flop"]
 CONTENCAO = 1.0
 
 
-def preparar(tabela: pd.DataFrame) -> pd.DataFrame:
+def preparar(tabela: pd.DataFrame, pistas: list = PISTAS) -> pd.DataFrame:
     """Cada pista vira a diferença para a média do episódio; sem dado vira zero (a média)."""
     saida = tabela.copy()
-    media = saida.groupby(["temporada", "episodio"])[PISTAS].transform("mean")
-    saida[PISTAS] = (saida[PISTAS].astype(float) - media).fillna(0.0)
+    saida[pistas] = saida[pistas].astype(float)
+    media = saida.groupby(["temporada", "episodio"])[pistas].transform("mean")
+    saida[pistas] = (saida[pistas] - media).fillna(0.0)
     return saida
 
 
@@ -42,16 +45,16 @@ def ajustar(episodios: list) -> np.ndarray:
     return peso
 
 
-def prever_deixando_temporada_de_fora(tabela: pd.DataFrame):
+def prever_deixando_temporada_de_fora(tabela: pd.DataFrame, pistas: list = PISTAS):
     """Devolve a tabela com a coluna chance e os pesos de cada rodada."""
-    t, pesos = preparar(tabela), {}
+    t, pesos = preparar(tabela, pistas), {}
     t["chance"] = np.nan
     for fora in sorted(t.temporada.unique()):
         treino = t[t.temporada != fora]
-        escala = treino[PISTAS].std().replace(0, 1).to_numpy()
-        peso = ajustar([(g[PISTAS].to_numpy() / escala, g.saiu.to_numpy(float))
+        escala = treino[pistas].std().replace(0, 1).to_numpy()
+        peso = ajustar([(g[pistas].to_numpy() / escala, g.saiu.to_numpy(float))
                         for _, g in treino.groupby(["temporada", "episodio"])])
-        pesos[int(fora)] = dict(zip(PISTAS, peso.round(3).tolist()))
+        pesos[int(fora)] = dict(zip(pistas, peso.round(3).tolist()))
         for _, g in t[t.temporada == fora].groupby(["temporada", "episodio"]):
-            t.loc[g.index, "chance"] = _chances(g[PISTAS].to_numpy() / escala, peso)
+            t.loc[g.index, "chance"] = _chances(g[pistas].to_numpy() / escala, peso)
     return t, pesos

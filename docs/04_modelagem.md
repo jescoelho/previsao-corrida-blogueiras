@@ -14,13 +14,18 @@ Uma temporada de fora por vez, nas temporadas 1 a 7: o modelo aprende em seis e 
 
 Três pistas, todas tiradas só da fala até o fim do episódio: a fatia das citações entre as candidatas, a fatia média nos episódios anteriores e quantas vezes ela já esteve no Flop. Código em [modelo.py](../previsao_cdb/modelo.py), [avaliacao.py](../previsao_cdb/avaliacao.py) e no [notebook](../notebooks/04_modelagem.ipynb).
 
+A segunda tentativa ([decisão 50](decisoes.md#d50)) usa cinco: as três acima e o saldo de elogios e críticas dos jurados na prova principal e na entrega do Flop, contados por um leitor de IA. Quem erra o briefing conta como a mais criticada, quem é salva fica com 0% e a chamada do próximo episódio sai da entrada.
+
 ## Avaliação do modelo
 
 | Tentativa | Pistas | Erro do modelo | Erro do palpite por igual | Chance de ser sorte (valor p) | Aprovado |
 |---|---|---|---|---|---|
 | 1 (14/12/2026) | citações no episódio, citações antes, Flops antes | 0,633 | 0,622 | 0,32 | não |
+| 2 (15/12/2026) | as três, sem salvas, mais saldo dos jurados na prova principal e no Flop | 0,613 | 0,528 | 0,57 | não |
 
-São 43 episódios, e erro menor é melhor. O modelo ficou abaixo do palpite por igual em 4 das 7 temporadas e acima em 3, com destaque para a 3. Nas sete rodadas de ajuste, o sentido de duas pistas se repetiu (mais citada no episódio, menor chance de sair; mais vezes no Flop, maior), mas isso não é prova: as rodadas usam quase os mesmos dados.
+São 43 episódios, e erro menor é melhor. Os erros das duas linhas não se comparam entre si: na segunda, o palpite por igual só divide entre as não salvas, na maioria dos episódios duas. Na primeira tentativa, o modelo ficou abaixo do palpite por igual em 4 das 7 temporadas e acima em 3, com destaque para a 3. Nas sete rodadas de ajuste, o sentido de duas pistas se repetiu (mais citada no episódio, menor chance de sair; mais vezes no Flop, maior), mas isso não é prova: as rodadas usam quase os mesmos dados.
+
+Na segunda, o modelo foi pior que o palpite por igual em 4 das 7 temporadas. A maior chance caiu em quem saiu em 26 de 43 episódios, contra 20 esperados num chute, mas essa conta foi feita depois do resultado e não vale como critério.
 
 ### Limitação: o júri muda entre temporadas
 
@@ -37,4 +42,4 @@ Para saber o que daria para perceber, um [teste com dados inventados](../previsa
 
 Uma mudança parcial pode atrapalhar o modelo sem ser percebida, e com pistas fracas fica ainda mais difícil. Decidido: manter um modelo único, acompanhar o erro por temporada e declarar essa limitação.
 
-*Situação: em andamento. Primeira tentativa feita e reprovada.*
+*Situação: em andamento. Duas tentativas feitas e reprovadas; não entram mais pistas na versão 1.*

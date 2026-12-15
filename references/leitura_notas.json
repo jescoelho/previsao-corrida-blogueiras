@@ -1,0 +1,2011 @@
+[
+ {
+  "temporada": 1,
+  "episodio": 1,
+  "previa_palavra": null,
+  "candidatas": [
+   {
+    "nome": "Francine Souza",
+    "salva": false,
+    "principal": {
+     "criticas": 5,
+     "elogios": 3,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 3,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Mhanuela com H",
+    "salva": false,
+    "principal": {
+     "criticas": 6,
+     "elogios": 5,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 3,
+     "briefing": false
+    }
+   }
+  ]
+ },
+ {
+  "temporada": 1,
+  "episodio": 2,
+  "previa_palavra": null,
+  "candidatas": [
+   {
+    "nome": "Mariana Soeiro",
+    "salva": false,
+    "principal": {
+     "criticas": 5,
+     "elogios": 3,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 1,
+     "elogios": 5,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Mhanuela com H",
+    "salva": false,
+    "principal": {
+     "criticas": 5,
+     "elogios": 2,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 2,
+     "elogios": 5,
+     "briefing": false
+    }
+   }
+  ]
+ },
+ {
+  "temporada": 1,
+  "episodio": 3,
+  "previa_palavra": null,
+  "candidatas": [
+   {
+    "nome": "Mariana Soeiro",
+    "salva": false,
+    "principal": {
+     "criticas": 4,
+     "elogios": 2,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 2,
+     "elogios": 2,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Renata Santti",
+    "salva": false,
+    "principal": {
+     "criticas": 2,
+     "elogios": 5,
+     "briefing": true
+    },
+    "flop": {
+     "criticas": 2,
+     "elogios": 2,
+     "briefing": false
+    }
+   }
+  ]
+ },
+ {
+  "temporada": 2,
+  "episodio": 1,
+  "previa_palavra": null,
+  "candidatas": [
+   {
+    "nome": "Andressah Catty",
+    "salva": false,
+    "principal": {
+     "criticas": 3,
+     "elogios": 3,
+     "briefing": true
+    },
+    "flop": null
+   },
+   {
+    "nome": "Vini Freire",
+    "salva": false,
+    "principal": {
+     "criticas": 2,
+     "elogios": 2,
+     "briefing": true
+    },
+    "flop": {
+     "criticas": 1,
+     "elogios": 0,
+     "briefing": false
+    }
+   }
+  ]
+ },
+ {
+  "temporada": 2,
+  "episodio": 2,
+  "previa_palavra": null,
+  "candidatas": [
+   {
+    "nome": "Kenya Borges",
+    "salva": false,
+    "principal": {
+     "criticas": 2,
+     "elogios": 1,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 2,
+     "elogios": 2,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Lea Muller",
+    "salva": false,
+    "principal": {
+     "criticas": 4,
+     "elogios": 0,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 3,
+     "elogios": 2,
+     "briefing": true
+    }
+   }
+  ]
+ },
+ {
+  "temporada": 2,
+  "episodio": 3,
+  "previa_palavra": 11132,
+  "candidatas": [
+   {
+    "nome": "Juliana Haendchen",
+    "salva": false,
+    "principal": {
+     "criticas": 4,
+     "elogios": 3,
+     "briefing": true
+    },
+    "flop": {
+     "criticas": 3,
+     "elogios": 3,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Vini Freire",
+    "salva": false,
+    "principal": {
+     "criticas": 2,
+     "elogios": 1,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 3,
+     "elogios": 4,
+     "briefing": false
+    }
+   }
+  ]
+ },
+ {
+  "temporada": 2,
+  "episodio": 4,
+  "previa_palavra": null,
+  "candidatas": [
+   {
+    "nome": "Ego Oliver",
+    "salva": false,
+    "principal": {
+     "criticas": 3,
+     "elogios": 3,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 1,
+     "elogios": 2,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Vini Freire",
+    "salva": false,
+    "principal": {
+     "criticas": 6,
+     "elogios": 1,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 2,
+     "elogios": 1,
+     "briefing": false
+    }
+   }
+  ]
+ },
+ {
+  "temporada": 2,
+  "episodio": 5,
+  "previa_palavra": 6217,
+  "candidatas": [
+   {
+    "nome": "Ego Oliver",
+    "salva": false,
+    "principal": {
+     "criticas": 2,
+     "elogios": 1,
+     "briefing": false
+    },
+    "flop": null
+   },
+   {
+    "nome": "Palloma Tamirys",
+    "salva": false,
+    "principal": {
+     "criticas": 2,
+     "elogios": 3,
+     "briefing": false
+    },
+    "flop": null
+   }
+  ]
+ },
+ {
+  "temporada": 2,
+  "episodio": 6,
+  "previa_palavra": null,
+  "candidatas": [
+   {
+    "nome": "Palloma Tamirys",
+    "salva": false,
+    "principal": {
+     "criticas": 3,
+     "elogios": 2,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 3,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Tabatha Cuzziol",
+    "salva": false,
+    "principal": {
+     "criticas": 3,
+     "elogios": 4,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 2,
+     "elogios": 1,
+     "briefing": false
+    }
+   }
+  ]
+ },
+ {
+  "temporada": 3,
+  "episodio": 1,
+  "previa_palavra": null,
+  "candidatas": [
+   {
+    "nome": "Duds Daher",
+    "salva": false,
+    "principal": {
+     "criticas": 3,
+     "elogios": 4,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 4,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Gabriel Jordan",
+    "salva": false,
+    "principal": {
+     "criticas": 3,
+     "elogios": 5,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 1,
+     "elogios": 3,
+     "briefing": false
+    }
+   }
+  ]
+ },
+ {
+  "temporada": 3,
+  "episodio": 2,
+  "previa_palavra": null,
+  "candidatas": [
+   {
+    "nome": "Lidyanne Bergman",
+    "salva": true,
+    "principal": {
+     "criticas": 3,
+     "elogios": 3,
+     "briefing": false
+    },
+    "flop": null
+   },
+   {
+    "nome": "Lye",
+    "salva": false,
+    "principal": {
+     "criticas": 5,
+     "elogios": 5,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 5,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Paloma Barbiezinha",
+    "salva": false,
+    "principal": {
+     "criticas": 4,
+     "elogios": 3,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 4,
+     "briefing": false
+    }
+   }
+  ]
+ },
+ {
+  "temporada": 3,
+  "episodio": 3,
+  "previa_palavra": null,
+  "candidatas": [
+   {
+    "nome": "Gabriel Jordan",
+    "salva": false,
+    "principal": {
+     "criticas": 1,
+     "elogios": 5,
+     "briefing": true
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 3,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Jade Kotek",
+    "salva": false,
+    "principal": {
+     "criticas": 5,
+     "elogios": 5,
+     "briefing": true
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 3,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Jéssica Brazil",
+    "salva": false,
+    "principal": {
+     "criticas": 5,
+     "elogios": 5,
+     "briefing": true
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 3,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Lidyanne Bergman",
+    "salva": false,
+    "principal": {
+     "criticas": 1,
+     "elogios": 5,
+     "briefing": true
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 3,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Luna Scarlett",
+    "salva": false,
+    "principal": {
+     "criticas": 3,
+     "elogios": 5,
+     "briefing": true
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 3,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Nathália Mattis",
+    "salva": false,
+    "principal": {
+     "criticas": 3,
+     "elogios": 5,
+     "briefing": true
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 3,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Paloma Barbiezinha",
+    "salva": false,
+    "principal": {
+     "criticas": 3,
+     "elogios": 6,
+     "briefing": true
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 3,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Weel Silva",
+    "salva": false,
+    "principal": {
+     "criticas": 3,
+     "elogios": 6,
+     "briefing": true
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 3,
+     "briefing": false
+    }
+   }
+  ]
+ },
+ {
+  "temporada": 3,
+  "episodio": 4,
+  "previa_palavra": null,
+  "candidatas": [
+   {
+    "nome": "Jéssica Brazil",
+    "salva": false,
+    "principal": {
+     "criticas": 3,
+     "elogios": 3,
+     "briefing": false
+    },
+    "flop": null
+   },
+   {
+    "nome": "Paloma Barbiezinha",
+    "salva": false,
+    "principal": {
+     "criticas": 1,
+     "elogios": 4,
+     "briefing": false
+    },
+    "flop": null
+   }
+  ]
+ },
+ {
+  "temporada": 3,
+  "episodio": 5,
+  "previa_palavra": null,
+  "candidatas": [
+   {
+    "nome": "Gabriel Jordan",
+    "salva": false,
+    "principal": {
+     "criticas": 6,
+     "elogios": 3,
+     "briefing": true
+    },
+    "flop": {
+     "criticas": 2,
+     "elogios": 0,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Luna Scarlett",
+    "salva": true,
+    "principal": {
+     "criticas": 5,
+     "elogios": 5,
+     "briefing": true
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 2,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Nathália Mattis",
+    "salva": false,
+    "principal": {
+     "criticas": 5,
+     "elogios": 3,
+     "briefing": true
+    },
+    "flop": {
+     "criticas": 2,
+     "elogios": 0,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Paloma Barbiezinha",
+    "salva": true,
+    "principal": {
+     "criticas": 4,
+     "elogios": 5,
+     "briefing": true
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 2,
+     "briefing": false
+    }
+   }
+  ]
+ },
+ {
+  "temporada": 3,
+  "episodio": 6,
+  "previa_palavra": null,
+  "candidatas": [
+   {
+    "nome": "Luna Scarlett",
+    "salva": false,
+    "principal": {
+     "criticas": 5,
+     "elogios": 3,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 3,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Nathália Mattis",
+    "salva": false,
+    "principal": {
+     "criticas": 4,
+     "elogios": 1,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 3,
+     "briefing": false
+    }
+   }
+  ]
+ },
+ {
+  "temporada": 3,
+  "episodio": 7,
+  "previa_palavra": null,
+  "candidatas": [
+   {
+    "nome": "Paloma Barbiezinha",
+    "salva": false,
+    "principal": {
+     "criticas": 3,
+     "elogios": 3,
+     "briefing": true
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 2,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Weel Silva",
+    "salva": false,
+    "principal": {
+     "criticas": 4,
+     "elogios": 4,
+     "briefing": true
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 2,
+     "briefing": false
+    }
+   }
+  ]
+ },
+ {
+  "temporada": 4,
+  "episodio": 1,
+  "previa_palavra": null,
+  "candidatas": [
+   {
+    "nome": "DaCota Monteiro",
+    "salva": true,
+    "principal": {
+     "criticas": 4,
+     "elogios": 2,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 1,
+     "elogios": 3,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Elu Almeida",
+    "salva": false,
+    "principal": {
+     "criticas": 4,
+     "elogios": 2,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 3,
+     "elogios": 1,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Hillary",
+    "salva": false,
+    "principal": {
+     "criticas": 4,
+     "elogios": 2,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 3,
+     "elogios": 1,
+     "briefing": false
+    }
+   }
+  ]
+ },
+ {
+  "temporada": 4,
+  "episodio": 2,
+  "previa_palavra": null,
+  "candidatas": [
+   {
+    "nome": "Hillary",
+    "salva": false,
+    "principal": {
+     "criticas": 3,
+     "elogios": 2,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 1,
+     "elogios": 2,
+     "briefing": true
+    }
+   },
+   {
+    "nome": "Isabela Borges",
+    "salva": false,
+    "principal": {
+     "criticas": 3,
+     "elogios": 3,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 1,
+     "elogios": 2,
+     "briefing": true
+    }
+   }
+  ]
+ },
+ {
+  "temporada": 4,
+  "episodio": 3,
+  "previa_palavra": null,
+  "candidatas": [
+   {
+    "nome": "Isabela Borges",
+    "salva": false,
+    "principal": {
+     "criticas": 2,
+     "elogios": 2,
+     "briefing": false
+    },
+    "flop": null
+   },
+   {
+    "nome": "Paula Renata",
+    "salva": true,
+    "principal": {
+     "criticas": 3,
+     "elogios": 3,
+     "briefing": false
+    },
+    "flop": null
+   },
+   {
+    "nome": "Rafa Mello",
+    "salva": false,
+    "principal": {
+     "criticas": 3,
+     "elogios": 1,
+     "briefing": false
+    },
+    "flop": null
+   }
+  ]
+ },
+ {
+  "temporada": 4,
+  "episodio": 4,
+  "previa_palavra": null,
+  "candidatas": [
+   {
+    "nome": "Cris Wraase",
+    "salva": false,
+    "principal": {
+     "criticas": 5,
+     "elogios": 2,
+     "briefing": false
+    },
+    "flop": null
+   },
+   {
+    "nome": "Jahde Borg",
+    "salva": true,
+    "principal": {
+     "criticas": 3,
+     "elogios": 3,
+     "briefing": true
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 3,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Rafa Mello",
+    "salva": false,
+    "principal": {
+     "criticas": 3,
+     "elogios": 3,
+     "briefing": false
+    },
+    "flop": null
+   }
+  ]
+ },
+ {
+  "temporada": 4,
+  "episodio": 5,
+  "previa_palavra": null,
+  "candidatas": [
+   {
+    "nome": "Erick Neto",
+    "salva": false,
+    "principal": {
+     "criticas": 4,
+     "elogios": 1,
+     "briefing": true
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 1,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Paula Renata",
+    "salva": false,
+    "principal": {
+     "criticas": 4,
+     "elogios": 0,
+     "briefing": true
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 1,
+     "briefing": false
+    }
+   }
+  ]
+ },
+ {
+  "temporada": 4,
+  "episodio": 7,
+  "previa_palavra": null,
+  "candidatas": [
+   {
+    "nome": "DaCota Monteiro",
+    "salva": false,
+    "principal": {
+     "criticas": 1,
+     "elogios": 3,
+     "briefing": true
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 1,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Rafa Mello",
+    "salva": false,
+    "principal": {
+     "criticas": 3,
+     "elogios": 2,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 2,
+     "briefing": false
+    }
+   }
+  ]
+ },
+ {
+  "temporada": 5,
+  "episodio": 1,
+  "previa_palavra": 14411,
+  "candidatas": [
+   {
+    "nome": "Dezza",
+    "salva": false,
+    "principal": {
+     "criticas": 5,
+     "elogios": 0,
+     "briefing": true
+    },
+    "flop": {
+     "criticas": 2,
+     "elogios": 2,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Felipe Sadrak",
+    "salva": true,
+    "principal": {
+     "criticas": 5,
+     "elogios": 0,
+     "briefing": true
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 3,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Leone Dantas",
+    "salva": false,
+    "principal": {
+     "criticas": 5,
+     "elogios": 0,
+     "briefing": true
+    },
+    "flop": {
+     "criticas": 1,
+     "elogios": 2,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Luna Hengel",
+    "salva": false,
+    "principal": {
+     "criticas": 5,
+     "elogios": 0,
+     "briefing": true
+    },
+    "flop": {
+     "criticas": 2,
+     "elogios": 2,
+     "briefing": false
+    }
+   }
+  ]
+ },
+ {
+  "temporada": 5,
+  "episodio": 2,
+  "previa_palavra": 12947,
+  "candidatas": [
+   {
+    "nome": "Alyssah Hernandez",
+    "salva": false,
+    "principal": {
+     "criticas": 2,
+     "elogios": 2,
+     "briefing": true
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 1,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Fada do Sonho",
+    "salva": false,
+    "principal": {
+     "criticas": 3,
+     "elogios": 2,
+     "briefing": true
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 1,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Ive Gotts",
+    "salva": true,
+    "principal": {
+     "criticas": 3,
+     "elogios": 1,
+     "briefing": true
+    },
+    "flop": null
+   },
+   {
+    "nome": "Luna Hengel",
+    "salva": false,
+    "principal": {
+     "criticas": 2,
+     "elogios": 3,
+     "briefing": true
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 1,
+     "briefing": false
+    }
+   }
+  ]
+ },
+ {
+  "temporada": 5,
+  "episodio": 3,
+  "previa_palavra": 14335,
+  "candidatas": [
+   {
+    "nome": "Felipe Sadrak",
+    "salva": false,
+    "principal": {
+     "criticas": 5,
+     "elogios": 1,
+     "briefing": true
+    },
+    "flop": {
+     "criticas": 1,
+     "elogios": 3,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Huylson",
+    "salva": false,
+    "principal": {
+     "criticas": 5,
+     "elogios": 1,
+     "briefing": true
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 2,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Leone Dantas",
+    "salva": false,
+    "principal": {
+     "criticas": 5,
+     "elogios": 1,
+     "briefing": true
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 3,
+     "briefing": false
+    }
+   }
+  ]
+ },
+ {
+  "temporada": 5,
+  "episodio": 4,
+  "previa_palavra": 13815,
+  "candidatas": [
+   {
+    "nome": "Dizaster",
+    "salva": false,
+    "principal": {
+     "criticas": 3,
+     "elogios": 2,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 2,
+     "elogios": 0,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Ive Gotts",
+    "salva": true,
+    "principal": {
+     "criticas": 4,
+     "elogios": 2,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 2,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Luna Hengel",
+    "salva": true,
+    "principal": {
+     "criticas": 4,
+     "elogios": 3,
+     "briefing": false
+    },
+    "flop": null
+   },
+   {
+    "nome": "Wanessa Brazil",
+    "salva": false,
+    "principal": {
+     "criticas": 5,
+     "elogios": 2,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 1,
+     "briefing": false
+    }
+   }
+  ]
+ },
+ {
+  "temporada": 5,
+  "episodio": 5,
+  "previa_palavra": 14488,
+  "candidatas": [
+   {
+    "nome": "Dizaster",
+    "salva": false,
+    "principal": {
+     "criticas": 4,
+     "elogios": 1,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 2,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Leone Dantas",
+    "salva": false,
+    "principal": {
+     "criticas": 4,
+     "elogios": 3,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 2,
+     "briefing": false
+    }
+   }
+  ]
+ },
+ {
+  "temporada": 5,
+  "episodio": 6,
+  "previa_palavra": 13040,
+  "candidatas": [
+   {
+    "nome": "Barbit",
+    "salva": false,
+    "principal": {
+     "criticas": 4,
+     "elogios": 0,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 1,
+     "elogios": 1,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Dizaster",
+    "salva": false,
+    "principal": {
+     "criticas": 4,
+     "elogios": 0,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 1,
+     "elogios": 1,
+     "briefing": false
+    }
+   }
+  ]
+ },
+ {
+  "temporada": 5,
+  "episodio": 7,
+  "previa_palavra": 13560,
+  "candidatas": [
+   {
+    "nome": "Barbit",
+    "salva": false,
+    "principal": {
+     "criticas": 2,
+     "elogios": 3,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 3,
+     "elogios": 4,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Ella",
+    "salva": false,
+    "principal": {
+     "criticas": 2,
+     "elogios": 5,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 1,
+     "elogios": 4,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Huylson",
+    "salva": true,
+    "principal": {
+     "criticas": 3,
+     "elogios": 1,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 4,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Luna Hengel",
+    "salva": true,
+    "principal": {
+     "criticas": 8,
+     "elogios": 2,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 1,
+     "elogios": 3,
+     "briefing": false
+    }
+   }
+  ]
+ },
+ {
+  "temporada": 5,
+  "episodio": 8,
+  "previa_palavra": 7575,
+  "candidatas": [
+   {
+    "nome": "Alyssah Hernandez",
+    "salva": false,
+    "principal": null,
+    "flop": {
+     "criticas": 2,
+     "elogios": 1,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Luna Hengel",
+    "salva": false,
+    "principal": {
+     "criticas": 1,
+     "elogios": 0,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 2,
+     "elogios": 1,
+     "briefing": false
+    }
+   }
+  ]
+ },
+ {
+  "temporada": 6,
+  "episodio": 1,
+  "previa_palavra": 15016,
+  "candidatas": [
+   {
+    "nome": "Ego Oliver",
+    "salva": false,
+    "principal": {
+     "criticas": 6,
+     "elogios": 0,
+     "briefing": true
+    },
+    "flop": {
+     "criticas": 1,
+     "elogios": 1,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Sarah Vika",
+    "salva": true,
+    "principal": {
+     "criticas": 6,
+     "elogios": 0,
+     "briefing": true
+    },
+    "flop": {
+     "criticas": 1,
+     "elogios": 2,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Vini Freire",
+    "salva": false,
+    "principal": {
+     "criticas": 8,
+     "elogios": 0,
+     "briefing": true
+    },
+    "flop": {
+     "criticas": 1,
+     "elogios": 1,
+     "briefing": false
+    }
+   }
+  ]
+ },
+ {
+  "temporada": 6,
+  "episodio": 2,
+  "previa_palavra": 14280,
+  "candidatas": [
+   {
+    "nome": "Jahde Borg",
+    "salva": true,
+    "principal": {
+     "criticas": 4,
+     "elogios": 0,
+     "briefing": true
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 3,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Luna Scarlett",
+    "salva": false,
+    "principal": {
+     "criticas": 5,
+     "elogios": 0,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 1,
+     "elogios": 0,
+     "briefing": true
+    }
+   },
+   {
+    "nome": "Vini Freire",
+    "salva": false,
+    "principal": {
+     "criticas": 3,
+     "elogios": 1,
+     "briefing": false
+    },
+    "flop": null
+   }
+  ]
+ },
+ {
+  "temporada": 6,
+  "episodio": 3,
+  "previa_palavra": 13657,
+  "candidatas": [
+   {
+    "nome": "Jahde Borg",
+    "salva": true,
+    "principal": {
+     "criticas": 3,
+     "elogios": 2,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 2,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Ju Barbosa",
+    "salva": true,
+    "principal": {
+     "criticas": 2,
+     "elogios": 1,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 1,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Palloma Tamirys",
+    "salva": false,
+    "principal": {
+     "criticas": 3,
+     "elogios": 3,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 1,
+     "elogios": 1,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Vini Freire",
+    "salva": false,
+    "principal": {
+     "criticas": 0,
+     "elogios": 3,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 2,
+     "elogios": 1,
+     "briefing": false
+    }
+   }
+  ]
+ },
+ {
+  "temporada": 6,
+  "episodio": 4,
+  "previa_palavra": 12871,
+  "candidatas": [
+   {
+    "nome": "Hillary",
+    "salva": false,
+    "principal": {
+     "criticas": 3,
+     "elogios": 1,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 1,
+     "elogios": 1,
+     "briefing": true
+    }
+   },
+   {
+    "nome": "Jahde Borg",
+    "salva": false,
+    "principal": {
+     "criticas": 4,
+     "elogios": 0,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 1,
+     "elogios": 1,
+     "briefing": true
+    }
+   },
+   {
+    "nome": "Palloma Tamirys",
+    "salva": true,
+    "principal": {
+     "criticas": 1,
+     "elogios": 2,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 1,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Weel Silva",
+    "salva": true,
+    "principal": {
+     "criticas": 1,
+     "elogios": 3,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 1,
+     "briefing": false
+    }
+   }
+  ]
+ },
+ {
+  "temporada": 6,
+  "episodio": 7,
+  "previa_palavra": 15374,
+  "candidatas": [
+   {
+    "nome": "DaCota Monteiro",
+    "salva": false,
+    "principal": {
+     "criticas": 2,
+     "elogios": 3,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 1,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Nathália Mattis",
+    "salva": false,
+    "principal": {
+     "criticas": 4,
+     "elogios": 0,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 1,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Weel Silva",
+    "salva": false,
+    "principal": {
+     "criticas": 5,
+     "elogios": 0,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 1,
+     "briefing": false
+    }
+   }
+  ]
+ },
+ {
+  "temporada": 6,
+  "episodio": 8,
+  "previa_palavra": 11378,
+  "candidatas": [
+   {
+    "nome": "Jahde Borg",
+    "salva": false,
+    "principal": {
+     "criticas": 4,
+     "elogios": 2,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 1,
+     "elogios": 2,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Nathália Mattis",
+    "salva": true,
+    "principal": {
+     "criticas": 4,
+     "elogios": 2,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 2,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Palloma Tamirys",
+    "salva": false,
+    "principal": {
+     "criticas": 2,
+     "elogios": 2,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 1,
+     "elogios": 3,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Sarah Vika",
+    "salva": true,
+    "principal": {
+     "criticas": 2,
+     "elogios": 1,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 2,
+     "briefing": false
+    }
+   }
+  ]
+ },
+ {
+  "temporada": 6,
+  "episodio": 9,
+  "previa_palavra": 8396,
+  "candidatas": [
+   {
+    "nome": "DaCota Monteiro",
+    "salva": false,
+    "principal": {
+     "criticas": 10,
+     "elogios": 1,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 2,
+     "elogios": 1,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Ju Barbosa",
+    "salva": true,
+    "principal": {
+     "criticas": 4,
+     "elogios": 5,
+     "briefing": false
+    },
+    "flop": null
+   },
+   {
+    "nome": "Nathália Mattis",
+    "salva": true,
+    "principal": {
+     "criticas": 0,
+     "elogios": 4,
+     "briefing": false
+    },
+    "flop": null
+   },
+   {
+    "nome": "Palloma Tamirys",
+    "salva": true,
+    "principal": {
+     "criticas": 4,
+     "elogios": 10,
+     "briefing": false
+    },
+    "flop": null
+   },
+   {
+    "nome": "Sarah Vika",
+    "salva": false,
+    "principal": {
+     "criticas": 3,
+     "elogios": 6,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 3,
+     "elogios": 2,
+     "briefing": false
+    }
+   }
+  ]
+ },
+ {
+  "temporada": 7,
+  "episodio": 1,
+  "previa_palavra": 14040,
+  "candidatas": [
+   {
+    "nome": "Giovanna Visnardi",
+    "salva": false,
+    "principal": {
+     "criticas": 3,
+     "elogios": 3,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 1,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Javi Malpa",
+    "salva": false,
+    "principal": {
+     "criticas": 4,
+     "elogios": 0,
+     "briefing": true
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 1,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Manillê",
+    "salva": true,
+    "principal": {
+     "criticas": 3,
+     "elogios": 3,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 4,
+     "briefing": false
+    }
+   }
+  ]
+ },
+ {
+  "temporada": 7,
+  "episodio": 3,
+  "previa_palavra": 14432,
+  "candidatas": [
+   {
+    "nome": "Jordann Vicente",
+    "salva": true,
+    "principal": {
+     "criticas": 3,
+     "elogios": 1,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 4,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Mady",
+    "salva": false,
+    "principal": {
+     "criticas": 3,
+     "elogios": 1,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 1,
+     "elogios": 2,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Solita",
+    "salva": false,
+    "principal": {
+     "criticas": 3,
+     "elogios": 0,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 1,
+     "elogios": 2,
+     "briefing": false
+    }
+   }
+  ]
+ },
+ {
+  "temporada": 7,
+  "episodio": 4,
+  "previa_palavra": 13421,
+  "candidatas": [
+   {
+    "nome": "Giovanna Visnardi",
+    "salva": false,
+    "principal": {
+     "criticas": 3,
+     "elogios": 5,
+     "briefing": true
+    },
+    "flop": {
+     "criticas": 1,
+     "elogios": 1,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Jordann Vicente",
+    "salva": false,
+    "principal": {
+     "criticas": 4,
+     "elogios": 3,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 1,
+     "elogios": 1,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Manillê",
+    "salva": false,
+    "principal": {
+     "criticas": 4,
+     "elogios": 2,
+     "briefing": true
+    },
+    "flop": {
+     "criticas": 1,
+     "elogios": 1,
+     "briefing": false
+    }
+   }
+  ]
+ },
+ {
+  "temporada": 7,
+  "episodio": 5,
+  "previa_palavra": 13144,
+  "candidatas": [
+   {
+    "nome": "Mady",
+    "salva": true,
+    "principal": {
+     "criticas": 4,
+     "elogios": 2,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 3,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Manillê",
+    "salva": false,
+    "principal": {
+     "criticas": 3,
+     "elogios": 3,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 1,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Milena Campos",
+    "salva": false,
+    "principal": {
+     "criticas": 3,
+     "elogios": 2,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 1,
+     "briefing": false
+    }
+   }
+  ]
+ },
+ {
+  "temporada": 7,
+  "episodio": 6,
+  "previa_palavra": 12023,
+  "candidatas": [
+   {
+    "nome": "Barcellos",
+    "salva": true,
+    "principal": {
+     "criticas": 1,
+     "elogios": 1,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 3,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Jordann Vicente",
+    "salva": false,
+    "principal": {
+     "criticas": 2,
+     "elogios": 4,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 2,
+     "elogios": 0,
+     "briefing": true
+    }
+   },
+   {
+    "nome": "Kitty Kawakubo",
+    "salva": true,
+    "principal": {
+     "criticas": 0,
+     "elogios": 2,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 0,
+     "elogios": 3,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Madrinha",
+    "salva": false,
+    "principal": {
+     "criticas": 2,
+     "elogios": 4,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 2,
+     "elogios": 0,
+     "briefing": true
+    }
+   }
+  ]
+ },
+ {
+  "temporada": 7,
+  "episodio": 7,
+  "previa_palavra": 8961,
+  "candidatas": [
+   {
+    "nome": "Barcellos",
+    "salva": true,
+    "principal": {
+     "criticas": 2,
+     "elogios": 6,
+     "briefing": false
+    },
+    "flop": null
+   },
+   {
+    "nome": "Kitty Kawakubo",
+    "salva": true,
+    "principal": {
+     "criticas": 0,
+     "elogios": 4,
+     "briefing": false
+    },
+    "flop": null
+   },
+   {
+    "nome": "Madrinha",
+    "salva": false,
+    "principal": {
+     "criticas": 2,
+     "elogios": 5,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 1,
+     "elogios": 1,
+     "briefing": false
+    }
+   },
+   {
+    "nome": "Mady",
+    "salva": true,
+    "principal": {
+     "criticas": 1,
+     "elogios": 3,
+     "briefing": false
+    },
+    "flop": null
+   },
+   {
+    "nome": "Milena Campos",
+    "salva": false,
+    "principal": {
+     "criticas": 5,
+     "elogios": 1,
+     "briefing": false
+    },
+    "flop": {
+     "criticas": 2,
+     "elogios": 1,
+     "briefing": false
+    }
+   }
+  ]
+ }
+]

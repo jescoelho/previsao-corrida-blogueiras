@@ -24,3 +24,25 @@ Mesmos cuidados acima. Para a prova principal e para a entrega do Flop, nesta or
 ## Pergunta sobre o briefing (usada na leitura completa)
 
 > Para cada candidata e para cada prova (principal e Flop): foi dito que ela descumpriu o pedido da prova? true ou false.
+
+## Leitura completa (43 episódios, 15/12/2026)
+
+Oito grupos, um assistente novo por grupo, no máximo um episódio por temporada em cada um.
+
+> Cada arquivo é independente e traz as candidatas ao Flop, o elenco e a legenda de um vídeo. No fim pode haver uma prévia do próximo episódio: não use nada dela.
+>
+> Há duas provas por vídeo: "principal" e "flop" (a entrega na prova do Flop deste vídeo; comentários sobre o Flop de um episódio anterior, em retrospectiva, não contam). Para cada candidata e cada prova:
+> - quantos pontos diferentes os jurados criticaram e quantos elogiaram (repetição não conta); sem comentário sobre ela, null;
+> - briefing: foi dito que ela descumpriu o pedido da prova? true ou false.
+>
+> salva: true se, neste vídeo, for anunciado que ela está salva e não pode sair.
+>
+> previa: as primeiras 10 palavras da prévia, copiadas exatamente como estão no arquivo, ou null.
+
+## Erro de briefing, definição com exemplos (15/12/2026)
+
+Substitui a pergunta anterior sobre o briefing. Os exemplos são genéricos, para não revelar nenhum episódio.
+
+> erro de briefing: os jurados dizem que faltou algo obrigatório e objetivo da prova.
+> Conta: não entregar no tempo ou entregar incompleto; duração ou formato diferente do pedido; deixar de fora um item obrigatório (produto, marca, informação exigida); fazer outra coisa, fora do tema pedido.
+> Não conta: acabamento ruim, pouca criatividade, nervosismo ou falta de energia; sugestão de que poderia ter feito diferente; cumprir o pedido, mas mal.
