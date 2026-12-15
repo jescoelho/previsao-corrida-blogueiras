@@ -1,0 +1,44 @@
+﻿temporada;episodio;pela_fala;na_wiki;nomes_fala;nomes_wiki;faltou;sobrou;quem_saiu_esta_na_lista;saiu_na_lista_com_elenco
+1;1;Mhanuela com H;"Francine Souza; Mhanuela com H";1;2;Francine Souza;0.0;False;False
+1;2;"Mariana Soeiro; Mhanuela com H";"Mariana Soeiro; Mhanuela com H";2;2;;0.0;True;True
+1;3;"Mariana Soeiro; Renata Santti";"Mariana Soeiro; Renata Santti";2;2;;0.0;True;True
+2;1;Andressah Catty;"Andressah Catty; Vini Freire";1;2;Vini Freire;0.0;True;True
+2;2;"Lea Muller; Palloma Tamirys";"Kenya Borges; Lea Muller";2;2;Kenya Borges;1.0;True;True
+2;3;;"Juliana Haendchen; Vini Freire";0;2;"Juliana Haendchen; Vini Freire";0.0;False;True
+2;4;;"Ego Oliver; Vini Freire";0;2;"Ego Oliver; Vini Freire";0.0;False;True
+2;5;"Ego Oliver; Palloma Tamirys; Tabatha Cuzziol";"Ego Oliver; Palloma Tamirys";3;2;;1.0;True;True
+2;6;"Ego Oliver; Lea Muller; Palloma Tamirys; Tabatha Cuzziol";"Palloma Tamirys; Tabatha Cuzziol";4;2;;2.0;True;True
+3;1;"Duds Daher; Gabriel Jordan";"Duds Daher; Gabriel Jordan";2;2;;0.0;True;True
+3;2;"Jéssica Brazil; Lidyanne Bergman; Lye; Nathália Mattis; Paloma Barbiezinha";"Lye; Paloma Barbiezinha";5;2;;3.0;True;True
+3;3;;"Gabriel Jordan; Jade Kotek; Jéssica Brazil; Lidyanne Bergman; Luna Scarlett; Nathália Mattis; Paloma Barbiezinha; Weel Silva";0;8;"Gabriel Jordan; Jade Kotek; Jéssica Brazil; Lidyanne Bergman; Luna Scarlett; Nathália Mattis; Paloma Barbiezinha; Weel Silva";0.0;False;True
+3;4;"Jéssica Brazil; Paloma Barbiezinha; Weel Silva";"Jéssica Brazil; Paloma Barbiezinha";3;2;;1.0;True;True
+3;5;"Gabriel Jordan; Lidyanne Bergman; Luna Scarlett; Nathália Mattis; Paloma Barbiezinha; Weel Silva";"Gabriel Jordan; Luna Scarlett; Nathália Mattis; Paloma Barbiezinha";6;4;;2.0;True;True
+3;6;"Lidyanne Bergman; Luna Scarlett; Nathália Mattis; Paloma Barbiezinha; Weel Silva";"Luna Scarlett; Nathália Mattis";5;2;;3.0;True;True
+3;7;"Paloma Barbiezinha; Weel Silva";"Paloma Barbiezinha; Weel Silva";2;2;;0.0;True;True
+4;1;"DaCota Monteiro; Elu Almeida; Hillary";"DaCota Monteiro; Elu Almeida; Hillary";3;3;;0.0;True;True
+4;2;"Cris Wraase; Hillary; Isabela Borges";"Hillary; Isabela Borges";3;2;;1.0;True;True
+4;3;"DaCota Monteiro; Erick Neto; Isabela Borges; Paula Renata; Rafa Mello";"Isabela Borges; Rafa Mello";5;2;;3.0;True;True
+4;4;;"Cris Wraase; Jahde Borg; Rafa Mello";0;3;"Cris Wraase; Jahde Borg; Rafa Mello";0.0;False;True
+4;5;"Erick Neto; Paula Renata; Rafa Mello";"Erick Neto; Paula Renata";3;2;;1.0;True;True
+4;7;"DaCota Monteiro; Rafa Mello";"DaCota Monteiro; Rafa Mello";2;2;;0.0;True;True
+5;1;"Dezza; Felipe Sadrak; Ive Gotts; Leone Dantas; Luna Hengel";"Dezza; Felipe Sadrak; Leone Dantas; Luna Hengel";5;4;;1.0;True;True
+5;2;"Barbit; Dizaster; Fada do Sonho; Felipe Sadrak; Huylson";"Alyssah Hernandez; Fada do Sonho; Luna Hengel";5;3;"Alyssah Hernandez; Luna Hengel";4.0;True;True
+5;3;"Alyssah Hernandez; Barbit; Felipe Sadrak; Huylson; Leone Dantas; Luna Hengel";"Felipe Sadrak; Huylson; Leone Dantas";6;3;;3.0;True;True
+5;4;"Dizaster; Ive Gotts; Wanessa Brazil";"Dizaster; Ive Gotts; Wanessa Brazil";3;3;;0.0;True;True
+5;5;"Dizaster; Leone Dantas; Luna Hengel";"Dizaster; Leone Dantas";3;2;;1.0;True;True
+5;6;"Barbit; Dizaster; Luna Hengel";"Barbit; Dizaster";3;2;;1.0;True;True
+5;7;"Barbit; Luna Hengel";"Barbit; Ella; Huylson; Luna Hengel";2;4;"Ella; Huylson";0.0;False;False
+5;8;;;0;0;;;False;True
+6;1;"DaCota Monteiro; Ego Oliver; Felipe Sadrak; Palloma Tamirys; Sarah Vika; Vini Freire";"Ego Oliver; Sarah Vika; Vini Freire";6;3;;3.0;True;True
+6;2;"Jahde Borg; Luna Scarlett; Vini Freire";"Jahde Borg; Luna Scarlett; Vini Freire";3;3;;0.0;True;True
+6;3;"Jahde Borg; Ju Barbosa; Palloma Tamirys";"Jahde Borg; Ju Barbosa; Palloma Tamirys; Vini Freire";3;4;Vini Freire;0.0;False;False
+6;4;"Hillary; Jahde Borg; Nathália Mattis; Palloma Tamirys; Weel Silva";"Hillary; Jahde Borg; Palloma Tamirys; Weel Silva";5;4;;1.0;True;True
+6;7;"DaCota Monteiro; Jahde Borg; Nathália Mattis; Weel Silva";"DaCota Monteiro; Nathália Mattis; Weel Silva";4;3;;1.0;True;True
+6;8;"DaCota Monteiro; Ju Barbosa; Sarah Vika";"Jahde Borg; Nathália Mattis; Palloma Tamirys; Sarah Vika";3;4;"Jahde Borg; Nathália Mattis; Palloma Tamirys";2.0;False;False
+6;9;;;0;0;;;False;True
+7;1;"Giovanna Visnardi; Javi Malpa; Manillê; Milena Campos; Solita";"Giovanna Visnardi; Javi Malpa; Manillê";5;3;;2.0;True;True
+7;3;"Jordann Vicente; Madrinha; Mady; Solita";"Jordann Vicente; Mady; Solita";4;3;;1.0;True;True
+7;4;"Giovanna Visnardi; Jordann Vicente; Manillê";"Giovanna Visnardi; Jordann Vicente; Manillê";3;3;;0.0;True;True
+7;5;"Jordann Vicente; Kitty Kawakubo; Madrinha; Mady; Manillê; Milena Campos";"Mady; Manillê; Milena Campos";6;3;;3.0;True;True
+7;6;"Barcellos; Jordann Vicente; Kitty Kawakubo; Madrinha";"Barcellos; Jordann Vicente; Kitty Kawakubo; Madrinha";4;4;;0.0;True;True
+7;7;;;0;0;;;False;True

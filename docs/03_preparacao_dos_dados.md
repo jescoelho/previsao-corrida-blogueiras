@@ -20,14 +20,32 @@ Começamos por aqui, porque contar citações e achar na fala quem está no Flop
 
 **Pronto quando:** cada participante tem as suas formas confirmadas ou a marca "sem dado". **Limite:** quem lê os trechos é o assistente, sem ouvir o áudio.
 
-**Resultado (14/12).** As candidatas sem nenhuma contagem caíram de 41 para 3, em 127 casos; com menos de 3 citações, de 49 para 6. Foram lidos 728 trechos de 89 formas e aprovadas 75 ([respostas](../references/grafias_trechos.csv), [resumo](../references/grafias_nomes.csv), [notebook](../notebooks/03a_limpeza.ipynb)). Entre as recusadas está "natal", que era a data e não a Nathália. Na temporada 4, Rafa Mello também é chamado de Sarah, Sara e Rafael.
+**Resultado (14/12).** As candidatas sem nenhuma contagem caíram de 41 para 1, em 127 casos; com menos de 3 citações, de 49 para 4. Foram lidos 738 trechos de 90 formas e aprovadas 76 ([respostas](../references/grafias_trechos.csv), [resumo](../references/grafias_nomes.csv), [notebook](../notebooks/03a_limpeza.ipynb)). Entre as recusadas está "natal", que era a data e não a Nathália. Na temporada 4, Rafa Mello também é chamado de Sarah, Sara e Rafael.
 
-- **Sem dado:** Mhanuela com H, nos dois episódios dela, e Ella, cujo nome se confunde com "ela".
+- **Sem dado:** só Ella, cujo nome se confunde com "ela".
+- **Mhanuela com H:** nas legendas da temporada 1 ela aparece pelo nome que usava na época. A busca usa esse nome, que não é publicado neste repositório ([decisão 8](decisoes.md#d8)); sem o arquivo local que o guarda, as contagens dela não se reproduzem.
 - **Deduções:** "wilson" (Huylson) e "marcelos" (Barcellos) não parecem com o nome; entraram porque os trechos falam de quem está competindo e não há outra pessoa com esse nome no elenco.
 - **Como repetir:** o programa ([grafias.py](../previsao_cdb/grafias.py)) sugere palavras parecidas e sorteia os mesmos trechos; o julgamento está gravado por vídeo e posição da palavra, sem o texto da legenda.
 - **Limites:** quem julgou foi o assistente, sem conferência de outra pessoa; os apelidos que não se parecem com o nome foram lembrados pelo assistente (coluna `origem`), então pode faltar forma. A temporada 8 ainda não foi feita.
 
 ## Construção
+
+### Quem está no Flop, pela fala
+
+Duas regras ([flop.py](../previsao_cdb/flop.py)): olhar só o que vem depois de 60% do vídeo e anotar os nomes citados perto de cada frase de anúncio.
+
+Três tentativas, nos 43 episódios das temporadas 1 a 7 ([notebook](../notebooks/03b_construcao.ipynb)):
+
+| Frase de anúncio | Sem nenhum nome | Lista com todas do Flop (em 40) | Quem saiu está na lista (em 43) |
+|---|---|---|---|
+| qualquer palavra "flop" | 8 | 27 | 30 |
+| só frases completas com "flop" | 15 | 13 | 18 |
+| "flop" mais outras formas, como "em risco" (atual) | 7 | 29 | 32 |
+
+- **O que se aprendeu:** frases completas estreitam a busca, porque o programa fala do Flop de muitos jeitos. As formas sem a palavra "flop" quase não aparecem, então o ganho é pequeno.
+- **Listas vazias:** a [decisão 32](decisoes.md#d32) manda considerar todas que ainda estão na competição, e isso ainda não foi programado. Como teto provisório, usando o elenco inteiro da temporada, quem saiu fica na lista em 39 de 43.
+- **Erros em listas com nomes (5 olhados):** um era grafia que faltava (a legenda escreve Weel como "o L"), já corrigido; um é Ella, sem forma confiável; nos outros três o nome é dito um pouco longe da frase de anúncio. Os trechos não foram alargados, para não ajustar sob medida.
+- **Limite:** as formas atuais foram escritas depois de ver a primeira tentativa, nos mesmos episódios usados para medir; o resultado tende a parecer melhor do que é.
 
 As pistas tiradas da fala, como quantas vezes cada uma é citada.
 
@@ -39,4 +57,4 @@ Uma tabela só, com uma linha por participante em cada episódio.
 
 A tabela pronta para o modelo, sem nenhuma resposta vazada.
 
-*Situação: em andamento, pelos nomes.*
+*Situação: em andamento. Nomes feitos; quem está no Flop já acha nomes, falta tratar as listas vazias.*

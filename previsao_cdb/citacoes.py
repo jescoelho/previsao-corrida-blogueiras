@@ -81,7 +81,12 @@ def palavras_parecidas(texto: str, nome: str, quantas: int = 2) -> str:
 
 
 def ler_grafias() -> dict:
-    """{(temporada, participante): formas aprovadas} de references/grafias_nomes.csv."""
+    """{(temporada, participante): formas} para buscar na fala: as aprovadas em
+    references/grafias_nomes.csv e, se o arquivo local existir, o nome que a pessoa
+    usava na época (decisão 8), que não vai para o GitHub."""
     lista = dados.ler_csv(dados.RAIZ / "references" / "grafias_nomes.csv")
-    lista = lista[lista.entra == "sim"]
+    lista = lista[lista.entra == "sim"][["temporada", "participante", "forma"]]
+    local = dados.RAIZ / "data" / "raw" / "nomes_anteriores.csv"
+    if local.exists():
+        lista = pd.concat([lista, pd.read_csv(local)])
     return {chave: set(g.forma) for chave, g in lista.groupby(["temporada", "participante"])}

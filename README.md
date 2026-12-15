@@ -64,6 +64,7 @@ Código em `previsao_cdb/`:
 | `wiki.py`, `preparar_tabelas.py` | Leem a tabela da wiki, geram o índice de episódios, o progresso e o gabarito e conferem se o gabarito se contradiz |
 | `legendas.py`, `nomes.py` | Leitura e conferência das legendas e dicionário de nomes (apelidos e grafias) |
 | `grafias.py` | Sugere como a legenda escreve cada nome, sorteia trechos para leitura e resume as respostas |
+| `flop.py` | Descobre pela fala quem está no Flop |
 | `citacoes.py` | Conta quantas vezes cada candidata é citada e sugere grafias faltando |
 | `descricao.py` | Descrição dos dados: tamanho das legendas, quais episódios recebem nota e contagem provisória de candidatas |
 
@@ -87,7 +88,7 @@ Fora do repositório ficam o quadro do projeto (andamento das tarefas) e o resum
 |---|---|---|
 | Entendimento do negócio | [01](docs/01_entendimento_do_negocio.md) | — |
 | Entendimento dos dados | [02](docs/02_entendimento_dos_dados.md) | [descrição](notebooks/02a_descricao.ipynb), [qualidade](notebooks/02b_qualidade.ipynb), [exploração](notebooks/02c_exploracao.ipynb) |
-| Preparação dos dados | [03](docs/03_preparacao_dos_dados.md) | [limpeza](notebooks/03a_limpeza.ipynb) |
+| Preparação dos dados | [03](docs/03_preparacao_dos_dados.md) | [limpeza](notebooks/03a_limpeza.ipynb), [construção](notebooks/03b_construcao.ipynb) |
 | Modelagem | [04](docs/04_modelagem.md) | ainda não há |
 | Avaliação | [05](docs/05_avaliacao.md) | ainda não há |
 | Implantação | [06](docs/06_implantacao.md) | ainda não há |

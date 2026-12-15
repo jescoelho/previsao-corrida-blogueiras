@@ -37,7 +37,7 @@ Registrar as decisões **antes** de ver o resultado final serve para mostrar que
 - **Flop não dito (decisão 32):** se a fala não diz quem está no Flop, todas que ainda estão na competição, pelo que se falou até ali, viram candidatas.
 - **Repescagem (decisão 4):** não é alvo de previsão; a fala dela alimenta os episódios seguintes.
 - **Temporada 8 (decisão 7):** entram os episódios 1 a 6, como homologação; o resto é produção ao vivo, fora da versão 1.
-- **Nome (decisão 8):** nome atual (Mhanuela, com H) para identificar e relatar; o nome usado na época, para buscar nas legendas.
+- **Nome (decisão 8):** nome atual (Mhanuela, com H) para identificar e relatar; o nome usado na época, para buscar nas legendas. O nome antigo não é escrito em nenhum arquivo do repositório: fica só num arquivo da máquina local.
 - **Dicionário de nomes (decisão 9):** uma variação entra se 8 de 10 ocorrências sorteadas forem a participante; sem forma confiável, "sem dado", nunca zero.
 - **Quem fala (decisão 10):** as variáveis de fala não dependem de saber quem fala.
 - **Variáveis iniciais (decisão 16):** desempenho anunciado na fala, menções e o histórico delas.
@@ -123,6 +123,9 @@ Os episódios 1 a 3 de cada temporada, quando ainda quase não há histórico, s
 - **Na identificação e nos relatórios:** a participante é identificada pelo nome atual, **Mhanuela com H**, como na wiki, e é assim que aparece em tabelas, gráficos e textos.
 
 <a id="d9"></a>
+
+**Ressalva (14/12/2026):** as legendas usam o nome que a participante usava na época da temporada 1, então a busca por ele é necessária. Por respeito, ele não é publicado: fica em `data/raw/nomes_anteriores.csv`, que o Git ignora. **Limite:** quem clonar o projeto sem esse arquivo não reproduz as contagens dela; o número publicado é o calculado com ele.
+
 ### D9. Dicionário de nomes: regra para grafias e apelidos (2.3; aplicada na fase 3) — 07/12/2026
 
 **Decisão:** o dicionário inclui, além do nome oficial, apelidos e grafias da legenda. Uma variação entra se **pelo menos 8 de 10 ocorrências sorteadas** forem de fato a participante. Quando não houver forma confiável (caso da Ella, escrita igual ao pronome "ela"), as variáveis de fala dela ficam como **"sem dado"**, e não zero. A lista final é validada pela autora.

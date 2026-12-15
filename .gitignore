@@ -9,3 +9,6 @@ __pycache__/
 .venv/
 venv/
 .env
+
+# Nomes que alguém deixou de usar: só na máquina local
+data/raw/nomes_anteriores.csv
