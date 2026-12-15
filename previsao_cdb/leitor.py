@@ -48,6 +48,7 @@ def preparar(temporada: int, episodio: int, arquivo: Path, semente_troca: int | 
 
 
 def carregar() -> dict:
-    """{(temporada, episodio): nomes no Flop segundo o assistente}."""
+    """{(temporada, episodio): candidatas segundo o assistente (quem está no Flop ou,
+    sem Flop, quem ainda compete)}."""
     t = dados.ler_csv(dados.RAIZ / "references" / "flop_leitor.csv")
     return {chave: set(g.participante.dropna()) for chave, g in t.groupby(["temporada", "episodio"])}

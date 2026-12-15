@@ -49,7 +49,7 @@ Três tentativas, nos 43 episódios das temporadas 1 a 7 ([notebook](../notebook
 
 **Leitor de IA (adotado, [decisão 48](decisoes.md#d48)).** Um assistente lê a fala de um episódio por vez e diz quem está no Flop ([roteiro](../references/roteiro_leitor_flop.md), [respostas](../references/flop_leitor.csv), [programa](../previsao_cdb/leitor.py)).
 
-- **Resultado:** incluiu todas as do Flop em 40 de 40 episódios (a condição era 36; o programa de frases fez 29). Lista igual à da wiki em 36. Quem saiu está na lista em 41 de 43; os outros 2 são semifinais sem Flop, com lista vazia, e a [decisão 32](decisoes.md#d32) ainda precisa ser programada para eles.
+- **Resultado:** incluiu todas as do Flop em 40 de 40 episódios (a condição era 36; o programa de frases fez 29). Lista igual à da wiki em 36. Quem saiu está na lista em 41 de 43; os outros 2 são Maratonas sem Flop, que vieram vazias. Para elas, um segundo pedido pergunta quem ainda compete ([decisão 32](decisoes.md#d32)); as duas respostas, com 5 participantes cada, ficaram iguais à wiki. Com isso, os 43 episódios têm candidatas e quem saiu está entre elas.
 - **Testes** ([registro](../references/flop_leitor_testes.json)): perguntado sem a fala, disse não saber nenhum de 17 episódios; com os nomes do elenco trocados na fala, a resposta acompanhou a troca em 8 de 8.
 - **Limites:** os testes não provam que o modelo desconhece o programa; rodar de novo pode mudar respostas; episódios novos dependem de um assistente de IA.
 
@@ -63,4 +63,4 @@ Uma tabela só, com uma linha por participante em cada episódio.
 
 A tabela pronta para o modelo, sem nenhuma resposta vazada.
 
-*Situação: em andamento. Nomes feitos; quem está no Flop resolvido pelo leitor de IA, falta tratar os episódios sem Flop.*
+*Situação: em andamento. Nomes feitos; quem está no Flop resolvido pelo leitor de IA, as 43 listas de candidatas estão prontas; faltam as pistas de cada participante.*

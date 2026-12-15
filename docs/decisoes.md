@@ -620,4 +620,6 @@ As decisões D5 a D10, D18, D19 e D20 mostram a numeração antiga no título; v
 
 **Limites:** episódios novos dependem de um assistente de IA; rodar de novo pode mudar respostas; os testes não provam que o modelo não conhece o programa.
 
+**Sem Flop (14/12):** quando a leitura vem vazia, um segundo pedido pergunta quem ainda compete (aplica a decisão 32). Na T6 ep. 9 e na T7 ep. 7 a resposta foi igual à wiki.
+
 **Resultado (14/12):** nos 43 episódios, incluiu todas as do Flop em 40 de 40, com lista igual à da wiki em 36; quem saiu está na lista em 41, e nos outros 2 (semifinais sem Flop) a lista veio vazia. **Adotado.** Roteiro em `references/roteiro_leitor_flop.md`, respostas em `references/flop_leitor.csv`, testes em `references/flop_leitor_testes.json`.

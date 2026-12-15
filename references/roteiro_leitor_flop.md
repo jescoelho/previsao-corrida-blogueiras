@@ -12,6 +12,16 @@ Os arquivos de entrada são montados por `previsao_cdb.leitor.preparar()` e fica
 >
 > Resposta final: apenas um JSON, lista de objetos {"video":"videoNN","flop":["Nome oficial"],"apoio":"trecho de no máximo 12 palavras","certeza":"alta|media|baixa"}.
 
+## Quando o episódio não tem Flop
+
+Se a primeira resposta vier vazia, um assistente novo recebe o mesmo arquivo com esta pergunta (usada na T6 ep. 9 e na T7 ep. 7, as Maratonas):
+
+> Responda: quais participantes do elenco ainda estão na competição neste vídeo, ou seja, entram nas provas ou desafios deste episódio valendo vaga? Inclua quem vence um desafio e se salva. Não inclua convidados nem quem já saiu antes.
+>
+> Resposta final: apenas um JSON {"competindo":["Nome oficial"],"apoio":"trecho de no máximo 12 palavras","certeza":"alta|media|baixa"}.
+
+A coluna `pergunta` de `flop_leitor.csv` diz qual das duas gerou cada linha.
+
 ## Cuidados
 
 - O trecho de apoio não é publicado; guarda-se só a posição dele na fala (número da palavra).
