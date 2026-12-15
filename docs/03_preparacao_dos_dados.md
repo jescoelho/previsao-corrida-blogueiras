@@ -53,7 +53,13 @@ Três tentativas, nos 43 episódios das temporadas 1 a 7 ([notebook](../notebook
 - **Testes** ([registro](../references/flop_leitor_testes.json)): perguntado sem a fala, disse não saber nenhum de 17 episódios; com os nomes do elenco trocados na fala, a resposta acompanhou a troca em 8 de 8.
 - **Limites:** os testes não provam que o modelo desconhece o programa; rodar de novo pode mudar respostas; episódios novos dependem de um assistente de IA.
 
-As pistas tiradas da fala, como quantas vezes cada uma é citada.
+### Pistas: a atenção que cada candidata recebe
+
+O programa conta as citações ([pistas.py](../previsao_cdb/pistas.py), tabela `data/interim/pistas_candidatas.csv`): quantas vezes o nome é dito no episódio, a fatia dela entre as candidatas a fatia média que tinha nos episódios anteriores da temporada e quantas vezes já esteve no Flop (contando também três episódios sem nota, lidos para isso). Nada de episódios seguintes entra na conta.
+
+- **Resultado:** 128 linhas nos 43 episódios. Uma sem dado (Ella, porque a legenda a escreve como "ela"); o histórico fica vazio em 20, a maioria por ser o primeiro episódio da temporada.
+- **Divisão do trabalho:** o programa conta o que dá para contar; o que exige entender a fala, como o desempenho na prova, fica para o assistente, com perguntas fechadas antes da leitura.
+- **Limite:** ser muito citada pode ser por elogio ou por crítica; a contagem não separa.
 
 ## Integração
 
@@ -63,4 +69,4 @@ Uma tabela só, com uma linha por participante em cada episódio.
 
 A tabela pronta para o modelo, sem nenhuma resposta vazada.
 
-*Situação: em andamento. Nomes feitos; quem está no Flop resolvido pelo leitor de IA, as 43 listas de candidatas estão prontas; faltam as pistas de cada participante.*
+*Situação: em andamento. Nomes feitos; quem está no Flop resolvido pelo leitor de IA, as 43 listas de candidatas estão prontas; a atenção está contada; as pistas que exigem entender a fala não foram feitas.*

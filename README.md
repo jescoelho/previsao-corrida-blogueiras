@@ -66,6 +66,9 @@ Código em `previsao_cdb/`:
 | `grafias.py` | Sugere como a legenda escreve cada nome, sorteia trechos para leitura e resume as respostas |
 | `flop.py` | Primeira tentativa, por frases de anúncio, de achar quem está no Flop |
 | `leitor.py` | Monta a leitura do Flop por um assistente de IA e carrega as respostas |
+| `pistas.py` | Calcula, só pela fala, as pistas de cada candidata |
+| `modelo.py`, `avaliacao.py` | Primeira tentativa de modelo e a nota dele contra o palpite por igual |
+| `simulacao.py` | Testa com dados inventados o que aconteceria se o júri mudasse entre temporadas |
 | `citacoes.py` | Conta quantas vezes cada candidata é citada e sugere grafias faltando |
 | `descricao.py` | Descrição dos dados: tamanho das legendas, quais episódios recebem nota e contagem provisória de candidatas |
 
@@ -90,12 +93,13 @@ Fora do repositório ficam o quadro do projeto (andamento das tarefas) e o resum
 | Entendimento do negócio | [01](docs/01_entendimento_do_negocio.md) | — |
 | Entendimento dos dados | [02](docs/02_entendimento_dos_dados.md) | [descrição](notebooks/02a_descricao.ipynb), [qualidade](notebooks/02b_qualidade.ipynb), [exploração](notebooks/02c_exploracao.ipynb) |
 | Preparação dos dados | [03](docs/03_preparacao_dos_dados.md) | [limpeza](notebooks/03a_limpeza.ipynb), [construção](notebooks/03b_construcao.ipynb) |
-| Modelagem | [04](docs/04_modelagem.md) | ainda não há |
+| Modelagem | [04](docs/04_modelagem.md) | [primeira tentativa](notebooks/04_modelagem.ipynb) |
 | Avaliação | [05](docs/05_avaliacao.md) | ainda não há |
 | Implantação | [06](docs/06_implantacao.md) | ainda não há |
 
 ## Limitações
 
+- A primeira tentativa de modelo não superou o palpite por igual ([modelagem](docs/04_modelagem.md)).
 - Base pequena: 43 episódios com nota nas temporadas 1 a 7. Os números variam bastante de uma temporada para outra.
 - O gabarito vem de uma wiki de fãs. Os casos duvidosos foram conferidos nas legendas e confirmaram a wiki (coluna `observacao` de `data/processed/eliminacoes.csv`).
 - Formatos especiais (repescagem, maratona, semifinais sem Flop) estão no mesmo modelo dos episódios comuns.

@@ -35,6 +35,7 @@ Registrar as decisões **antes** de ver o resultado final serve para mostrar que
 - **Eliminação dupla (decisão 34):** o episódio recebe nota, com as duas como eliminadas.
 - **Episódio sem eliminação (decisão 33):** não recebe nota; a fala dele continua valendo para os seguintes; o resultado lista quais foram.
 - **Quem lê o Flop (decisão 48):** um assistente de IA lê a fala de cada episódio e diz quem está no Flop, se incluir todas as do Flop em pelo menos 36 dos 40 episódios com Flop das temporadas 1 a 7; a mesma forma vale na homologação e ao vivo.
+- **Primeira tentativa de modelo (decisão 49):** três pistas (fatia das citações no episódio, fatia nos episódios anteriores, vezes no Flop antes) num modelo que divide 100% entre as candidatas; cada tentativa fica registrada. A primeira não passou.
 - **Flop não dito (decisão 32):** se a fala não diz quem está no Flop, todas que ainda estão na competição, pelo que se falou até ali, viram candidatas.
 - **Repescagem (decisão 4):** não é alvo de previsão; a fala dela alimenta os episódios seguintes.
 - **Temporada 8 (decisão 7):** entram os episódios 1 a 6, como homologação; o resto é produção ao vivo, fora da versão 1.
@@ -623,3 +624,14 @@ As decisões D5 a D10, D18, D19 e D20 mostram a numeração antiga no título; v
 **Sem Flop (14/12):** quando a leitura vem vazia, um segundo pedido pergunta quem ainda compete (aplica a decisão 32). Na T6 ep. 9 e na T7 ep. 7 a resposta foi igual à wiki.
 
 **Resultado (14/12):** nos 43 episódios, incluiu todas as do Flop em 40 de 40, com lista igual à da wiki em 36; quem saiu está na lista em 41, e nos outros 2 (semifinais sem Flop) a lista veio vazia. **Adotado.** Roteiro em `references/roteiro_leitor_flop.md`, respostas em `references/flop_leitor.csv`, testes em `references/flop_leitor_testes.json`.
+
+<a id="d49"></a>
+### D49. Primeira tentativa de modelo (fase 4) — 14/12/2026
+
+**Decisão, registrada antes de qualquer resultado:** testar primeiro só com as pistas que o programa já calcula ou que saem das respostas do Flop: fatia das citações no episódio, fatia média nos episódios anteriores e vezes no Flop antes. O modelo é uma regressão logística por episódio (as chances das candidatas somam 100%), com uma contenção fixa (ridge = 1) para não exagerar com poucos dados. Pista sem dado vale a média das candidatas do episódio. O teste é o já decidido: uma temporada de fora por vez (D14), Brier contra o palpite por igual e teste de permutação (D21), sorteando 100 mil vezes quem sai em cada episódio.
+
+**Opção considerada:** ler antes o desempenho e a avaliação dos jurados em todos os episódios, mais caro.
+
+**Limite:** se o resultado for fraco e forem acrescentadas pistas, o novo teste usa os mesmos episódios e tende a parecer melhor do que é; todas as tentativas ficam registradas e a temporada 8 continua guardada.
+
+**Resultado (14/12/2026):** reprovado. Erro 0,633 contra 0,622 do palpite por igual, valor p 0,32, nos 43 episódios.

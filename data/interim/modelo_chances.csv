@@ -1,0 +1,129 @@
+﻿temporada;episodio;participante;saiu;chance
+1;1;Francine Souza;1;0.5177
+1;1;Mhanuela com H;0;0.4823
+1;2;Mariana Soeiro;0;0.4793
+1;2;Mhanuela com H;1;0.5207
+1;3;Mariana Soeiro;1;0.5363
+1;3;Renata Santti;0;0.4637
+2;1;Andressah Catty;1;0.1971
+2;1;Vini Freire;0;0.8029
+2;2;Kenya Borges;0;0.5499
+2;2;Lea Muller;1;0.4501
+2;3;Juliana Haendchen;1;0.5493
+2;3;Vini Freire;0;0.4507
+2;4;Ego Oliver;0;0.2395
+2;4;Vini Freire;1;0.7605
+2;5;Ego Oliver;1;0.6034
+2;5;Palloma Tamirys;0;0.3966
+2;6;Palloma Tamirys;0;0.4138
+2;6;Tabatha Cuzziol;1;0.5862
+3;1;Duds Daher;1;0.5217
+3;1;Gabriel Jordan;0;0.4783
+3;2;Lidyanne Bergman;0;0.3622
+3;2;Lye;1;0.3114
+3;2;Paloma Barbiezinha;0;0.3264
+3;3;Gabriel Jordan;0;0.1693
+3;3;Jade Kotek;1;0.1037
+3;3;Jéssica Brazil;0;0.0927
+3;3;Lidyanne Bergman;0;0.1627
+3;3;Luna Scarlett;0;0.102
+3;3;Nathália Mattis;0;0.1012
+3;3;Paloma Barbiezinha;0;0.1604
+3;3;Weel Silva;0;0.1081
+3;4;Jéssica Brazil;1;0.3751
+3;4;Paloma Barbiezinha;0;0.6249
+3;5;Gabriel Jordan;1;0.2724
+3;5;Luna Scarlett;0;0.1478
+3;5;Nathália Mattis;0;0.1731
+3;5;Paloma Barbiezinha;0;0.4067
+3;6;Luna Scarlett;1;0.485
+3;6;Nathália Mattis;0;0.515
+3;7;Paloma Barbiezinha;0;0.8021
+3;7;Weel Silva;1;0.1979
+4;1;DaCota Monteiro;0;0.3055
+4;1;Elu Almeida;1;0.3241
+4;1;Hillary;0;0.3704
+4;2;Hillary;1;0.5088
+4;2;Isabela Borges;0;0.4912
+4;3;Isabela Borges;1;0.3898
+4;3;Paula Renata;0;0.3139
+4;3;Rafa Mello;0;0.2963
+4;4;Cris Wraase;1;0.3417
+4;4;Jahde Borg;0;0.3247
+4;4;Rafa Mello;0;0.3336
+4;5;Erick Neto;0;0.4304
+4;5;Paula Renata;1;0.5696
+4;7;DaCota Monteiro;0;0.4421
+4;7;Rafa Mello;1;0.5579
+5;1;Dezza;1;0.282
+5;1;Felipe Sadrak;0;0.282
+5;1;Leone Dantas;0;0.2159
+5;1;Luna Hengel;0;0.2201
+5;2;Alyssah Hernandez;0;0.2375
+5;2;Fada do Sonho;1;0.223
+5;2;Ive Gotts;0;0.2354
+5;2;Luna Hengel;0;0.3042
+5;3;Felipe Sadrak;1;0.3878
+5;3;Huylson;0;0.2261
+5;3;Leone Dantas;0;0.3861
+5;4;Dizaster;0;0.1717
+5;4;Ive Gotts;0;0.2512
+5;4;Luna Hengel;0;0.3841
+5;4;Wanessa Brazil;1;0.1929
+5;5;Dizaster;0;0.407
+5;5;Leone Dantas;1;0.593
+5;6;Barbit;0;0.3294
+5;6;Dizaster;1;0.6706
+5;7;Barbit;0;0.2055
+5;7;Ella;1;0.1589
+5;7;Huylson;0;0.2185
+5;7;Luna Hengel;0;0.4171
+5;8;Alyssah Hernandez;0;0.406
+5;8;Luna Hengel;1;0.594
+6;1;Ego Oliver;1;0.2953
+6;1;Sarah Vika;0;0.4011
+6;1;Vini Freire;0;0.3036
+6;2;Jahde Borg;0;0.2894
+6;2;Luna Scarlett;1;0.1724
+6;2;Vini Freire;0;0.5383
+6;3;Jahde Borg;0;0.2034
+6;3;Ju Barbosa;0;0.1668
+6;3;Palloma Tamirys;0;0.1836
+6;3;Vini Freire;1;0.4461
+6;4;Hillary;1;0.2093
+6;4;Jahde Borg;0;0.337
+6;4;Palloma Tamirys;0;0.3024
+6;4;Weel Silva;0;0.1513
+6;7;DaCota Monteiro;0;0.2211
+6;7;Nathália Mattis;0;0.3952
+6;7;Weel Silva;1;0.3837
+6;8;Jahde Borg;1;0.2917
+6;8;Nathália Mattis;0;0.1815
+6;8;Palloma Tamirys;0;0.385
+6;8;Sarah Vika;0;0.1417
+6;9;DaCota Monteiro;0;0.1495
+6;9;Ju Barbosa;0;0.1377
+6;9;Nathália Mattis;0;0.1819
+6;9;Palloma Tamirys;0;0.397
+6;9;Sarah Vika;1;0.1339
+7;1;Giovanna Visnardi;0;0.305
+7;1;Javi Malpa;1;0.3532
+7;1;Manillê;0;0.3419
+7;3;Jordann Vicente;0;0.4151
+7;3;Mady;0;0.2696
+7;3;Solita;1;0.3153
+7;4;Giovanna Visnardi;1;0.3085
+7;4;Jordann Vicente;0;0.3667
+7;4;Manillê;0;0.3248
+7;5;Mady;0;0.3494
+7;5;Manillê;1;0.3767
+7;5;Milena Campos;0;0.2739
+7;6;Barcellos;0;0.1835
+7;6;Jordann Vicente;1;0.3669
+7;6;Kitty Kawakubo;0;0.2302
+7;6;Madrinha;0;0.2194
+7;7;Barcellos;0;0.1481
+7;7;Kitty Kawakubo;0;0.2319
+7;7;Madrinha;0;0.1849
+7;7;Mady;0;0.2728
+7;7;Milena Campos;1;0.1623
